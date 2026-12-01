@@ -130,5 +130,26 @@ def main():
                  {"days": "1,8,15,22", "base": BASE, "window": WIN, "sensitivity": WIN2})
 
 
+def posthoc_area():
+    """Post hoc (2026-12-01; plan entry "G105 post hoc: area-weighted contributions"): ocean-only and AIRS-referenced land contributions
+    to the 60S-60N EBAF longwave excess, from stored results and G104's region masks."""
+    import g104_ebaf_offset as g104
+    grid = xr.DataArray(np.zeros((120, 360)), coords={"lat": np.arange(-59.5, 60, 1.0), "lon": np.arange(0.5, 360, 1.0)}, dims=("lat", "lon"))
+    reg = g104.regions_of(lsm_on(grid), grid.lat); w = np.cos(np.deg2rad(grid.lat)) * xr.ones_like(grid)
+    area = lambda m: float(w.where(m).sum()); tot = area(reg["all_60"])
+    fo, fl = area(reg["ocean_60"]) / tot, area(reg["land_60"]) / tot
+    M = json.loads((OUT / "g104" / "posthoc_fixed_cells.json").read_text())["regions"]
+    D = {r: M[r]["W2"]["D"] for r in ("all_60", "ocean_60", "land_60")}
+    X = json.loads((OD / "result.json").read_text())["results"]["land_60:2019"]["X"]
+    out = {"label": "post hoc, not registered (2026-12-01)", "ocean_fraction_60S60N": fo, "land_fraction_60S60N": fl,
+           "check_recombined_D_all60": fo * D["ocean_60"]["trend"] + fl * D["land_60"]["trend"], "stored_D_all60": D["all_60"]["trend"],
+           "ocean_only_contribution_60S60N": {"value": fo * D["ocean_60"]["trend"], "ci95": [fo * x for x in D["ocean_60"]["ci95"]]},
+           "ocean_only_contribution_global_poles_unbiased": {"value": 0.866 * fo * D["ocean_60"]["trend"],
+                                                             "ci95": [0.866 * fo * x for x in D["ocean_60"]["ci95"]]},
+           "land_contribution_airs_referenced_60S60N": {"value": fl * X["trend"] / 2, "ci95": [fl * x / 2 for x in X["ci95"]]}}
+    out["check_pass"] = abs(out["check_recombined_D_all60"] - out["stored_D_all60"]) <= 0.002
+    (OD / "posthoc_area.json").write_text(json.dumps(out, indent=1, default=float)); print(json.dumps(out, indent=1, default=float))
+
+
 if __name__ == "__main__":
-    main()
+    posthoc_area() if "--posthoc-area" in sys.argv else main()

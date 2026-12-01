@@ -1,0 +1,29 @@
+{
+ "label": "post hoc, not registered (2026-12-01)",
+ "ocean_fraction_60S60N": 0.7370816715772919,
+ "land_fraction_60S60N": 0.26291832842270824,
+ "check_recombined_D_all60": 0.09003096539082717,
+ "stored_D_all60": 0.08872968729493297,
+ "ocean_only_contribution_60S60N": {
+  "value": 0.03245825371702252,
+  "ci95": [
+   0.010584852796558727,
+   0.0543316546374863
+  ]
+ },
+ "ocean_only_contribution_global_poles_unbiased": {
+  "value": 0.028108847718941496,
+  "ci95": [
+   0.009166482521819858,
+   0.04705121291606313
+  ]
+ },
+ "land_contribution_airs_referenced_60S60N": {
+  "value": 0.013799334503305762,
+  "ci95": [
+   -0.01789591765723302,
+   0.045494586663844545
+  ]
+ },
+ "check_pass": true
+}

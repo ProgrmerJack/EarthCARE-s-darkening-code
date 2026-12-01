@@ -615,12 +615,16 @@ def p_lw_series(a, title):
 def p_ebaf(a, title):
     R, M = _j("outputs/g101e/result.json"), _j("outputs/g104/posthoc_fixed_cells.json")["regions"]
     rows = [("tropical ocean", "ocean_trop"), ("extratropical ocean", "ocean_extrop"), ("land", "land_60"), ("60° S-60° N", "all_60")]
+    # G105 (registered): AIRS on Aqua confirms the artefact over extratropical ocean, not over land, so land and 60S-60N are muted
+    g105 = {"ocean_extrop": "confirmed by AIRS (G105)", "land_60": "not confirmed by AIRS (G105)", "all_60": "upper case (land included)"}
     for k, (lab, r) in enumerate(rows):
-        o = R["partB"][r]["W2_w0.5"]; m = M[r]["W2"]["D"]
-        _hrow(a, -k, o["D"]["trend"], *o["D"]["ci95"], INK)                             # registered: fixed-region EBAF vs daily-cell CERES
-        _hrow(a, -k - 0.32, m["trend"], *m["ci95"], INK, hollow=True)                    # post hoc: fixed cells, cell-month means
-        a.plot(o["P"], -k - 0.16, marker="|", ms=16, mew=2, color=SONDE)
-        a.text(-0.36, -k - 0.16, lab, ha="right", va="center", fontsize=6.3, color=INK)
+        o = R["partB"][r]["W2_w0.5"]; m = M[r]["W2"]["D"]; col = MUTED if r in ("land_60", "all_60") else INK
+        _hrow(a, -k, o["D"]["trend"], *o["D"]["ci95"], col)                             # registered: fixed-region EBAF vs daily-cell CERES
+        _hrow(a, -k - 0.32, m["trend"], *m["ci95"], col, hollow=True)                    # post hoc: fixed cells, cell-month means
+        a.plot(o["P"], -k - 0.16, marker="|", ms=16, mew=2, color=SONDE if col == INK else MUTED)
+        a.text(-0.36, -k - 0.16, lab, ha="right", va="center", fontsize=6.3, color=col)
+        if r in g105:
+            a.text(0.395, -k + 0.22, g105[r], ha="right", va="center", fontsize=5.2, color=col, style="italic")
     a.plot([], [], marker="|", ls="none", ms=9, mew=2, color=SONDE, label="predicted from the artefact")
     a.plot([], [], "o", ls="none", ms=5, color=INK, label="registered (cells differ)")
     a.plot([], [], "o", ls="none", ms=5, mfc=SURF, mec=MUTED, label="fixed cells (post hoc)")

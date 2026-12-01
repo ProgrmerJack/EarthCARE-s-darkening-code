@@ -12539,3 +12539,10 @@ Defects and corrections:
   but G105 does not test it). "AIRS sees the same broadband day-night trend" is corrected to: the CERES broadband day-night trend is
   not distinguishable from AIRS's (−0.120 against +0.047; X +0.168 [−0.102, +0.438]). What stands: over land the window residual is
   not a demonstrated broadband record bias; a broadband bias of up to about +0.44 there is not excluded.
+
+### G105 post hoc: area-weighted contributions (2026-12-01, post hoc, not registered)
+Arithmetic on stored results, fixed before computing: ocean and land area fractions of 60° S-60° N from the cells and cos-lat weights of
+G104's regions; the ocean-only contribution = ocean fraction × G104's fixed-cell ocean D (with its interval); global = × 0.866 (polar
+caps unbiased); the AIRS-referenced land contribution = land fraction × X(land_60, 2003-2019)/2 (a daytime-only bias enters the
+two-overpass mean, which EBAF follows, at half weight; the night leg does not drift). Check: ocean fraction × D_ocean + land fraction ×
+D_land reproduces the stored 60° S-60° N D within 0.002. `scripts/g105_land_airs.py --posthoc-area` -> `outputs/g105/posthoc_area.json`.
