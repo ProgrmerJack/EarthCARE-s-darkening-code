@@ -474,5 +474,44 @@ def posthoc_projection():
     (OD / "posthoc_projection.json").write_text(json.dumps(out, indent=1, default=float)); print(json.dumps(out, indent=1, default=float))
 
 
+def posthoc_projection_ci():
+    """Post-hoc (2026-12-01; plan entry "G104 post hoc: intervals for the 2001-2023 projection"): 24-month moving-block bootstrap
+    intervals for every end member of posthoc_projection(), drawn exactly as block_ci() (B 2000, seed 104), each draw extended as the
+    projection extends the observed series. Check: the continue-both member reproduces block_ci of the 2003-2019 series."""
+    sr = json.loads((OD / "posthoc_wn_check.json").read_text())["series_all60"]
+    y = np.array(sr["D_anom"]); n = len(y); t = np.arange(n) / 120.0
+    yrs = pd.date_range("2001-01", "2023-12", freq="MS"); ym = list(yrs.strftime("%Y-%m")); i0 = ym.index(sr["months"][0])
+    T = (np.arange(len(yrs)) - i0) / 120.0; tcap = (ym.index("2022-03") - i0) / 120.0; tend = (n - 1) / 120.0
+
+    def project(yy, pre, post):
+        b1, b0 = np.polyfit(t, yy, 1); x = np.empty(len(yrs)); x[i0:i0 + n] = yy
+        x[:i0] = b0 if pre == "flat" else b0 + b1 * T[:i0]
+        pt = T[i0 + n:]
+        x[i0 + n:] = (b0 + b1 * tend if post == "flat" else b0 + b1 * pt if post == "continue_to_2023" else b0 + b1 * np.minimum(pt, tcap))
+        return float(np.polyfit(T, x, 1)[0])
+    members = [(pre, post) for pre in ("flat", "continue") for post in ("flat", "continue_to_2022-03", "continue_to_2023")]
+    # draws exactly as block_ci (same deseasonalising is not needed: D_anom is already deseasonalised; block_ci's month-mean removal
+    # on it changes nothing beyond rounding, checked below)
+    b = np.polyfit(t, y, 1); fit = np.polyval(b, t); r = y - fit; L, B = 24, 2000; nb = int(np.ceil(n / L))
+    rng = np.random.default_rng(104); draws = {m: np.empty(B) for m in members}
+    for i in range(B):
+        st_ = rng.integers(0, n - L + 1, nb); yb = fit + np.concatenate([r[a:a + L] for a in st_])[:n]
+        for m in members:
+            draws[m][i] = project(yb, *m)
+    months = pd.to_datetime(sr["months"]); ref = block_ci(y, months, (sr["months"][0], sr["months"][-1]))
+    out = {"label": "post hoc, not registered (2026-12-01)", "B": B, "block_months": L, "seed": 104, "members": {}}
+    for (pre, post), d in draws.items():
+        pt_ = project(y, pre, post); lo, hi = np.percentile(d, [2.5, 97.5])
+        out["members"][f"{pre}_before_2003|{post}_after_2019"] = {
+            "point_60S60N": pt_, "ci95_60S60N": [float(lo), float(hi)], "share_above_0p040_60S60N": float(np.mean(d > 0.040)),
+            "point_global": 0.866 * pt_, "ci95_global": [0.866 * float(lo), 0.866 * float(hi)],
+            "share_above_0p040_global": float(np.mean(0.866 * d > 0.040))}
+    cb = out["members"]["continue_before_2003|continue_to_2023_after_2019"]["ci95_60S60N"]
+    out["check_block_ci_reproduced"] = {"block_ci": ref, "continue_both": cb, "pass": bool(np.allclose(ref, cb, atol=2e-3))}
+    lo_all = min(v["ci95_60S60N"][0] for v in out["members"].values()); hi_all = max(v["ci95_60S60N"][1] for v in out["members"].values())
+    out["envelope_60S60N"] = [lo_all, hi_all]; out["envelope_global"] = [0.866 * lo_all, 0.866 * hi_all]
+    (OD / "posthoc_projection_ci.json").write_text(json.dumps(out, indent=1, default=float)); print(json.dumps(out, indent=1, default=float))
+
+
 if __name__ == "__main__":
-    posthoc_night() if "--posthoc-night" in sys.argv else posthoc_identity() if "--posthoc-identity" in sys.argv else posthoc_syn_overpass() if "--posthoc-syn-overpass" in sys.argv else posthoc_mask_dayb() if "--posthoc-mask-dayb" in sys.argv else posthoc_fixed_cells() if "--posthoc-fixed-cells" in sys.argv else posthoc_wn_check() if "--posthoc-wn-check" in sys.argv else posthoc_projection() if "--posthoc-projection" in sys.argv else main()
+    posthoc_night() if "--posthoc-night" in sys.argv else posthoc_identity() if "--posthoc-identity" in sys.argv else posthoc_syn_overpass() if "--posthoc-syn-overpass" in sys.argv else posthoc_mask_dayb() if "--posthoc-mask-dayb" in sys.argv else posthoc_fixed_cells() if "--posthoc-fixed-cells" in sys.argv else posthoc_wn_check() if "--posthoc-wn-check" in sys.argv else posthoc_projection() if "--posthoc-projection" in sys.argv else posthoc_projection_ci() if "--posthoc-projection-ci" in sys.argv else main()

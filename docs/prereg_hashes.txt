@@ -1,4 +1,4 @@
-# Public copy, checked when this copy was built: with the rule below, the hashes of G33, G41, G58, G59, G62, G61, G65, G66, G67, G67b, G68, G69, G71, G72, G73, G74, G75, G76, G76b, G77, G78, G77b, G79, G81, G79a, G81a, G84, G82, G85, G85b, G86, G79b, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G99, G100, G98, G101, G101b, G101c, G101e, G102, G103, G104 reproduce from this file.
+# Public copy, checked when this copy was built: with the rule below, the hashes of G33, G41, G58, G59, G62, G61, G65, G66, G67, G67b, G68, G69, G71, G72, G73, G74, G75, G76, G76b, G77, G78, G77b, G79, G81, G79a, G81a, G84, G82, G85, G85b, G86, G79b, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G99, G100, G98, G101, G101b, G101c, G101e, G102, G103, G104, G105 reproduce from this file.
 # The others do not: they were taken over other spans, or their text differs in this copy (a passage withheld, or an
 # attribution replaced by the public source it came from), or the wording describing
 # how reviews and runs were carried out was edited on 2026-12-01 (no registered test, input, threshold or decision
@@ -132,3 +132,4 @@
 2026-11-28T10:12:40Z G102 pre-registration text sha256 d581f575400dcb5e3bfd0fe4e35ca08efb670a80bf5119b20372b4a88da69e03
 2026-11-28T10:13:15Z G103 pre-registration text sha256 c6de4bce280f283279f3ac25aac1621e7233d466214a0586da05c80b591d7fd9
 2026-11-28T10:13:29Z G104 pre-registration text sha256 cd6a8462b763bca60c30e4bf30cdce2c1d5e12d2e557d00d95ce71b7b2cb37a3
+2026-12-01T13:28:38Z G105 pre-registration text sha256 a53b5d1711118ee8eb88ceed72eca108bd617bc8a7d123a42452222b83041be6 (rule at the top of this file)

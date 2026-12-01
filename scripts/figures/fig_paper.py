@@ -474,7 +474,7 @@ def _req92():
 # ================================================================================================ v1.0 manuscript (2026-11-28)
 # Two pillars: temperature records (Fig. 1, 2) and radiometric stability (Fig. 3, 4). Values through tools/claim_ledger.get or the
 # committed JSONs; hollow markers = post hoc. Run: .venv/bin/python scripts/figures/fig_paper.py --v1 -> outputs/figures/v1_fig{1..4}_*.*,
-# v1_ed_fig{6..8}_*.* (Extended Data Figs 1-5 are --extended).
+# v1_ed_fig6_designs.*, v1_supp_fig{1,2}_*.* (Supplementary Figs 1, 2; Extended Data Figs 1-5 are --extended).
 REA = {"era5": (SONDE, "s"), "merra2": (NHC, "D"), "jra3q": (MUTED, "^")}
 
 
@@ -644,16 +644,16 @@ def vfig4():
 
 
 def ved_figs():
-    rfig2("v1_ed_fig6_methods")
+    rfig2("v1_supp_fig1_methods")
     fig = plt.figure(figsize=(7.2, 6.0)); gs = fig.add_gridspec(2, 2, wspace=0.55, hspace=0.6)
     a = fig.add_subplot(gs[0, 0]); b = fig.add_subplot(gs[0, 1]); c = fig.add_subplot(gs[1, :])
     p_aerosol(a); p_regimes(b); p_models(c, "c  Models and the 40-60° S darkening")
-    save(fig, "v1_ed_fig7_aerosol_models")
+    save(fig, "v1_supp_fig2_aerosol_models")
     fig, b = plt.subplots(1, 1, figsize=(3.4, 2.8)); p_designs(b, "Power-gated designs")
     for t in b.texts:   # second attempts labelled as such (registered after a first design failed)
         t.set_text({"OMI, paired\nwith CERES": "OMI, paired with\nCERES (2nd attempt)", "MODIS drizzle\nindex": "MODIS drizzle\nindex (2nd attempt)",
                     "MODIS ice τ\n(S − T)": "MODIS ice τ (S − T)\n(2nd attempt)"}.get(t.get_text(), t.get_text()))
-    save(fig, "v1_ed_fig8_designs")
+    save(fig, "v1_ed_fig6_designs")
 
 
 # ================================================================================================ Extended Data (2026-11-25)

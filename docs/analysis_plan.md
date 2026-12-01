@@ -12415,3 +12415,127 @@ archive, the JRA-3Q record, a public record or a restricted manifest. Defects fo
   from-scratch rebuild. `p1g/nd_continuity.json` (six NOAA-20 keys missing, values within 1.1e-7), `g7/residual_aerosol.json` and
   `g8/sh_residual.json` (within 2.5e-6; from before the one-BLAS-thread setting) and G88's check value were older than the code and
   were regenerated, matching the rerun.
+
+# G105 (pre-registered 2026-12-01T13:28:38Z; script `scripts/g105_land_airs.py`, outputs `outputs/g105/`): over extratropical land, is the CERES Aqua daytime-longwave residual a CERES artefact or a real change of the day-night longwave seen by an independent spectral sounder?
+**Why.** The 60° S-60° N excess of EBAF OLR over the shortwave-free estimate (+0.089 W m⁻² dec⁻¹, post hoc, fixed cells) is two-thirds
+land. Over land the window-channel argument is weaker (day-time window slope 15 % below night-time; morning and afternoon views), and the
+manuscript says a real change of the land diurnal cycle is not excluded without spectral data. AIRS flies on Aqua with CERES, sees the
+same cells at the same 13:30 and 01:30 local times, has no shortwave channel and no total-minus-shortwave subtraction, and its daily
+day and night OLR are already extracted for the same four days per month. An external editorial assessment (2026-12-01) named land as
+the main vulnerability.
+**Known before registration.** G101b (2003-2021, the same matched days, 60° S-60° N land as one region): CERES day − night LW trend
++0.165, AIRS OLR_A − OLR_D +0.162, their difference L +0.002 [−0.201, +0.206]; extratropical ocean L +0.357 [+0.21, +0.50]
+(CERES day − night +0.319, AIRS −0.038). G101b's review: AIRS clear-sky ClrOLR_A − ClrOLR_D drifts by −0.209 [−0.286, −0.132] over
+ocean in every band. G101c (CERES only, 4-day sample, 2003-2021): extratropical-ocean window residual +0.301 [0.223, 0.379]; land
+residual from the window regression (land_60, wnr, night slope) is in `outputs/g101c/result.json`. Manuscript (G101e post hoc,
+every-day sample, 2003-2019): extratropical land residual +0.51 (Aqua), +0.50 (Terra). Not computed before this registration: any
+quantity below on the extratropical-land subset of the matched sample, or over 2003-2019 on the matched sample.
+**Inputs.** `data/extract/ssf1deg_hour_aqua_lwwn_4day` (CERES SSF1deg-Hour Aqua Ed4A, days 1, 8, 15, 22: lw_day, lw_night,
+wnr_day, wnr_night), `data/extract/airs_olr_daily` (AIRS3STD v7: OLR_A, OLR_D, ClrOLR_A, ClrOLR_D), the ERA5 land-sea mask as in
+G101b (`g101_lw_leak.lsm_on`). Matched cell-days: all six of CERES lw_day, lw_night, wnr_day, wnr_night and AIRS OLR_A, OLR_D present.
+Regions: extratropical land (land fraction ≥ 0.5, 30° ≤ |lat| ≤ 60°, primary); extratropical ocean (land fraction < 0.5, same
+latitudes, control); land 60° S-60° N (comparison with G101b). Window 2003-01 to 2019-12 (primary, the EBAF comparison's window);
+2003-01 to 2021-12 (sensitivity).
+**Statistics** (regional area-weighted daily means on matched cell-days, averaged to months; trends by G101b's `trend_ci`: OLS on
+deseasonalised monthly anomalies, AR(1)-adjusted 95 % interval, per decade).
+- A = trend(dLW − b·dWN): the CERES window residual on the matched sample (d = day − night; b = night-time LW-on-WN slope of the
+  region over 2003-2007, as G101c).
+- X = trend(dLW − dAIRS), dAIRS = OLR_A − OLR_D: the part of the CERES day-night trend that AIRS does not see.
+- Descriptive, registered: trend(dAIRS); trend(CERES lw_night − AIRS OLR_D) (night leg); trend(ClrOLR_A − ClrOLR_D) (AIRS clear-sky
+  day-night stability); X/A with its interval by the ratio of the bounds (descriptive only).
+**Verification (before any X or A is printed).**
+- v1: matched days cover ≥ 190 of the 204 months 2003-2019.
+- v2: over extratropical land in 2017, |mean CERES lw_day − AIRS OLR_A| and |mean lw_night − OLR_D| ≤ 10 W m⁻² (as G101b v3).
+- v3: an injected +0.1 W m⁻² dec⁻¹ ramp in dLW is recovered in X within ±0.01.
+- v4: A computed on the CERES-only sample (no AIRS matching) for land_60, 2003-2021, equals G101c's stored land_60 `L_WN_night_b`
+  (wnr) to 1e-6 (the residual is built as in G101c).
+**Power gate.** The projected 95 % half-width of X over extratropical land (AR(1) from the detrended series; the trend itself not
+printed) must be below |A|/2 on the same region; else stop with "not run (power)".
+**Decision (extratropical land, 2003-2019).**
+- Validity of AIRS as arbiter, judged on the control: on extratropical ocean, where the artefact is accepted as CERES-side, X's
+  interval must exclude 0 and contain A. If not: "AIRS cannot arbitrate".
+- If valid: "CERES artefact over land" if X's interval excludes 0 and contains A; "real day-night change (not a CERES artefact)" if
+  X's interval contains 0 and excludes A; "partly CERES" if it excludes both (X/A reported); "undetermined" if it contains both.
+- What would show the approach wrong: an AIRS night leg that drifts against CERES over land (trend of lw_night − OLR_D with |trend|
+  > 0.1 and interval excluding 0) makes the land verdict "undetermined" whatever the rule gives, because the arbiter's own day-night
+  difference is then unstable there.
+**Use.** The verdict decides how the manuscript states the land part of the EBAF longwave excess: kept as a record bias ("CERES
+artefact"), removed from the bias and the claim re-centred on the ocean ("real"), or stated as unresolved ("undetermined").
+
+### G104 post hoc: intervals for the 2001-2023 projection (2026-12-01, post hoc, not registered)
+The projections onto the constraint's 2001-2023 window (`posthoc_projection`, +0.080 to +0.089 over 60° S-60° N, +0.069 to +0.077
+globally if the polar caps carry no bias) were point values. Method, fixed before computing: for each of the six end members, the
+2003-2019 fixed-cell D series (`posthoc_wn_check.json`) is resampled by the same 24-month moving-block bootstrap as `block_ci` (2000
+draws, seed 104, residuals about the fitted 2003-2019 line), each draw is extended exactly as `posthoc_projection` extends the
+observed series (anchored on that draw's own fitted line), and the 2001-2023 trend is recomputed; the 2.5-97.5 percentiles give the
+interval. The global version scales by the same factor 0.866. Check: the end member that continues the line at both ends equals the
+2003-2019 slope, so its interval must reproduce `block_ci` of the same series ([0.038, 0.139] in `posthoc_fixed_cells.json`). Reported
+with each interval: the share of draws above the longwave exclusion's margin of 0.040 (descriptive).
+
+### G105 result (2026-12-01; `outputs/g105/result.json`, log `outputs/logs/g105.log`; separate review pending)
+**Verification.** v1 204 of 204 months; v2 2017 levels over extratropical land differ by 2.0 W m⁻² (day) and 2.0 (night); v3 injected
+ramp recovered as 0.0997; v4 A on the CERES-only sample reproduces G101c's land_60 value exactly (0.158194). All passed.
+**Power.** Half-width of X over extratropical land 0.270 against |A|/2 = 0.305: passed.
+
+| Region, window | A (CERES window residual) | X (CERES − AIRS, day − night) | CERES d | AIRS d | night leg | AIRS clear d |
+|---|---|---|---|---|---|---|
+| Extratropical land 2003-2019 | **+0.610 [+0.355, +0.866]** | **+0.168 [−0.102, +0.438]** | +0.047 | −0.120 | +0.008 [−0.172, +0.187] | +0.108 |
+| Extratropical land 2003-2021 | +0.339 [+0.088, +0.590] | +0.092 [−0.132, +0.317] | +0.211 | +0.118 | +0.043 | +0.289 |
+| Extratropical ocean 2003-2019 | **+0.360 [+0.277, +0.442]** | **+0.405 [+0.236, +0.574]** | +0.320 | −0.085 | +0.021 | −0.191 [−0.296, −0.085] |
+| Extratropical ocean 2003-2021 | +0.331 [+0.250, +0.412] | +0.354 [+0.206, +0.501] | +0.315 | −0.038 | +0.014 | −0.188 |
+| Land 60° S-60° N 2003-2019 | +0.430 [+0.189, +0.672] | +0.105 [−0.136, +0.346] | +0.051 | −0.054 | −0.010 | +0.009 |
+| Land 60° S-60° N 2003-2021 | +0.179 [−0.053, +0.412] | +0.001 [−0.202, +0.205] | +0.164 | +0.162 | +0.010 | +0.139 |
+
+(W m⁻² dec⁻¹, AR(1) 95 % intervals; d = 13:30 − 01:30.)
+**Ocean control: valid** (X excludes 0 and contains A). **Registered decision: "real day-night change (not a CERES artefact)"** over
+extratropical land: X contains 0 and excludes A; the night leg does not drift against CERES.
+**Reading.**
+- Over extratropical land CERES's own window regression predicts that daytime broadband LW should have fallen relative to night
+  (b·dWN trend ≈ −0.56), and the broadband did not (+0.05). AIRS, with no shortwave channel and no subtraction, sees the same broadband
+  day-night trend as CERES. The land residual is therefore a change in the day-night relation between broadband and window longwave
+  (surface or near-surface), not a CERES error that AIRS would see; the window-based shortwave-free estimate misreads it as an artefact.
+- Over extratropical ocean AIRS reproduces the CERES artefact (X ≈ A). The ocean artefact also stands on CERES's own window channel and
+  the different timing in Aqua and Terra (G101c-G101e), independently of AIRS. Caveat: AIRS's clear-sky day-night OLR drifts over ocean
+  (−0.19), so the ocean control's agreement is partly AIRS-dependent.
+- Consequence for the longwave claim: the land two-thirds of the 60° S-60° N EBAF excess (+0.089) is not a demonstrated record bias. The
+  demonstrated bias is the ocean's: +0.114 [0.085, 0.143] over extratropical ocean and +0.044 [0.014, 0.074] over all ocean 60° S-60° N
+  (block bootstrap [−0.003, +0.090]), at the margin of 0.040. X over land (+0.17, interval −0.10 to +0.44) is the direct estimate of a
+  CERES daytime broadband bias there and does not exclude one.
+- Limits: AIRS OLR is a retrieval product (G100: AIRS day and night temperature drifts differ by about 0.025 K dec⁻¹ at 700 hPa); 4-day
+  sample; X's interval is wide (power passed narrowly).
+
+### G104 post hoc: projection intervals, result (2026-12-01; `outputs/g104/posthoc_projection_ci.json`)
+Check passed: the continue-both member reproduces `block_ci` of the 2003-2019 series (0.038002, 0.138841).
+
+| End member | 60° S-60° N, W m⁻² dec⁻¹ [95 % block] | share > 0.040 | globe, polar caps unbiased |
+|---|---|---|---|
+| flat before 2003; flat after 2019 | +0.080 [+0.034, +0.124] | 0.953 | +0.069 [+0.029, +0.108] |
+| flat before 2003; continue_to_2022-03 after 2019 | +0.085 [+0.037, +0.133] | 0.962 | +0.074 [+0.032, +0.115] |
+| flat before 2003; continue_to_2023 after 2019 | +0.087 [+0.037, +0.136] | 0.965 | +0.075 [+0.032, +0.118] |
+| continue before 2003; flat after 2019 | +0.081 [+0.035, +0.127] | 0.956 | +0.071 [+0.030, +0.110] |
+| continue before 2003; continue_to_2022-03 after 2019 | +0.087 [+0.037, +0.136] | 0.966 | +0.076 [+0.032, +0.118] |
+| continue before 2003; continue_to_2023 after 2019 | +0.089 [+0.038, +0.139] | 0.967 | +0.077 [+0.033, +0.120] |
+
+Envelope: 60° S-60° N [0.034, 0.139], globe [0.029, 0.120].
+**Reading.** These projections are of the 60° S-60° N excess, two-thirds of which is land; after G105 the land part is not a
+demonstrated record bias, so they are an upper case of the projected bias, not its estimate. The demonstrated (ocean) part was not
+projected.
+
+**G105 review (2026-12-01, separate pass, own code; read-only).** Registration hash matches; script unchanged since d00094b (before the
+run). Every stored value recomputed to 4 decimals (A, X, night leg, b, power gate), b·trend(dWN) = 31.52 × −0.0179 = −0.564 over
+extratropical land; OLR_A is the daytime pass and d = day − night has the same sign on both sides (NH land day − night: January CERES
++10.35, AIRS +9.69; July +16.96, +18.05 W m⁻²). Post-hoc sensitivities (extratropical land, 2003-2019): the decision stays "real" with the
+latitude boundary at 25° or 35°, land fraction ≥ 0.8 or ≥ 0.95, box-mean land fraction, NH only, cells matched on ≥ 90 % of days, and
+windows 2004-2019, 2003-2018, 2003-2020; it becomes "undetermined" with the boundary at 40° (A 0.501 just inside X's upper end 0.505)
+and for the SH alone (A ≈ 0.03). trend(dAIRS − b·dWN), i.e. A − X: land +0.443 [0.210, 0.676] (2003-2019), +0.247 [0.038, 0.456]
+(2003-2021); ocean −0.046 [−0.184, 0.092]. Matched cells per day and AIRS retrieval counts have no trend.
+Defects and corrections:
+- D1 (decision unaffected): the registered descriptive "X/A with its interval by the ratio of the bounds" was not written. Added to the
+  script and rerun on 2026-12-01; every other stored value is identical. Extratropical land 2003-2019 X/A 0.275 [−0.168, 0.717];
+  extratropical ocean 1.127 [0.657, 1.597].
+- D2 (the reading above overstates): all of A comes from the CERES window channel's day-night trend, and AIRS has no window
+  measurement, so G105 cannot separate a real change in the day-night relation between window and broadband longwave from a
+  day-time drift of the CERES window channel over land (Terra's similar land residual, +0.50, argues against a single-instrument drift,
+  but G105 does not test it). "AIRS sees the same broadband day-night trend" is corrected to: the CERES broadband day-night trend is
+  not distinguishable from AIRS's (−0.120 against +0.047; X +0.168 [−0.102, +0.438]). What stands: over land the window residual is
+  not a demonstrated broadband record bias; a broadband bias of up to about +0.44 there is not excluded.

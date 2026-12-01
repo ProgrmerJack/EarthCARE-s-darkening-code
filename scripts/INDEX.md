@@ -212,6 +212,7 @@ the file is in the folder listed here.
 | `g101d_ebaf_transfer.py` | G101d (docs/analysis_plan.md, pre-registered 2026-11-27T18:54:26Z; sha256 in docs/prereg_hashes.txt): does G101c's daytime-LW artefact appear in Terra, and d... |
 | `g103_config_lock.py` | G103 (docs/analysis_plan.md, pre-registered 2026-11-28T10:13:15Z; sha256 in docs/prereg_hashes.txt): are the CERES daytime-LW artefact and Terra's tropical r... |
 | `g104_ebaf_offset.py` | G104 (docs/analysis_plan.md, pre-registered 2026-11-28T10:13:29Z; sha256 in docs/prereg_hashes.txt): is the common offset between EBAF and the SW-free CERES ... |
+| `g105_land_airs.py` | G105 (docs/analysis_plan.md, pre-registered 2026-12-01T13:28:38Z; sha256 in docs/prereg_hashes.txt): over extratropical land, is the CERES Aqua daytime-longw... |
 
 ## `scripts/statistics/`: Calibration of the trend intervals
 

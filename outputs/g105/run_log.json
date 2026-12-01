@@ -1,0 +1,34 @@
+{
+ "utc": "2026-12-01T13:41:18Z",
+ "command": "scripts/g105_land_airs.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "7d8034238d9c78e4edf89796bca06dfaf36b5690",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "SSF1deg-Hour Aqua Ed4A LW + WN day/night (4-day sample)",
+   "AIRS3STD v7 OLR day/night",
+   "ERA5 LSM"
+  ]
+ },
+ "days": "1,8,15,22",
+ "base": [
+  "2003-01-01",
+  "2007-12-31"
+ ],
+ "window": [
+  "2003-01",
+  "2019-12"
+ ],
+ "sensitivity": [
+  "2003-01",
+  "2021-12"
+ ]
+}

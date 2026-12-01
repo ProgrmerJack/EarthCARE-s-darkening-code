@@ -31,12 +31,20 @@ things were decided are in `docs/analysis_plan.md` (pre-registrations are dated 
   which excludes an occultation-record step. No loss of occultation density at the step (Q 0.91). What changed in MERRA-2: unknown.
 - **CERES production configurations (G103).** Registered: not configuration-locked (power only 0.11). Terra's tropical residual fits
   the configuration dates better than 1999 of 2000 random sets: consistent with, not shown to be, locked (exploratory).
+- **Land against AIRS (G105, registered 2026-12-01; reviewed).** CERES Aqua against AIRS on Aqua, matched cell-days 2003-2019:
+  over extratropical ocean (control) AIRS reproduces the CERES artefact (X +0.405 vs A +0.360); over extratropical land X +0.168
+  [−0.102, +0.438] against A +0.610: decision "real day-night change (not a CERES artefact)" (robust to boundaries 25°/35°, masks,
+  NH only, windows; undetermined at 40°). G105 cannot separate a real window-broadband change from a daytime window-channel drift
+  over land. Current state of the longwave claim: the demonstrated EBAF bias is the ocean's (+0.044 [0.014, 0.074], at the 0.040
+  margin; extratropical ocean +0.114); over land a broadband bias is neither shown nor excluded (up to ~+0.44); the 60° S-60° N
+  excess (+0.089) and its 2001-2023 projections (+0.080 to +0.089; block 95 % intervals 0.034-0.139, post hoc) are an upper case.
+  The longwave half of the exclusion stays unverified, now because the ocean bias sits at the margin and land is unconstrained.
 - **EBAF offset (G104).** Inherited from SYN1deg (EBAF − SYN1deg 24-h LW trend < 0.015 in every region); it lies between SYN1deg's
   24-hour mean and the two-overpass estimate; EBAF's adjustment is not the source.
 - **External-audit response (2026-11-28, post hoc).** Temporal (block-bootstrap) intervals leave every radiosonde rejection
   standing (ERA5 2003-2017 −0.033 [−0.054, −0.012]). ERA5-only attribution: z 5.13, shares 34 %/13 %, step-removed share 45 %, and the
   40-60° bands still brighten. Over 60° S-60° N the daytime-LW artefact predicts P = +0.085 [+0.048, +0.121] (conservative) in EBAF,
-  twice the 0.040 margin; EBAF's D = +0.028 only because O = −0.057 cancels it; the Aqua − Terra night-LW trend (+0.011 [−0.092,
+  twice the 0.040 margin (60° S-60° N; superseded by G105: the land part is not a demonstrated bias); EBAF's D = +0.028 only because O = −0.057 cancels it; the Aqua − Terra night-LW trend (+0.011 [−0.092,
   +0.114]) makes the shortwave-free estimate as uncertain as O, so which side carries O is open. Land slope check passes (15 %
   < 30 %). G50 withdrawn in the manuscript for Terra + Aqua (G50-P). Stage 0c: area-mean insolation gives 0.240 (half the gap).
     Not found: any public MERRA-2 or NWS network change in late 2017.
@@ -58,7 +66,7 @@ things were decided are in `docs/analysis_plan.md` (pre-registrations are dated 
 - **Fourth audit (2026-11-29, post hoc): composition-free confirmation.** On a fixed set of cells (cell-month means; every cell
   60° S-60° N qualifies every month), EBAF tracks CERES's own two-overpass average (O +0.006) and exceeds the shortwave-free estimate by
   +0.089 [+0.051, +0.127] over 60° S-60° N, 2003-2019 (24-month block bootstrap [+0.038, +0.139]; P +0.082): about twice the 0.040
-  margin, with the autocorrelation-robust lower bound near the margin; +0.066 from 2006. Extratropical ocean +0.114 (block [+0.077,
+  margin, with the autocorrelation-robust lower bound near the margin (superseded by G105: two-thirds of it is land, not a demonstrated bias); +0.066 from 2006. Extratropical ocean +0.114 (block [+0.077,
   +0.151]); land +0.219; ocean +0.044 (block [−0.003, +0.090]). Fixed-cell L agrees within 0.01 with the daily-sample L (Aqua 0.187 vs 0.196, Terra 0.142 vs 0.143). Over land the instruments
   depart at different times (Aqua +0.74 in 2003-2014, Terra +2.6 in 2015-2019).
 - **Third audit (2026-11-29, post hoc): EBAF carries the daytime-LW artefact.** The registered offset O was a cell-sampling mismatch
