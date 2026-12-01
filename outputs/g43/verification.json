@@ -1,0 +1,18 @@
+{
+ "item1_g42_ocean_albedo_step": {
+  "here": -0.0030256711668296865,
+  "ci95": 0.0008284730714747301,
+  "committed_g42": -0.0030454783166015366,
+  "tolerance": 0.00015,
+  "passed": true
+ },
+ "item2_synthetic": {
+  "trials": 1000,
+  "noise_sd": 0.004,
+  "lag1": 0.3,
+  "coverage_of_imposed_step": 0.912,
+  "null_called_darkens": 0.045,
+  "passed": true
+ },
+ "passed": true
+}

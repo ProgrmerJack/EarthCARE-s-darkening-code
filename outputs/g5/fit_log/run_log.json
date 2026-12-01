@@ -1,0 +1,21 @@
+{
+ "utc": "2026-12-01T06:06:30Z",
+ "command": "scripts/g5_ccf_ensemble.py fit",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "46349cc2f4f93d84b8f85bc170b3350f45a447c9",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g5/ccf5.nc",
+   "outputs/g5/target5.nc"
+  ],
+  "missing_sources": []
+ }
+}

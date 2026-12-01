@@ -1,0 +1,18 @@
+{
+ "utc": "2026-10-29T13:38:18Z",
+ "command": "scripts/p1a_t6_inhomogeneity.py",
+ "python": "3.13.17",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "07cbfcfcbf5f81f96101238649a156e6b788ec05",
+ "git_dirty": true,
+ "inputs": {
+  "modis": "data/extract/myd08_m3x",
+  "fbct": "data/extract/fbct42_ta_4a"
+ }
+}

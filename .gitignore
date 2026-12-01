@@ -1,0 +1,12 @@
+.env
+*.netrc
+.venv/
+__pycache__/
+*.egg-info/
+.tools/
+data/*
+!data/README.md
+outputs/**/*.nc
+outputs/**/*.zarr
+outputs/**/*.png.tmp
+outputs/logs/

@@ -1,0 +1,25 @@
+{
+ "utc": "2026-11-16T17:03:10Z",
+ "command": "scripts/g50p_scene.py run",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "0366ef9e0d6b5aa8f6d3b168481b3f31366258b9",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/extract/scarab_l2b",
+   "data/extract/ssf1deg_hour_terra",
+   "data/extract/ssf1deg_hour_aqua",
+   "data/extract/ssf1deg_hour_aqua_sh",
+   "data/extract/syn1deg_mhour",
+   "outputs/g50/coincident.json",
+   "outputs/g45/joint_budget.json"
+  ]
+ }
+}

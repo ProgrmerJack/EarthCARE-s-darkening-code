@@ -1,0 +1,21 @@
+{
+ "seed": 20261118,
+ "nsim": 2000,
+ "halfwidth_limit_pct": 0.5,
+ "design_months": 84,
+ "series": {
+  "aqua_qS": {
+   "n_months_2007_2014": 96,
+   "resid_sd_pct": 0.29212353021020565,
+   "lag1_floored": 0.7659057142052822,
+   "median_halfwidth_step_pct": 0.32572066075134365
+  },
+  "terra_qS_minus_qT": {
+   "n_months_2007_2014": 96,
+   "resid_sd_pct": 0.3131691928764572,
+   "lag1_floored": 0.7702515518851829,
+   "median_halfwidth_step_pct": 0.3543517175768265
+  }
+ },
+ "run_allowed": true
+}

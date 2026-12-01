@@ -1,0 +1,23 @@
+{
+ "utc": "2026-11-12T15:47:10Z",
+ "command": "scripts/g35_independent_step.py b",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "f9566c1c05a1adaa8e3859429b41112447aff75e",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/extract/misr_mal_spec",
+   "data/raw/ceres_ebaf_ed4.2.1",
+   "data/extract/cldprop_snpp",
+   "data/extract/cldprop_aqua"
+  ]
+ },
+ "stage": "b"
+}

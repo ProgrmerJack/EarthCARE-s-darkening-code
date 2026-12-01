@@ -1,0 +1,24 @@
+{
+ "utc": "2026-11-18T15:33:33Z",
+ "command": "scripts/g62_class_feedback.py run",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "2328605c4ed8e6ba3d9088df7ba0aec2e6a52c4e",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g62/maps.nc",
+   "outputs/g5/ccf5.nc",
+   "outputs/g62/dccf"
+  ]
+ },
+ "stage": "run",
+ "seed": 20261120,
+ "nboot": 500
+}

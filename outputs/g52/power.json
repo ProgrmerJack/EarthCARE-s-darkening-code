@@ -1,0 +1,132 @@
+{
+ "design": {
+  "model": "calendar-month means removed, then a + b t + c H(t >= 2016-01); series C, M, D simulated as independent AR(1) (registered), plus a sensitivity with innovations correlated as the pre-2016 residuals are",
+  "residual_period": [
+   "2003-03",
+   "2015-12"
+  ],
+  "simulated_period": [
+   "2003-03",
+   "2019-12"
+  ],
+  "n_sim": 2000,
+  "seed": 20261117,
+  "true_steps_pct": {
+   "C": -1.02,
+   "M": -1.0791600000000001,
+   "D": 0.0
+  },
+  "s": 1.058,
+  "gate_median_ci_f_max": 0.5,
+  "gap_pattern": {
+   "C": 0,
+   "M": 0,
+   "D": 0
+  },
+  "n_months": 202
+ },
+ "residual_parameters_pre2016": {
+  "C": {
+   "var": 7.126777663265106e-05,
+   "sd": 0.008442024439235595,
+   "r1_raw": 0.20681796978096154,
+   "r1_used": 0.20681796978096154,
+   "n": 154
+  },
+  "M": {
+   "var": 0.0001431159122411962,
+   "sd": 0.011963106295657337,
+   "r1_raw": 0.1253527408964125,
+   "r1_used": 0.1253527408964125,
+   "n": 154
+  },
+  "D": {
+   "var": 5.634421434182363e-05,
+   "sd": 0.007506278328294497,
+   "r1_raw": 0.11867300278607627,
+   "r1_used": 0.11867300278607627,
+   "n": 154
+  }
+ },
+ "pre2016_residual_correlation_CMD": [
+  [
+   1.0,
+   0.7730986769794886,
+   -0.1286236046205439
+  ],
+  [
+   0.7730986769794886,
+   1.0,
+   0.007842818758079012
+  ],
+  [
+   -0.1286236046205439,
+   0.00784281875807901,
+   0.9999999999999999
+  ]
+ ],
+ "independent_registered": {
+  "median_ci_f": 0.8270610389940029,
+  "ci_f_5_95": [
+   0.526519188418365,
+   1.7911613891736373
+  ],
+  "median_f": 0.9882137225382914,
+  "f_5_95": [
+   0.3781977586574453,
+   1.9648866717248312
+  ],
+  "verdict_frequency": {
+   "no verdict (CERES step is not negative with its interval)": 0.015,
+   "the shift is in the independent instrument (real)": 0.07,
+   "the shift is not in MISR (CERES artefact)": 0.001,
+   "undetermined": 0.914
+  },
+  "paired": {
+   "median_ci_f": 0.8240298969110285,
+   "ci_f_5_95": [
+    0.5178175698514674,
+    1.787496824488065
+   ],
+   "verdict_frequency": {
+    "no verdict (CERES step is not negative with its interval)": 0.015,
+    "the shift is in the independent instrument (real)": 0.0715,
+    "the shift is not in MISR (CERES artefact)": 0.0005,
+    "undetermined": 0.913
+   }
+  }
+ },
+ "correlated_sensitivity": {
+  "median_ci_f": 0.8251354524579694,
+  "ci_f_5_95": [
+   0.5735953927254525,
+   1.4316467989139303
+  ],
+  "median_f": 0.9991603689140676,
+  "f_5_95": [
+   0.5820924066788737,
+   1.4441194017966996
+  ],
+  "verdict_frequency": {
+   "no verdict (CERES step is not negative with its interval)": 0.015,
+   "the shift is in the independent instrument (real)": 0.078,
+   "undetermined": 0.907
+  },
+  "paired": {
+   "median_ci_f": 0.8226342967024589,
+   "ci_f_5_95": [
+    0.5676577376816498,
+    1.4218572668125857
+   ],
+   "verdict_frequency": {
+    "no verdict (CERES step is not negative with its interval)": 0.015,
+    "the shift is in the independent instrument (real)": 0.081,
+    "undetermined": 0.904
+   }
+  }
+ },
+ "median_ci_f": 0.8270610389940029,
+ "run_allowed": false,
+ "decision": "run NOT made: median ci(f) > 0.5; the test is reported as unable to decide",
+ "wall_seconds": 8.989216089248657
+}

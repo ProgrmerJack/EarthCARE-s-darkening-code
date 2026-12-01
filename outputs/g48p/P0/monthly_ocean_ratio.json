@@ -1,0 +1,710 @@
+{
+ "2012-01": {
+  "ratio": 1.0713996005277813,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 865895.0
+ },
+ "2012-02": {
+  "ratio": 1.037628388215356,
+  "days": 29,
+  "valid_month": true,
+  "n_ocean": 860361.0
+ },
+ "2012-03": {
+  "ratio": 1.041376793972832,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 873352.0
+ },
+ "2012-04": {
+  "ratio": 1.0776690673699294,
+  "days": 21,
+  "valid_month": true,
+  "n_ocean": 588373.0
+ },
+ "2012-05": {
+  "ratio": 1.0574324957959822,
+  "days": 29,
+  "valid_month": true,
+  "n_ocean": 760097.0
+ },
+ "2012-06": {
+  "ratio": 1.0613218048226676,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 894579.0
+ },
+ "2012-07": {
+  "ratio": 1.084023574009083,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 946868.0
+ },
+ "2012-08": {
+  "ratio": 1.0566434844502521,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 900512.0
+ },
+ "2012-09": {
+  "ratio": 1.0453539497809257,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 896708.0
+ },
+ "2012-10": {
+  "ratio": 1.060664109167948,
+  "days": 28,
+  "valid_month": true,
+  "n_ocean": 823258.0
+ },
+ "2012-11": {
+  "ratio": 1.065587123646934,
+  "days": 26,
+  "valid_month": true,
+  "n_ocean": 737213.0
+ },
+ "2012-12": {
+  "ratio": 1.0463111033155774,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 974132.0
+ },
+ "2013-01": {
+  "ratio": 1.0642603256724796,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 917249.0
+ },
+ "2013-02": {
+  "ratio": 1.0532447568739678,
+  "days": 28,
+  "valid_month": true,
+  "n_ocean": 858380.0
+ },
+ "2013-03": {
+  "ratio": 1.038569753553648,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 930039.0
+ },
+ "2013-04": {
+  "ratio": 1.0560895814597566,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 878995.0
+ },
+ "2013-05": {
+  "ratio": 1.0657809423910052,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 890639.0
+ },
+ "2013-06": {
+  "ratio": 1.0552666859097548,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 853053.0
+ },
+ "2013-07": {
+  "ratio": 1.0668706082495962,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 899544.0
+ },
+ "2013-08": {
+  "ratio": 1.0679654552047526,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 910188.0
+ },
+ "2013-09": {
+  "ratio": 1.0466533600951078,
+  "days": 24,
+  "valid_month": true,
+  "n_ocean": 640332.0
+ },
+ "2013-10": {
+  "ratio": 1.0493483373220778,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 768870.0
+ },
+ "2013-11": {
+  "ratio": 1.0635525618809638,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 650618.0
+ },
+ "2013-12": {
+  "ratio": 1.0589544680150762,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 875392.0
+ },
+ "2014-01": {
+  "ratio": 1.0525604044713242,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 906847.0
+ },
+ "2014-02": {
+  "ratio": 1.0477299322056326,
+  "days": 28,
+  "valid_month": true,
+  "n_ocean": 802953.0
+ },
+ "2014-03": {
+  "ratio": 1.0508296715405205,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 949787.0
+ },
+ "2014-04": {
+  "ratio": 1.0532759606535518,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 861952.0
+ },
+ "2014-05": {
+  "ratio": 1.0799705544578995,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 925133.0
+ },
+ "2014-06": {
+  "ratio": 1.0696462830181839,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 842393.0
+ },
+ "2014-07": {
+  "ratio": 1.065062170915607,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 918112.0
+ },
+ "2014-08": {
+  "ratio": 1.0725141927323485,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 900137.0
+ },
+ "2014-09": {
+  "ratio": 1.0484162080930237,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 898743.0
+ },
+ "2014-10": {
+  "ratio": 1.0468487105944912,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 950052.0
+ },
+ "2014-11": {
+  "ratio": 1.0708012102578899,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 888258.0
+ },
+ "2014-12": {
+  "ratio": 1.0540882035956214,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 908428.0
+ },
+ "2015-01": {
+  "ratio": 1.0568717503182872,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 960408.0
+ },
+ "2015-02": {
+  "ratio": 1.0524102725194981,
+  "days": 28,
+  "valid_month": true,
+  "n_ocean": 817950.0
+ },
+ "2015-03": {
+  "ratio": 1.062994106687114,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 943676.0
+ },
+ "2015-04": {
+  "ratio": 1.0427613996548553,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 865342.0
+ },
+ "2015-05": {
+  "ratio": 1.0821665888093448,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 904794.0
+ },
+ "2015-06": {
+  "ratio": 1.0798029292549576,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 841349.0
+ },
+ "2015-07": {
+  "ratio": 1.0477093448313972,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 835045.0
+ },
+ "2015-08": {
+  "ratio": 1.0675858746486648,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 918705.0
+ },
+ "2015-09": {
+  "ratio": 1.0542273698840146,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 604039.0
+ },
+ "2015-10": {
+  "ratio": 1.0332936229035639,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 682008.0
+ },
+ "2015-11": {
+  "ratio": 1.086470395158965,
+  "days": 29,
+  "valid_month": true,
+  "n_ocean": 642144.0
+ },
+ "2015-12": {
+  "ratio": 1.0569795255859633,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 847541.0
+ },
+ "2016-01": {
+  "ratio": 1.0617811281548288,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 786483.0
+ },
+ "2016-02": {
+  "ratio": 1.0606557180468417,
+  "days": 29,
+  "valid_month": true,
+  "n_ocean": 776520.0
+ },
+ "2016-03": {
+  "ratio": 1.0568032574034287,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 818585.0
+ },
+ "2016-04": {
+  "ratio": 1.0538197758924523,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 798330.0
+ },
+ "2016-05": {
+  "ratio": 1.0888005532797138,
+  "days": 29,
+  "valid_month": true,
+  "n_ocean": 719386.0
+ },
+ "2016-06": {
+  "ratio": 1.0760892175801042,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 810031.0
+ },
+ "2016-07": {
+  "ratio": 1.0521573642492683,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 839166.0
+ },
+ "2016-08": {
+  "ratio": 1.0509530567308996,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 878221.0
+ },
+ "2016-09": {
+  "ratio": 1.0629872359761683,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 795271.0
+ },
+ "2016-10": {
+  "ratio": 1.0378320877070266,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 877048.0
+ },
+ "2016-11": {
+  "ratio": 1.0575508993442098,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 854907.0
+ },
+ "2016-12": {
+  "ratio": 1.0575853920531122,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 764528.0
+ },
+ "2017-01": {
+  "ratio": 1.054782015703939,
+  "days": 28,
+  "valid_month": true,
+  "n_ocean": 796200.0
+ },
+ "2017-02": {
+  "ratio": 1.02806597415143,
+  "days": 28,
+  "valid_month": true,
+  "n_ocean": 750393.0
+ },
+ "2017-03": {
+  "ratio": 1.0408692163523694,
+  "days": 29,
+  "valid_month": true,
+  "n_ocean": 799518.0
+ },
+ "2017-04": {
+  "ratio": 1.0555895554108303,
+  "days": 29,
+  "valid_month": true,
+  "n_ocean": 760397.0
+ },
+ "2017-05": {
+  "ratio": 1.0711042944215352,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 733064.0
+ },
+ "2017-06": {
+  "ratio": 1.0847330411907652,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 827126.0
+ },
+ "2017-07": {
+  "ratio": 1.0610991670440584,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 803305.0
+ },
+ "2017-08": {
+  "ratio": 1.0754297246415712,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 853126.0
+ },
+ "2017-09": {
+  "ratio": 1.0630503564702676,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 870566.0
+ },
+ "2017-10": {
+  "ratio": 1.0524785052637275,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 806438.0
+ },
+ "2017-11": {
+  "ratio": 1.0484827044962493,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 864912.0
+ },
+ "2017-12": {
+  "ratio": 1.0642490754599814,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 793405.0
+ },
+ "2018-01": {
+  "ratio": 1.0561989093909565,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 876882.0
+ },
+ "2018-02": {
+  "ratio": 1.018908843561669,
+  "days": 28,
+  "valid_month": true,
+  "n_ocean": 772516.0
+ },
+ "2018-03": {
+  "ratio": 1.0633984997782522,
+  "days": 26,
+  "valid_month": true,
+  "n_ocean": 529836.0
+ },
+ "2018-04": {
+  "ratio": 1.0614012137158584,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 842792.0
+ },
+ "2018-05": {
+  "ratio": 1.0537767132615137,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 852698.0
+ },
+ "2018-06": {
+  "ratio": 1.0629619338512422,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 813611.0
+ },
+ "2018-07": {
+  "ratio": 1.0551391421497127,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 835260.0
+ },
+ "2018-08": {
+  "ratio": 1.0595965239426062,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 611720.0
+ },
+ "2018-09": {
+  "ratio": 1.0627552165315943,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 880077.0
+ },
+ "2018-10": {
+  "ratio": 1.058197461945467,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 836773.0
+ },
+ "2018-11": {
+  "ratio": 1.0664481852060828,
+  "days": 13,
+  "valid_month": false,
+  "n_ocean": 246791.0
+ },
+ "2018-12": {
+  "ratio": 1.0823260706394349,
+  "days": 12,
+  "valid_month": false,
+  "n_ocean": 118740.0
+ },
+ "2019-01": {
+  "ratio": 0.9277650621922096,
+  "days": 2,
+  "valid_month": false,
+  "n_ocean": 349.0
+ },
+ "2019-03": {
+  "ratio": 1.0587941233872036,
+  "days": 12,
+  "valid_month": false,
+  "n_ocean": 86009.0
+ },
+ "2019-04": {
+  "ratio": 1.0843001646571584,
+  "days": 27,
+  "valid_month": true,
+  "n_ocean": 249402.0
+ },
+ "2019-05": {
+  "ratio": 1.053486761326032,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 252381.0
+ },
+ "2019-06": {
+  "ratio": 1.0844692149493822,
+  "days": 22,
+  "valid_month": true,
+  "n_ocean": 94057.0
+ },
+ "2019-07": {
+  "ratio": 1.1114085988737317,
+  "days": 11,
+  "valid_month": false,
+  "n_ocean": 81129.0
+ },
+ "2019-09": {
+  "ratio": 1.0543033741458536,
+  "days": 26,
+  "valid_month": true,
+  "n_ocean": 242687.0
+ },
+ "2019-10": {
+  "ratio": 1.0642877599383733,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 234457.0
+ },
+ "2019-11": {
+  "ratio": 1.0521096674060169,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 256088.0
+ },
+ "2019-12": {
+  "ratio": 1.0699382880317128,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 188408.0
+ },
+ "2020-01": {
+  "ratio": 1.0645567235501299,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 238715.0
+ },
+ "2020-02": {
+  "ratio": 1.0684249556659082,
+  "days": 29,
+  "valid_month": true,
+  "n_ocean": 206090.0
+ },
+ "2020-03": {
+  "ratio": 1.0177550267739186,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 188541.0
+ },
+ "2020-04": {
+  "ratio": 1.0861723876649005,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 188587.0
+ },
+ "2020-05": {
+  "ratio": 1.0912492455181568,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 205816.0
+ },
+ "2020-06": {
+  "ratio": 1.0483209201098378,
+  "days": 29,
+  "valid_month": true,
+  "n_ocean": 146680.0
+ },
+ "2020-07": {
+  "ratio": 1.0772012371467774,
+  "days": 27,
+  "valid_month": true,
+  "n_ocean": 165936.0
+ },
+ "2020-08": {
+  "ratio": 1.0765241795897094,
+  "days": 28,
+  "valid_month": true,
+  "n_ocean": 119950.0
+ },
+ "2020-09": {
+  "ratio": 1.0937399042369098,
+  "days": 29,
+  "valid_month": true,
+  "n_ocean": 151380.0
+ },
+ "2020-10": {
+  "ratio": 1.0827355045622538,
+  "days": 27,
+  "valid_month": true,
+  "n_ocean": 81668.0
+ },
+ "2020-11": {
+  "ratio": 1.0583766059927298,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 108508.0
+ },
+ "2020-12": {
+  "ratio": 1.0578925559818535,
+  "days": 29,
+  "valid_month": true,
+  "n_ocean": 112574.0
+ },
+ "2021-01": {
+  "ratio": 1.0729968240748344,
+  "days": 31,
+  "valid_month": true,
+  "n_ocean": 102391.0
+ },
+ "2021-02": {
+  "ratio": 1.0528928060030798,
+  "days": 28,
+  "valid_month": true,
+  "n_ocean": 92280.0
+ },
+ "2021-03": {
+  "ratio": 0.6206654722098237,
+  "days": 30,
+  "valid_month": true,
+  "n_ocean": 81192.0
+ },
+ "2021-04": {
+  "ratio": 0.8297496300213897,
+  "days": 23,
+  "valid_month": true,
+  "n_ocean": 53494.0
+ },
+ "2021-05": {
+  "ratio": 0.7954944141095184,
+  "days": 27,
+  "valid_month": true,
+  "n_ocean": 96474.0
+ },
+ "2021-06": {
+  "ratio": 0.04929309060639173,
+  "days": 29,
+  "valid_month": true,
+  "n_ocean": 30288.0
+ },
+ "2021-07": {
+  "ratio": 0.8054122226425481,
+  "days": 26,
+  "valid_month": true,
+  "n_ocean": 58414.0
+ },
+ "2021-08": {
+  "ratio": 1.0850217632777623,
+  "days": 25,
+  "valid_month": true,
+  "n_ocean": 40782.0
+ },
+ "2021-09": {
+  "ratio": 1.088756913940242,
+  "days": 24,
+  "valid_month": true,
+  "n_ocean": 38824.0
+ },
+ "2021-10": {
+  "ratio": 1.066785436107169,
+  "days": 19,
+  "valid_month": false,
+  "n_ocean": 34246.0
+ },
+ "2021-11": {
+  "ratio": 1.051649875076692,
+  "days": 22,
+  "valid_month": true,
+  "n_ocean": 24890.0
+ },
+ "2021-12": {
+  "ratio": 1.0941320633564162,
+  "days": 21,
+  "valid_month": true,
+  "n_ocean": 12012.0
+ }
+}

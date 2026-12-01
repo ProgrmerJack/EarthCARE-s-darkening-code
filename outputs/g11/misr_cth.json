@@ -1,0 +1,185 @@
+{
+ "band": [
+  -60.0,
+  -40.0
+ ],
+ "misr_classes_hbin": {
+  "low": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "mid": [
+   7,
+   8,
+   9
+  ],
+  "high": [
+   10,
+   11,
+   12,
+   13,
+   14,
+   15
+  ],
+  "noretr": [
+   0
+  ]
+ },
+ "fbct_classes_hPa": {
+  "low": [
+   900.0,
+   740.0
+  ],
+  "mid": [
+   620.0,
+   500.0
+  ],
+  "high": [
+   375.0,
+   245.0,
+   95.0
+  ]
+ },
+ "units": "% cloud fraction per decade",
+ "n_misr_months": 242,
+ "primary_2003-07_2019-12": {
+  "misr": {
+   "low": {
+    "slope": -0.3714576825413591,
+    "ci95": 0.4122650385967166,
+    "excludes0": false
+   },
+   "low_share": {
+    "slope": -0.312023576045011,
+    "ci95": 0.47987889670380934,
+    "excludes0": false
+   },
+   "mid": {
+    "slope": 0.020956049318212547,
+    "ci95": 0.26387077415226956,
+    "excludes0": false
+   },
+   "mid_share": {
+    "slope": 0.058167630888851414,
+    "ci95": 0.2935064402557095,
+    "excludes0": false
+   },
+   "high": {
+    "slope": 0.10352738944494809,
+    "ci95": 0.16803474464271254,
+    "excludes0": false
+   },
+   "high_share": {
+    "slope": 0.14195332177835218,
+    "ci95": 0.19112063529244064,
+    "excludes0": false
+   },
+   "noretr": {
+    "slope": 0.08430125166787475,
+    "ci95": 0.22020166670696442,
+    "excludes0": false
+   },
+   "noretr_share": {
+    "slope": 0.11190262337780708,
+    "ci95": 0.236345322394219,
+    "excludes0": false
+   },
+   "cloud_total": {
+    "slope": -0.16559536115449186,
+    "ci95": 0.25385364048171477,
+    "excludes0": false
+   }
+  },
+  "fbct": {
+   "low": {
+    "slope": -0.27185359523164637,
+    "ci95": 0.38584115058306284,
+    "excludes0": false
+   },
+   "mid": {
+    "slope": -0.1724718790114353,
+    "ci95": 0.3051405061935652,
+    "excludes0": false
+   },
+   "high": {
+    "slope": 0.29404634580583444,
+    "ci95": 0.25517416689470235,
+    "excludes0": true
+   }
+  },
+  "fbct_shift_significant": false,
+  "verdict": "undecided"
+ },
+ "sensitivity_2003-07_2022-04": {
+  "misr": {
+   "low": {
+    "slope": -0.1227271124044899,
+    "ci95": 0.3527720378648003,
+    "excludes0": false
+   },
+   "low_share": {
+    "slope": -0.10289917142355239,
+    "ci95": 0.4068431240620249,
+    "excludes0": false
+   },
+   "mid": {
+    "slope": -0.003618160040616571,
+    "ci95": 0.23235532844050993,
+    "excludes0": false
+   },
+   "mid_share": {
+    "slope": -0.00370731778003626,
+    "ci95": 0.2556220724715796,
+    "excludes0": false
+   },
+   "high": {
+    "slope": 0.03660223607359973,
+    "ci95": 0.13961321742829857,
+    "excludes0": false
+   },
+   "high_share": {
+    "slope": 0.042170023606354884,
+    "ci95": 0.16096879983372714,
+    "excludes0": false
+   },
+   "noretr": {
+    "slope": 0.05793257646138235,
+    "ci95": 0.17958291730709447,
+    "excludes0": false
+   },
+   "noretr_share": {
+    "slope": 0.0644364655972331,
+    "ci95": 0.19540330836375933,
+    "excludes0": false
+   },
+   "cloud_total": {
+    "slope": -0.036221999743756034,
+    "ci95": 0.20687395597216768,
+    "excludes0": false
+   }
+  },
+  "fbct": {
+   "low": {
+    "slope": -0.03982883408979157,
+    "ci95": 0.32835798340454003,
+    "excludes0": false
+   },
+   "mid": {
+    "slope": -0.23094966083101717,
+    "ci95": 0.24819030130559586,
+    "excludes0": false
+   },
+   "high": {
+    "slope": 0.2927592491237124,
+    "ci95": 0.2210024188416487,
+    "excludes0": true
+   }
+  },
+  "fbct_shift_significant": false,
+  "verdict": "undecided"
+ }
+}

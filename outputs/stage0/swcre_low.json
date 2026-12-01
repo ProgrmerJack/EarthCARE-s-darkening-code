@@ -1,0 +1,119 @@
+{
+ "main": {
+  "slope": 0.25903008002525096,
+  "se": 0.051767781403093516,
+  "ci95": 0.10253497714029464,
+  "n": 252,
+  "r1": 0.36309463751688514,
+  "n_eff": 117.7468878009263,
+  "n20_product": "fbct_n20_1b",
+  "options": {},
+  "k_filled_from_climatology": 2157449,
+  "k_gaps_zeroed": 181875,
+  "published": 0.22,
+  "published_1sigma": 0.07,
+  "area_fraction_60S60N": 0.8650532439377459,
+  "within_tolerance": 0.0
+ },
+ "fill_zero": {
+  "slope": 0.25992701498563475,
+  "se": 0.051793374292211404,
+  "ci95": 0.10258840453570556,
+  "n": 252,
+  "r1": 0.3641702546539736,
+  "n_eff": 117.45535081164873,
+  "n20_product": "fbct_n20_1b",
+  "options": {
+   "fill": "zero"
+  },
+  "k_filled_from_climatology": 0,
+  "k_gaps_zeroed": 2339324
+ },
+ "no_insolation_norm": {
+  "slope": 0.23488577851088305,
+  "se": 0.05683283246739373,
+  "ci95": 0.11261935415304683,
+  "n": 252,
+  "r1": 0.3812623716410662,
+  "n_eff": 112.88360962240785,
+  "n20_product": "fbct_n20_1b",
+  "options": {
+   "normalise": false
+  },
+  "k_filled_from_climatology": 2157449,
+  "k_gaps_zeroed": 181875
+ },
+ "insolation_norm_calendar_month": {
+  "slope": 0.23849576251949495,
+  "se": 0.05638340702794237,
+  "ci95": 0.11171676660474511,
+  "n": 252,
+  "r1": 0.37714349728953195,
+  "n_eff": 113.97493361582387,
+  "n20_product": "fbct_n20_1b",
+  "options": {
+   "normalise": "month"
+  },
+  "k_filled_from_climatology": 2157449,
+  "k_gaps_zeroed": 181875
+ },
+ "no_obscuration": {
+  "slope": 0.2618803815323783,
+  "se": 0.05432109329423444,
+  "ci95": 0.10748849330462894,
+  "n": 252,
+  "r1": 0.3214896110416818,
+  "n_eff": 129.3877882874276,
+  "n20_product": "fbct_n20_1b",
+  "options": {
+   "obscuration": false
+  },
+  "k_filled_from_climatology": 2157449,
+  "k_gaps_zeroed": 181875
+ },
+ "clim_kernel": {
+  "slope": 0.05117223357516693,
+  "se": 0.045413114362902726,
+  "ci95": 0.08984261436502325,
+  "n": 252,
+  "r1": 0.31155039444801785,
+  "n_eff": 132.27802860912152,
+  "n20_product": "fbct_n20_1b",
+  "options": {
+   "kernel": "clim"
+  },
+  "k_filled_from_climatology": 0,
+  "k_gaps_zeroed": 181875
+ },
+ "n20_ed1c": {
+  "slope": 0.2694507936036022,
+  "se": 0.05176906070242607,
+  "ci95": 0.10253957385790745,
+  "n": 252,
+  "r1": 0.36390626101703455,
+  "n_eff": 117.526861489864,
+  "n20_product": "fbct_n20_1c",
+  "options": {},
+  "k_filled_from_climatology": 2175995,
+  "k_gaps_zeroed": 190898
+ },
+ "not_scaled_to_global": {
+  "slope": 0.2994383083821974,
+  "se": 0.05984346254508588,
+  "ci95": 0.11853024985323754,
+  "n": 252,
+  "r1": 0.36309463751688503,
+  "n_eff": 117.7468878009263,
+  "n20_product": "fbct_n20_1b",
+  "options": {
+   "scale_global": false
+  },
+  "k_filled_from_climatology": 2157449,
+  "k_gaps_zeroed": 181875
+ },
+ "n_files": {
+  "fbct_ta_4a": 248,
+  "fbct_n20_1b": 75,
+  "fbct_n20_1c": 100
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "label": "post hoc, not registered (2026-11-29)",
+ "method": "Post-hoc (2026-11-29, answers the seventh audit; not registered): how much of the raw-sonde minus RO trend is the fixed-height /",
+ "levels": {
+  "300": {
+   "ro_height_m": 9200.000000000002,
+   "n_stations": 460,
+   "trend_expected_from_height_mismatch": {
+    "slope": -0.06710391490717244,
+    "ci95": 0.01821556037103632
+   },
+   "trend_expected_from_height_mismatch_2007_2024": {
+    "slope": -0.08652186796371222,
+    "ci95": 0.025138934289030176
+   },
+   "trend_level_height_m_per_decade_2007_2024": 19.80009262730676,
+   "trend_expected_ro_lapse_rate_2007_2024": {
+    "slope": -0.11663624666903881,
+    "ci95": 0.029361165056074286
+   },
+   "trend_expected_ro_lapse_rate_full": {
+    "slope": -0.09312234570499686,
+    "ci95": 0.022427709255262534
+   },
+   "ro_lapse_rate_K_per_km_network_mean": -5.926465940065799,
+   "step_2017_11_expected": {
+    "step_K": -0.012593957816767015,
+    "t": -0.8854741460207913,
+    "p_surrogate": 0.5275,
+    "lag1": 0.3364695203662751
+   },
+   "observed_sonde_minus_ro_2007_2024": -0.06549307427022523,
+   "observed_sonde_minus_ro_full": 0.005641633431868961
+  },
+  "200": {
+   "ro_height_m": 11800.0,
+   "n_stations": 460,
+   "trend_expected_from_height_mismatch": {
+    "slope": -0.12022233557658273,
+    "ci95": 0.030890881214018076
+   },
+   "trend_expected_from_height_mismatch_2007_2024": {
+    "slope": -0.14378506695835966,
+    "ci95": 0.049022240231111215
+   },
+   "trend_level_height_m_per_decade_2007_2024": 24.359327384551545,
+   "trend_expected_ro_lapse_rate_2007_2024": {
+    "slope": -0.10396991282952073,
+    "ci95": 0.036905412383935826
+   },
+   "trend_expected_ro_lapse_rate_full": {
+    "slope": -0.08635892908719589,
+    "ci95": 0.023701412318451912
+   },
+   "ro_lapse_rate_K_per_km_network_mean": -4.409311374615094,
+   "step_2017_11_expected": {
+    "step_K": -0.0017799602277921989,
+    "t": -0.09227928440870167,
+    "p_surrogate": 0.957,
+    "lag1": 0.5118945066318747
+   },
+   "observed_sonde_minus_ro_2007_2024": -0.13512243641799207,
+   "observed_sonde_minus_ro_full": -0.0713528033853677
+  }
+ }
+}

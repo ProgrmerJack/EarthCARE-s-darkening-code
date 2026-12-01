@@ -1,0 +1,30 @@
+{
+ "low": {
+  "sum_fR_W_m2": 30.652732347342216,
+  "brightness_W_m2_dec": 0.23925812382394832,
+  "required_drift_pct_per_dec": 0.7805441978639581,
+  "required_drift_range_pct_per_dec": [
+   0.45484945945188476,
+   1.1062389362760316
+  ]
+ },
+ "mid": {
+  "sum_fR_W_m2": 15.196771856971523,
+  "brightness_W_m2_dec": 0.07473048890744108,
+  "required_drift_pct_per_dec": 0.4917523906444542,
+  "required_drift_range_pct_per_dec": [
+   0.1356374151506292,
+   0.8478673661382792
+  ]
+ },
+ "high": {
+  "sum_fR_W_m2": 24.584601024804577,
+  "brightness_W_m2_dec": 0.07100737355791151,
+  "required_drift_pct_per_dec": 0.2888286593964603,
+  "required_drift_range_pct_per_dec": [
+   -0.06692915716014149,
+   0.6445864759530621
+  ]
+ },
+ "published_bound": "Corbett & Loeb 2015: Terra MODIS vs CERES relative drift < -1.33 %/dec (opposite sign)"
+}

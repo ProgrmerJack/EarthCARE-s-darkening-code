@@ -1,0 +1,23 @@
+{
+ "utc": "2026-11-28T10:21:27Z",
+ "command": "scripts/g104_ebaf_offset.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "25f67fec5316209b476ae56a588c44bcfa64a8b4",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "SYN1deg-MHour Ed4B obs_all_toa_lw (24 GMT hours)",
+   "SSF1deg-Hour Aqua/Terra Ed4A LW+WN every day",
+   "EBAF Ed4.2.1 toa_lw_all_mon",
+   "ERA5 LSM"
+  ]
+ },
+ "w": 0.5
+}

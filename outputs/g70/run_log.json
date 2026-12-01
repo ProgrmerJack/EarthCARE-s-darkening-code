@@ -1,0 +1,22 @@
+{
+ "utc": "2026-11-19T05:07:23Z",
+ "command": "scripts/g70_reference_dating.py --parts AC",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "385996220b0832dfe7883e07f6300ea301be5469",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/raw/ceres_ebaf_ed4.2.1/CERES_EBAF_Edition4.2.1_200003-202605.nc",
+   "data/raw/era5_invariant/era5_lsm.nc"
+  ]
+ },
+ "seed": 20261189,
+ "nboot": 2000
+}

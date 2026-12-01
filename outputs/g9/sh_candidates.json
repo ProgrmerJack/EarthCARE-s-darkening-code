@@ -1,0 +1,153 @@
+{
+ "region_lat_centres": [
+  -57.5,
+  -52.5,
+  -47.5,
+  -42.5
+ ],
+ "members": [
+  "era5|cams_aod|era5",
+  "era5|cams_aod|merra2",
+  "era5|cams_s|era5",
+  "era5|cams_s|merra2",
+  "era5|m2_aod|era5",
+  "era5|m2_aod|merra2",
+  "era5|m2_s|era5",
+  "era5|m2_s|merra2",
+  "merra2|cams_aod|era5",
+  "merra2|cams_aod|merra2",
+  "merra2|cams_s|era5",
+  "merra2|cams_s|merra2",
+  "merra2|m2_aod|era5",
+  "merra2|m2_aod|merra2",
+  "merra2|m2_s|era5",
+  "merra2|m2_s|merra2",
+  "jra3q|cams_aod|era5",
+  "jra3q|cams_aod|merra2",
+  "jra3q|cams_s|era5",
+  "jra3q|cams_s|merra2",
+  "jra3q|m2_aod|era5",
+  "jra3q|m2_aod|merra2",
+  "jra3q|m2_s|era5",
+  "jra3q|m2_s|merra2"
+ ],
+ "observed_regional_trend": 0.29751421637752634,
+ "base": {
+  "residual_mean": 0.43278584715166724,
+  "cv_skill_mean": 0.4326767771392728
+ },
+ "T1_storm": {
+  "residual_mean": 0.4317430922446676,
+  "reduction_fraction_mean": -0.0005265838240093135,
+  "reduction_abs_p10_p90": [
+   -0.005816969371400016,
+   0.01036687064976498
+  ],
+  "extra_contribution_mean": -0.009901805621294188,
+  "cv_skill_mean": 0.4280896058689816,
+  "cv_skill_change": -0.004587171270291221,
+  "verdict": "does not explain",
+  "flag_reduction_without_cv_gain": false
+ },
+ "T1b_storm_msl": {
+  "residual_mean": 0.44447643706360457,
+  "reduction_fraction_mean": -0.033739353054850776,
+  "reduction_abs_p10_p90": [
+   -0.021369906280786066,
+   0.0002706655316429749
+  ],
+  "extra_contribution_mean": -0.017868412909669607,
+  "cv_skill_mean": 0.4273398195693987,
+  "cv_skill_change": -0.00533695756987404,
+  "verdict": "does not explain (secondary; not a verdict)",
+  "flag_reduction_without_cv_gain": false
+ },
+ "T2_mcao": {
+  "residual_mean": 0.41680923346395,
+  "reduction_fraction_mean": 0.03334904798849818,
+  "reduction_abs_p10_p90": [
+   -0.01431802873008712,
+   0.029583369093598766
+  ],
+  "extra_contribution_mean": -0.01845265514365405,
+  "cv_skill_mean": 0.44059237805138757,
+  "cv_skill_change": 0.007915600912114809,
+  "verdict": "does not explain",
+  "flag_reduction_without_cv_gain": false
+ },
+ "T3_seaice": {
+  "residual_mean": 0.4435181463278796,
+  "reduction_fraction_mean": -0.02781261152976325,
+  "reduction_abs_p10_p90": [
+   -0.01571370527269401,
+   -0.005891336215391614
+  ],
+  "extra_contribution_mean": -0.007466245424354448,
+  "cv_skill_mean": 0.4329139017026957,
+  "cv_skill_change": 0.00023712456342301255,
+  "verdict": "does not explain",
+  "flag_reduction_without_cv_gain": false
+ },
+ "T4_seasalt": {
+  "residual_mean": 0.4419394816432276,
+  "reduction_fraction_mean": -0.02256091423293818,
+  "reduction_abs_p10_p90": [
+   -0.04111235521484717,
+   0.053575032761273386
+  ],
+  "extra_contribution_mean": 0.0016836731341201238,
+  "cv_skill_mean": 0.4375418199491987,
+  "cv_skill_change": 0.004865042809925978,
+  "verdict": "does not explain",
+  "flag_reduction_without_cv_gain": false
+ },
+ "T5_dust": {
+  "residual_mean": 0.3887254290553053,
+  "reduction_fraction_mean": 0.11446164074219521,
+  "reduction_abs_p10_p90": [
+   0.017292001753858022,
+   0.07779020390772098
+  ],
+  "extra_contribution_mean": 0.030150338408308414,
+  "cv_skill_mean": 0.43014100971525077,
+  "cv_skill_change": -0.0025357674240219508,
+  "verdict": "does not explain",
+  "flag_reduction_without_cv_gain": false
+ },
+ "T6_joint": {
+  "residual_mean": 0.40918542910604977,
+  "reduction_fraction_mean": 0.0449283681562681,
+  "reduction_abs_p10_p90": [
+   -0.026921380080831836,
+   0.07553953475108015
+  ],
+  "extra_contribution_mean": -0.02881178376025011,
+  "cv_skill_mean": 0.4376245172743622,
+  "cv_skill_change": 0.004947740135089446,
+  "verdict": "does not explain",
+  "flag_reduction_without_cv_gain": false
+ },
+ "predictor_regional_trend_native_per_dec": {
+  "STORM_era5": 1.0277718450294249,
+  "STORMMSL_era5": 10440.06565805093,
+  "MCAO_era5": -0.20325509086632068,
+  "MCAO_merra2": -0.1595714741223526,
+  "SS_cams": 0.0024566364182298127,
+  "SS_m2": 0.03144699378715011,
+  "DU_cams": 0.019674613594463184,
+  "DU_m2": 0.020699436528505342
+ },
+ "T7_ocean_only": {
+  "residual_mean": 0.4390159945109217,
+  "n_boxes": 277,
+  "of": 288,
+  "ratio_to_all": 1.0143954507760766,
+  "verdict": "not a land artefact"
+ },
+ "T8_terra_aqua": {
+  "residual_mean": 0.3913361968858336,
+  "observed_regional_trend": 0.32776454203283506,
+  "ratio_to_base": 0.9042259571595744,
+  "verdict": "not a merge artefact"
+ }
+}

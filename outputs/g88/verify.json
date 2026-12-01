@@ -1,0 +1,30 @@
+{
+ "registration": "G88",
+ "n_models": 20,
+ "verification": {
+  "v2_units_model_over_obs": {
+   "ratios": {
+    "SST": 1.0002999488804463,
+    "EIS": 0.8466527541218409,
+    "RH700": 1.0902511079736554,
+    "omega700": 1.0421205236659703,
+    "SSTadv": 1.0843915755876978,
+    "WS": 1.016960768029964
+   },
+   "rescaled": {},
+   "pass": true
+  },
+  "v3_forced_sst_positive_share": {
+   "share": 0.9953703703703703,
+   "pass": true
+  },
+  "v1_reproduces_g5_by_factor": {
+   "max_abs": 9.702768927893901e-08,
+   "pass": true
+  },
+  "v4_sum": {
+   "max_abs": 5.551115123125783e-17,
+   "pass": true
+  }
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "utc": "2026-11-05T11:24:11Z",
+ "command": "scripts/g9_sh_candidates.py fit --workers 16",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "e1a57a0fe62a6296750eee9ae3bb62c4589f4e32",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g5/ccf5.nc",
+   "outputs/g5/target5.nc",
+   "outputs/g9/extra5.nc",
+   "data/raw/era5_invariant"
+  ]
+ }
+}

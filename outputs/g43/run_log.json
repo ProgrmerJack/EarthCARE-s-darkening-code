@@ -1,0 +1,21 @@
+{
+ "utc": "2026-11-14T05:11:04Z",
+ "command": "scripts/g43_invariant_targets.py run",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "d3348d259b8d5fe361b226efd4c21d5faca90215",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/raw/ceres_ebaf_ed4.2.1",
+   "data/raw/era5_invariant/era5_lsm.nc",
+   "outputs/g42/lidar_closure_global.json"
+  ]
+ }
+}

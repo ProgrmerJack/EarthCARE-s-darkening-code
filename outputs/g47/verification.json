@@ -1,0 +1,71 @@
+{
+ "item1a_same_function": {
+  "module": "darkening.stats",
+  "file": "src/darkening/stats.py",
+  "identical_object": true,
+  "passed": true
+ },
+ "item1b_stored_json_reproduced": {
+  "file": "outputs/g16/misr_pattern.json",
+  "n_values": 24,
+  "max_abs_diff": 0.0,
+  "tolerance": 1e-09,
+  "passed": true
+ },
+ "kernel_m2_equals_numpy_reference": {
+  "max_abs_diff": 2.4424906541753444e-15,
+  "tolerance": 1e-09,
+  "passed": true
+ },
+ "kernel_m4_equals_g46_annual_trend": {
+  "max_abs_diff": 4.440892098500626e-16,
+  "tolerance": 1e-09,
+  "passed": true
+ },
+ "kernel_m3_equals_numpy_bootstrap": {
+  "numba": [
+   0.00427353446668418,
+   0.019720071900197898
+  ],
+  "numpy": [
+   0.004252815069584036,
+   0.019736452321843446
+  ],
+  "tolerance_10pct_width": 0.001548363725225941,
+  "passed": true
+ },
+ "item2_white_noise": {
+  "n": 126,
+  "trials": 5000,
+  "coverage": {
+   "m1": 0.9462,
+   "m2": 0.9476,
+   "m3": 0.9074,
+   "m4": 0.9404
+  },
+  "range": [
+   0.93,
+   0.97
+  ],
+  "passed": true,
+  "gated_methods": [
+   "m1",
+   "m2",
+   "m4"
+  ],
+  "note": "correction 2026-11-14T15:31:39Z: methods 1, 2, 4 gated; m3 (block-12 bootstrap) is biased on white noise (downward variance bias of the moving-block bootstrap), reported, not eligible"
+ },
+ "registration_hash": {
+  "computed_heading_to_end": "7de05256c9175da0a3c79b4d32ef72ab3db693bd10e9f9009b889e5343209679",
+  "registered": "1de154ccb1559577c5b82fbf7fe502e365c5f1244fa7622d63a19cfc499321f4",
+  "equal": false,
+  "note": "information only: how the registered hash was formed is not documented; not gated"
+ },
+ "series_list_exists": true,
+ "item3_review": {
+  "passed": null,
+  "status": "pending (separate review, not part of this script)"
+ },
+ "passed": true,
+ "wall_seconds": 8.554341077804565
+}

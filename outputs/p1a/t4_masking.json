@@ -1,0 +1,18 @@
+{
+ "n_cells_kramer_grid": 4754,
+ "n_cells_fbct_grid": 23762,
+ "wv_masking": {
+  "slope": 0.05341572394036238,
+  "ci95": 0.012404043260257033
+ },
+ "albedo_masking": {
+  "slope": 0.00265181648009472,
+  "ci95": 0.009297417345789033
+ },
+ "fbct_brightness_same_cells": {
+  "slope": 0.30550871895709886,
+  "ci95": 0.09929624473278019
+ },
+ "sign_check_arctic_clearsky_albedo_trend": 1.7811387922434432,
+ "masking_share_of_brightness": 0.18352189951191017
+}

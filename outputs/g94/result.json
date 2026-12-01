@@ -1,0 +1,61 @@
+{
+ "registration": "G94 (descriptive)",
+ "gmst_trend_K_per_dec": 0.2544715950432037,
+ "g88_per_K": {
+  "sonde_consistent": {
+   "feedback": 0.4489543631218758,
+   "aerosol": 0.08523192814009675,
+   "unforced": -0.3319845747434598,
+   "total": 0.2022017165185127
+  },
+  "jra3q": {
+   "feedback": 0.5192882159592496,
+   "aerosol": 0.07836025640478148,
+   "unforced": -0.03196720716822361,
+   "total": 0.5656812651958075
+  },
+  "sounders": {
+   "feedback": 0.40853524236244465,
+   "aerosol": 0.06418727223411196,
+   "unforced": 0.5697910477614161,
+   "total": 1.0425135623579727
+  }
+ },
+ "unforced_shift_sounder_minus_sonde": {
+  "W_m2_dec": 0.2294762810298937,
+  "per_K": 0.9017756225048759
+ },
+ "g88_lowcloud_residual_after_ghg": {
+  "W_m2_dec": 0.1569752198980388,
+  "per_K": 0.6168673555545083
+ },
+ "g92_allcloud_residual": {
+  "no_drift": {
+   "W_m2_dec": 0.39233661588000707,
+   "per_K": 1.5417697830415882
+  },
+  "primary_IAP": {
+   "W_m2_dec": 0.20972062576861303,
+   "per_K": 0.8241415932218566
+  },
+  "largest_variant": {
+   "W_m2_dec": 0.06694388225323938,
+   "per_K": 0.26307015618727025
+  }
+ },
+ "g23_mean_error": {
+  "40-60S": {
+   "with_EIS": 0.26229133517609754,
+   "without_EIS": 0.002353255129579944,
+   "z_with": 6.055494723168081,
+   "z_without": 3.0929073868171675
+  },
+  "40-60N": {
+   "with_EIS": 0.22363209583779015,
+   "without_EIS": 0.06888098782563534,
+   "z_with": 2.0433781483119495,
+   "z_without": 1.4794732966287996
+  }
+ },
+ "not_computed": "per-model zonal correlation of E_m with own EIS excess: G23 stores no box-level E_m maps (would require rerunning G23)"
+}

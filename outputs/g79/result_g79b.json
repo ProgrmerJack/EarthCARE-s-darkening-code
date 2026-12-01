@@ -1,0 +1,18 @@
+{
+ "registration": "G79b",
+ "verification": {
+  "v1_v3": "as G79, passed 2026-11-24 (outputs/g79/result.json)",
+  "v4_T_boxes": {
+   "boxes": 353,
+   "pass": true
+  }
+ },
+ "power": {
+  "pre_hS": 2.1734094071554204,
+  "pre_hT": 3.4738082073034633,
+  "pre_SminusT_halfwidth": 4.097688606060809,
+  "projected": 2.147380411431349,
+  "gate": 1.8,
+  "pass": false
+ }
+}

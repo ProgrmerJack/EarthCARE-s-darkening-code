@@ -1,0 +1,198 @@
+{
+ "label": "POST-HOC diagnostic of the registered G48 hour-check stop; no trend, step or T computed",
+ "months": {
+  "2016-01": {
+   "clock": {
+    "n_orbits": 343,
+    "best_offset_min_counts": {
+     "2": 10,
+     "4": 51,
+     "6": 55,
+     "8": 50,
+     "10": 76,
+     "12": 92,
+     "14": 9
+    },
+    "median_best_offset_min": 10.0,
+    "median_equation_of_time_min": -9.110836428691991,
+    "max_abs(best_offset + eot)_min": 1.1137882515629869
+   },
+   "hour_check_margin": {
+    "days": 31,
+    "n": 1057342,
+    "corr_k-2..2": [
+     0.4477060308644341,
+     0.5427821775809477,
+     0.5934700937651899,
+     0.5282265999318678,
+     0.41389947332813404
+    ],
+    "argmax_k": 0,
+    "corr0_minus_corr+1": 0.06524349383332206,
+    "ci95_day_bootstrap": [
+     0.059809223112160186,
+     0.07113309637471729
+    ]
+   }
+  },
+  "2021-08": {
+   "clock": {
+    "n_orbits": 40,
+    "best_offset_min_counts": {
+     "0": 4,
+     "2": 10,
+     "4": 11,
+     "6": 15
+    },
+    "median_best_offset_min": 4.0,
+    "median_equation_of_time_min": -4.521447079220346,
+    "max_abs(best_offset + eot)_min": 1.0726537403024459
+   },
+   "hour_check_margin": {
+    "days": 25,
+    "n": 47952,
+    "corr_k-2..2": [
+     0.42135054924766224,
+     0.5342402839495288,
+     0.5889906378664789,
+     0.49898883902729424,
+     0.38092116420183697
+    ],
+    "argmax_k": 0,
+    "corr0_minus_corr+1": 0.09000179883918463,
+    "ci95_day_bootstrap": [
+     0.06581942298934193,
+     0.13086078249770597
+    ]
+   }
+  },
+  "2021-09": {
+   "clock": {
+    "n_orbits": 34,
+    "best_offset_min_counts": {
+     "-10": 5,
+     "-8": 6,
+     "-6": 3,
+     "-4": 8,
+     "-2": 8,
+     "0": 4
+    },
+    "median_best_offset_min": -4.0,
+    "median_equation_of_time_min": 4.5567376941952515,
+    "max_abs(best_offset + eot)_min": 1.2076049179602992
+   },
+   "hour_check_margin": {
+    "days": 24,
+    "n": 46932,
+    "corr_k-2..2": [
+     0.34064911158505895,
+     0.4549693106615767,
+     0.5389686517704403,
+     0.47714397561628724,
+     0.38228132149516053
+    ],
+    "argmax_k": 0,
+    "corr0_minus_corr+1": 0.061824676154153047,
+    "ci95_day_bootstrap": [
+     0.034624404104166465,
+     0.09137982769394952
+    ]
+   }
+  },
+  "2021-10": {
+   "clock": {
+    "n_orbits": 30,
+    "best_offset_min_counts": {
+     "-16": 10,
+     "-14": 10,
+     "-12": 7,
+     "-10": 3
+    },
+    "median_best_offset_min": -14.0,
+    "median_equation_of_time_min": 13.76399779704351,
+    "max_abs(best_offset + eot)_min": 1.1997495071782076
+   },
+   "hour_check_margin": {
+    "days": 19,
+    "n": 38349,
+    "corr_k-2..2": [
+     0.21488870598033977,
+     0.35100756772811387,
+     0.4720202905495003,
+     0.48347759497928655,
+     0.42872624150449046
+    ],
+    "argmax_k": 1,
+    "corr0_minus_corr+1": -0.011457304429786264,
+    "ci95_day_bootstrap": [
+     -0.0543818057562079,
+     0.03008555873822706
+    ]
+   }
+  },
+  "2021-11": {
+   "clock": {
+    "n_orbits": 28,
+    "best_offset_min_counts": {
+     "-16": 9,
+     "-14": 11,
+     "-12": 8
+    },
+    "median_best_offset_min": -14.0,
+    "median_equation_of_time_min": 14.476453825999581,
+    "max_abs(best_offset + eot)_min": 1.0838778811400722
+   },
+   "hour_check_margin": {
+    "days": 22,
+    "n": 27873,
+    "corr_k-2..2": [
+     0.33363177142474204,
+     0.5159466633845039,
+     0.6421977876673266,
+     0.5953294217105053,
+     0.4970449247702949
+    ],
+    "argmax_k": 0,
+    "corr0_minus_corr+1": 0.04686836595682131,
+    "ci95_day_bootstrap": [
+     0.02679056332402068,
+     0.07502353395474395
+    ]
+   }
+  },
+  "2021-12": {
+   "clock": {
+    "n_orbits": 25,
+    "best_offset_min_counts": {
+     "-10": 4,
+     "-8": 4,
+     "-6": 4,
+     "-4": 5,
+     "-2": 3,
+     "0": 2,
+     "2": 3
+    },
+    "median_best_offset_min": -4.0,
+    "median_equation_of_time_min": 4.977952060586986,
+    "max_abs(best_offset + eot)_min": 0.981684923051786
+   },
+   "hour_check_margin": {
+    "days": 21,
+    "n": 14882,
+    "corr_k-2..2": [
+     0.14191961981477558,
+     0.1827053332542281,
+     0.20763785864974627,
+     0.1613834890796956,
+     0.09088249546501105
+    ],
+    "argmax_k": 0,
+    "corr0_minus_corr+1": 0.04625436957005066,
+    "ci95_day_bootstrap": [
+     -0.05001283947936431,
+     0.12656548725859737
+    ]
+   }
+  }
+ }
+}

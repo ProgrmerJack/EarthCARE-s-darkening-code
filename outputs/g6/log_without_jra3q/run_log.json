@@ -1,0 +1,24 @@
+{
+ "utc": "2026-10-31T04:30:46Z",
+ "command": "scripts/g6_sonde_t700.py --allow-missing jra3q",
+ "python": "3.13.17",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "12dc9b9039e6bc46371d5b12aad43ca9eaf94ebf",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/raw/igra2",
+   "data/raw/era5_monthly",
+   "data/extract/m2imnpasm",
+   "data/extract/jra3q_mon",
+   "data/extract/airs3stm",
+   "data/extract/climcaps_aqua"
+  ]
+ }
+}

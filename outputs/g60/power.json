@@ -1,0 +1,9 @@
+{
+ "seed": 20261119,
+ "nsim": 2000,
+ "resid_sd_pct": 0.2136691728141752,
+ "lag1": 0.42488858062745477,
+ "median_halfwidth_pct": 0.1403284897572446,
+ "limit": 0.4,
+ "run_allowed": true
+}

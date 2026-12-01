@@ -1,0 +1,1554 @@
+{
+ "definitions": {
+  "chosen_method_from_part_A": "m1",
+  "counts": {
+   "all_cells": {
+    "n_cells": 112,
+    "calibrated_cells": {
+     "m1": 66,
+     "m2": 47,
+     "m3": 0,
+     "m4": 65
+    },
+    "mean_halfwidth_relative_to_m1": {
+     "m1": 1.0,
+     "m2": 0.9255512787619874,
+     "m3": 0.8534435778001244,
+     "m4": 1.1499130022232198
+    },
+    "chosen_for_part_B": "m1"
+   },
+   "slope0_cells": {
+    "n_cells": 56,
+    "calibrated_cells": {
+     "m1": 32,
+     "m2": 23,
+     "m3": 0,
+     "m4": 30
+    },
+    "mean_halfwidth_relative_to_m1": {
+     "m1": 1.0,
+     "m2": 0.9277141243182033,
+     "m3": 0.855324694538583,
+     "m4": 1.1531714314453556
+    },
+    "chosen_for_part_B": "m1"
+   }
+  },
+  "lags": [
+   1,
+   2,
+   3,
+   6,
+   12
+  ],
+  "reproduction_tolerance_per_decade": 1e-06,
+  "m1": "darkening.stats.linear_trend",
+  "m4": "annual-mean regression, g46.annual_trend (calendar years with >= 6 finite months, t with n_years - 2 df)",
+  "series_list": "outputs/g47/series_list.json (registered list: the two S15 series; everything with group 'post-hoc' is outside the registered list and labelled POST-HOC per the correction of 2026-11-14T15:31:39Z)",
+  "registered_ids": [
+   "S15_south_aqua_minus_terra_allsky",
+   "S15_north_aqua_minus_terra_allsky"
+  ]
+ },
+ "series": [
+  {
+   "id": "S15_south_aqua_minus_terra_allsky",
+   "group": "registered",
+   "label": "Aqua minus Terra all-sky reflected SW, 40-60S, W m-2 per decade (section 15, first bold statement)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g27.tr)",
+   "stored_json": {
+    "file": "outputs/g27/outside_checks.json",
+    "path": "C.40-60S.common_cells_review_fix.aqua_minus_terra.allsky_reflected",
+    "slope": 0.07416200122617388,
+    "ci95": 0.12362091460948804
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 198,
+   "start": "2003-07",
+   "residual_acf": {
+    "1": 0.08373652674385262,
+    "2": 0.03515210360862087,
+    "3": 0.1041894341452001,
+    "6": 0.0018682078475189409,
+    "12": -0.009090189004470966
+   },
+   "intervals": {
+    "m1": {
+     "slope": 0.07416200122617388,
+     "ci95": 0.12362091460948804,
+     "r1": 0.08373652674385262,
+     "n_eff": 167.40246658457133
+    },
+    "m4": {
+     "slope": 0.0702125246714206,
+     "ci95": 0.14354403639095822,
+     "n_years": 17
+    },
+    "stored_estimator": {
+     "slope": 0.07416200122617388,
+     "ci95": 0.12362091460948804
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": 0.07416200122617388,
+     "ci95": 0.12362091460948804
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 1.1611630349476565,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": false,
+    "m1": false,
+    "m4": false,
+    "chosen": false
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "S15_north_aqua_minus_terra_allsky",
+   "group": "registered",
+   "label": "Aqua minus Terra all-sky reflected SW, 40-60N, W m-2 per decade (section 15, first bold statement)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g27.tr)",
+   "stored_json": {
+    "file": "outputs/g27/outside_checks.json",
+    "path": "C.40-60N.common_cells_review_fix.aqua_minus_terra.allsky_reflected",
+    "slope": -0.10665702092815367,
+    "ci95": 0.08279713771646113
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 198,
+   "start": "2003-07",
+   "residual_acf": {
+    "1": 0.089065235397817,
+    "2": 0.11927662520722164,
+    "3": 0.015751397468977368,
+    "6": -0.08297209401642115,
+    "12": 0.042963522739276255
+   },
+   "intervals": {
+    "m1": {
+     "slope": -0.10665702092815367,
+     "ci95": 0.08279713771646113,
+     "r1": 0.08906523539781694,
+     "n_eff": 165.6145816878894
+    },
+    "m4": {
+     "slope": -0.11399625342647436,
+     "ci95": 0.09334591676156936,
+     "n_years": 17
+    },
+    "stored_estimator": {
+     "slope": -0.10665702092815367,
+     "ci95": 0.08279713771646113
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -0.10665702092815367,
+     "ci95": 0.08279713771646113
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 1.127405117327033,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": true,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "P6_40-60S",
+   "group": "post-hoc",
+   "label": "G45 P6, F17 minus AMSR2 relative water anomaly, 40-60S, Jul 2012-Dec 2022, % of band mean per decade",
+   "estimator_of_stored_value": "scripts/g42_lidar_closure_global.trend (lag-1 floored at 0, z = 1.96), not linear_trend",
+   "stored_json": {
+    "file": "outputs/g45/joint_budget.json",
+    "path": "regions.40-60S.water.f17_minus_amsr2_pct_per_decade / _ci95",
+    "slope": -2.7741561484849058,
+    "ci95": 1.2895381397093537
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 126,
+   "start": "2012-07",
+   "residual_acf": {
+    "1": 0.5950018827498165,
+    "2": 0.3374151798357355,
+    "3": 0.16124819143564834,
+    "6": -0.07022733941589822,
+    "12": 0.14636213920078067
+   },
+   "intervals": {
+    "m1": {
+     "slope": -2.7741561484849067,
+     "ci95": 1.3766976573534913,
+     "r1": 0.5950018827498165,
+     "n_eff": 31.99354391077379
+    },
+    "m4": {
+     "slope": -2.733813941461202,
+     "ci95": 1.2778012672505843,
+     "n_years": 11
+    },
+    "stored_estimator": {
+     "slope": -2.7741561484849058,
+     "ci95": 1.2895381397093537
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -2.7741561484849067,
+     "ci95": 1.3766976573534913
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 0.9281640456242066,
+    "m1_over_stored_estimator": 1.067589716783237,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": true,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "P6_60S-60N",
+   "group": "post-hoc",
+   "label": "G45 P6, F17 minus AMSR2 relative water anomaly, 60S-60N, Jul 2012-Dec 2022, % of band mean per decade",
+   "estimator_of_stored_value": "scripts/g42_lidar_closure_global.trend (lag-1 floored at 0, z = 1.96), not linear_trend",
+   "stored_json": {
+    "file": "outputs/g45/joint_budget.json",
+    "path": "regions.60S-60N.water.f17_minus_amsr2_pct_per_decade / _ci95",
+    "slope": -1.793626159673105,
+    "ci95": 1.356170487480027
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 126,
+   "start": "2012-07",
+   "residual_acf": {
+    "1": 0.5856524490760195,
+    "2": 0.44144108156675105,
+    "3": 0.40226720890305245,
+    "6": 0.32386594884638803,
+    "12": 0.03984684217733164
+   },
+   "intervals": {
+    "m1": {
+     "slope": -1.7936261596731056,
+     "ci95": 1.4446444516294363,
+     "r1": 0.5856524490760197,
+     "n_eff": 32.925116375182775
+    },
+    "m4": {
+     "slope": -1.7687468276111538,
+     "ci95": 1.8694762536960692,
+     "n_years": 11
+    },
+    "stored_estimator": {
+     "slope": -1.793626159673105,
+     "ci95": 1.356170487480027
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -1.7936261596731056,
+     "ci95": 1.4446444516294363
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 1.294073605161089,
+    "m1_over_stored_estimator": 1.065238083977043,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": false,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": true,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "P1_40-60S_annual",
+   "group": "post-hoc",
+   "label": "G46 P1, F17 minus GMI relative water anomaly, 40-60S, Mar 2014-Dec 2022, % of band mean per decade; stored interval = annual",
+   "estimator_of_stored_value": "g46.annual_trend (annual-mean regression), the interval quoted in section 21",
+   "stored_json": {
+    "file": "outputs/g46/posthoc_pairs.json",
+    "path": "bands.40-60S.annual.P1.pct / ci95",
+    "slope": -3.241921392309251,
+    "ci95": 3.151338332234801
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 106,
+   "start": "2014-03",
+   "residual_acf": {
+    "1": -0.4923168649128865,
+    "2": -0.00792824941181184,
+    "3": 0.5171406679302929,
+    "6": 0.03487179668330705,
+    "12": -0.79266214096937
+   },
+   "intervals": {
+    "m1": {
+     "slope": -3.2729877461237225,
+     "ci95": 1.4874303151528858,
+     "r1": -0.4923168649128866,
+     "n_eff": 311.5833021587824
+    },
+    "m4": {
+     "slope": -3.241921392309251,
+     "ci95": 3.151338332234801,
+     "n_years": 9
+    },
+    "stored_estimator": {
+     "slope": -3.241921392309251,
+     "ci95": 3.151338332234801
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -3.2729877461237225,
+     "ci95": 1.4874303151528858
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 2.118646030090418,
+    "m1_over_stored_estimator": 0.4719995628327412,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": true,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "P1_40-60S_lag1",
+   "group": "post-hoc",
+   "label": "G46 P1, F17 minus GMI relative water anomaly, 40-60S, Mar 2014-Dec 2022, % of band mean per decade; stored interval = lag1",
+   "estimator_of_stored_value": "scripts/g42_lidar_closure_global.trend (lag-1 floored at 0, z = 1.96)",
+   "stored_json": {
+    "file": "outputs/g46/posthoc_pairs.json",
+    "path": "bands.40-60S.lag1.P1.pct / ci95",
+    "slope": -3.2729877461237242,
+    "ci95": 2.556321967658184
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 106,
+   "start": "2014-03",
+   "residual_acf": {
+    "1": -0.4923168649128865,
+    "2": -0.00792824941181184,
+    "3": 0.5171406679302929,
+    "6": 0.03487179668330705,
+    "12": -0.79266214096937
+   },
+   "intervals": {
+    "m1": {
+     "slope": -3.2729877461237225,
+     "ci95": 1.4874303151528858,
+     "r1": -0.4923168649128866,
+     "n_eff": 311.5833021587824
+    },
+    "m4": {
+     "slope": -3.241921392309251,
+     "ci95": 3.151338332234801,
+     "n_years": 9
+    },
+    "stored_estimator": {
+     "slope": -3.2729877461237242,
+     "ci95": 2.556321967658184
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -3.2729877461237225,
+     "ci95": 1.4874303151528858
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 2.118646030090418,
+    "m1_over_stored_estimator": 0.5818634483337414,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": true,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "P1_60S-60N_annual",
+   "group": "post-hoc",
+   "label": "G46 P1, F17 minus GMI relative water anomaly, 60S-60N, Mar 2014-Dec 2022, % of band mean per decade; stored interval = annual",
+   "estimator_of_stored_value": "g46.annual_trend (annual-mean regression), the interval quoted in section 21",
+   "stored_json": {
+    "file": "outputs/g46/posthoc_pairs.json",
+    "path": "bands.60S-60N.annual.P1.pct / ci95",
+    "slope": -1.7546012306219625,
+    "ci95": 2.2548077100252293
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 106,
+   "start": "2014-03",
+   "residual_acf": {
+    "1": 0.047492264889466326,
+    "2": 0.20561389409699524,
+    "3": 0.18540279750853336,
+    "6": 0.022072416946905236,
+    "12": -0.08873106202851253
+   },
+   "intervals": {
+    "m1": {
+     "slope": -1.7805741550291105,
+     "ci95": 1.0733246873585718,
+     "r1": 0.04749226488946629,
+     "n_eff": 96.38812935040691
+    },
+    "m4": {
+     "slope": -1.7546012306219625,
+     "ci95": 2.2548077100252293,
+     "n_years": 9
+    },
+    "stored_estimator": {
+     "slope": -1.7546012306219625,
+     "ci95": 2.2548077100252293
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -1.7805741550291105,
+     "ci95": 1.0733246873585718
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 2.1007694471038962,
+    "m1_over_stored_estimator": 0.47601606229498045,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": false,
+    "m1": true,
+    "m4": false,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": true,
+    "chosen": false,
+    "stored_estimator": true
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "P1_60S-60N_lag1",
+   "group": "post-hoc",
+   "label": "G46 P1, F17 minus GMI relative water anomaly, 60S-60N, Mar 2014-Dec 2022, % of band mean per decade; stored interval = lag1",
+   "estimator_of_stored_value": "scripts/g42_lidar_closure_global.trend (lag-1 floored at 0, z = 1.96)",
+   "stored_json": {
+    "file": "outputs/g46/posthoc_pairs.json",
+    "path": "bands.60S-60N.lag1.P1.pct / ci95",
+    "slope": -1.7805741550291105,
+    "ci95": 1.0585676773897377
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 106,
+   "start": "2014-03",
+   "residual_acf": {
+    "1": 0.047492264889466326,
+    "2": 0.20561389409699524,
+    "3": 0.18540279750853336,
+    "6": 0.022072416946905236,
+    "12": -0.08873106202851253
+   },
+   "intervals": {
+    "m1": {
+     "slope": -1.7805741550291105,
+     "ci95": 1.0733246873585718,
+     "r1": 0.04749226488946629,
+     "n_eff": 96.38812935040691
+    },
+    "m4": {
+     "slope": -1.7546012306219625,
+     "ci95": 2.2548077100252293,
+     "n_years": 9
+    },
+    "stored_estimator": {
+     "slope": -1.7805741550291105,
+     "ci95": 1.0585676773897377
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -1.7805741550291105,
+     "ci95": 1.0733246873585718
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 2.1007694471038962,
+    "m1_over_stored_estimator": 1.0139405446472942,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": false,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": true,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "G30_T_C_H2_2011-07_2019-12",
+   "group": "post-hoc",
+   "label": "CERES all-sky albedo, ocean 60S-60N (ln A); H2_2011-07_2019-12; % per decade (section 15, G29/G30 g16.trend)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g16.trend)",
+   "stored_json": {
+    "file": "outputs/g30/misr_desert_ensemble.json",
+    "path": "results.H2_2011-07_2019-12.<T_C>",
+    "slope": -1.8794525926848173,
+    "ci95": 0.7492950197350415
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 102,
+   "start": "2011-07",
+   "residual_acf": {
+    "1": 0.18058138817752528,
+    "2": 0.06723036276154157,
+    "3": 0.12515561011319926,
+    "6": -0.12499906427393898,
+    "12": -0.09418063510236362
+   },
+   "intervals": {
+    "m1": {
+     "slope": -1.8794525926848173,
+     "ci95": 0.7492950197350415,
+     "r1": 0.18058138817752528,
+     "n_eff": 70.79621891627204
+    },
+    "m4": {
+     "slope": -1.8759459257125854,
+     "ci95": 0.5228785001621876,
+     "n_years": 9
+    },
+    "stored_estimator": {
+     "slope": -1.8794525926848173,
+     "ci95": 0.7492950197350415
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -1.8794525926848173,
+     "ci95": 0.7492950197350415
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 0.6978272728238376,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": true,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "G30_T_nir_H2_2011-07_2019-12",
+   "group": "post-hoc",
+   "label": "MISR near-infrared albedo, ocean 60S-60N (ln A); H2_2011-07_2019-12; % per decade (section 15, G29/G30 g16.trend)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g16.trend)",
+   "stored_json": {
+    "file": "outputs/g30/misr_desert_ensemble.json",
+    "path": "results.H2_2011-07_2019-12.<T_nir>",
+    "slope": -2.629959868316946,
+    "ci95": 1.1280741465492679
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 102,
+   "start": "2011-07",
+   "residual_acf": {
+    "1": 0.15703477568723306,
+    "2": 0.04952484681013079,
+    "3": 0.16762433567162194,
+    "6": 0.028569554171178037,
+    "12": -0.21220664522262467
+   },
+   "intervals": {
+    "m1": {
+     "slope": -2.629959868316946,
+     "ci95": 1.1280741465492679,
+     "r1": 0.15703477568723304,
+     "n_eff": 74.31276456563897
+    },
+    "m4": {
+     "slope": -2.5739010758005527,
+     "ci95": 0.8729189577625979,
+     "n_years": 9
+    },
+    "stored_estimator": {
+     "slope": -2.629959868316946,
+     "ci95": 1.1280741465492679
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -2.629959868316946,
+     "ci95": 1.1280741465492679
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 0.7738134593659654,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": true,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "G30_d_nir_H2_2011-07_2019-12",
+   "group": "post-hoc",
+   "label": "MISR near-infrared, 593-cell desert ensemble (ln A); H2_2011-07_2019-12; % per decade (section 15, G29/G30 g16.trend)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g16.trend)",
+   "stored_json": {
+    "file": "outputs/g30/misr_desert_ensemble.json",
+    "path": "results.H2_2011-07_2019-12.<d_nir>",
+    "slope": -0.7548356651389649,
+    "ci95": 0.6009652439505124
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 102,
+   "start": "2011-07",
+   "residual_acf": {
+    "1": -0.06147194383081603,
+    "2": 0.04171447839295668,
+    "3": -0.15401425759434537,
+    "6": -0.011766688834922719,
+    "12": -0.212268435249698
+   },
+   "intervals": {
+    "m1": {
+     "slope": -0.7548356651389649,
+     "ci95": 0.6009652439505124,
+     "r1": -0.06147194383081604,
+     "n_eff": 115.36164269044066
+    },
+    "m4": {
+     "slope": -0.647611397855346,
+     "ci95": 0.9001650933619515,
+     "n_years": 9
+    },
+    "stored_estimator": {
+     "slope": -0.7548356651389649,
+     "ci95": 0.6009652439505124
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -0.7548356651389649,
+     "ci95": 0.6009652439505124
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 1.4978654796151194,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": false,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": true,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "G30_dK_H2_2011-07_2019-12",
+   "group": "post-hoc",
+   "label": "CERES clear-sky albedo at the desert ensemble (ln A); H2_2011-07_2019-12; % per decade (section 15, G29/G30 g16.trend)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g16.trend)",
+   "stored_json": {
+    "file": "outputs/g30/misr_desert_ensemble.json",
+    "path": "results.H2_2011-07_2019-12.<dK>",
+    "slope": -1.189099044740059,
+    "ci95": 0.6745870004760871
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 102,
+   "start": "2011-07",
+   "residual_acf": {
+    "1": 0.19584842467207111,
+    "2": 0.07779654443707648,
+    "3": 0.11120805649728788,
+    "6": 0.07416130312089321,
+    "12": -0.09806181630845934
+   },
+   "intervals": {
+    "m1": {
+     "slope": -1.189099044740059,
+     "ci95": 0.6745870004760871,
+     "r1": 0.19584842467207111,
+     "n_eff": 68.59018165779786
+    },
+    "m4": {
+     "slope": -1.3208302040261009,
+     "ci95": 0.7834915805068029,
+     "n_years": 9
+    },
+    "stored_estimator": {
+     "slope": -1.189099044740059,
+     "ci95": 0.6745870004760871
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -1.189099044740059,
+     "ci95": 0.6745870004760871
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 1.1614388951371089,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": true,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "G30_pi_nir_H2_2011-07_2019-12",
+   "group": "post-hoc",
+   "label": "MISR NIR minus s x CERES, ocean (ln A); H2_2011-07_2019-12; % per decade (section 15, G29/G30 g16.trend)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g16.trend)",
+   "stored_json": {
+    "file": "outputs/g30/misr_desert_ensemble.json",
+    "path": "results.H2_2011-07_2019-12.<pi_nir>",
+    "slope": -0.13007864116208465,
+    "ci95": 0.49716318757437933
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 102,
+   "start": "2011-07",
+   "residual_acf": {
+    "1": 0.19181107197391578,
+    "2": 0.10531303331083232,
+    "3": 0.0958794475395313,
+    "6": -0.03673971405597433,
+    "12": -0.012456634965252802
+   },
+   "intervals": {
+    "m1": {
+     "slope": -0.13007864116208465,
+     "ci95": 0.49716318757437933,
+     "r1": 0.19181107197391573,
+     "n_eff": 69.16806916563434
+    },
+    "m4": {
+     "slope": -0.07868270389710261,
+     "ci95": 0.5923098403182103,
+     "n_years": 9
+    },
+    "stored_estimator": {
+     "slope": -0.13007864116208465,
+     "ci95": 0.49716318757437933
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -0.13007864116208465,
+     "ci95": 0.49716318757437933
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 1.1913791188121634,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": false,
+    "m1": false,
+    "m4": false,
+    "chosen": false
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "G30_T_C_whole_2003-07_2019-12",
+   "group": "post-hoc",
+   "label": "CERES all-sky albedo, ocean 60S-60N (ln A); whole_2003-07_2019-12; % per decade (section 15, G29/G30 g16.trend)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g16.trend)",
+   "stored_json": {
+    "file": "outputs/g30/misr_desert_ensemble.json",
+    "path": "results.whole_2003-07_2019-12.<T_C>",
+    "slope": -0.8032623463230011,
+    "ci95": 0.3197300285254363
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 198,
+   "start": "2003-07",
+   "residual_acf": {
+    "1": 0.23311350857149074,
+    "2": 0.16934592052517977,
+    "3": 0.11292089028326398,
+    "6": 0.0983712632507993,
+    "12": 0.03159942951286552
+   },
+   "intervals": {
+    "m1": {
+     "slope": -0.8032623463230011,
+     "ci95": 0.3197300285254363,
+     "r1": 0.23311350857149069,
+     "n_eff": 123.13831958482808
+    },
+    "m4": {
+     "slope": -0.7249612629024031,
+     "ci95": 0.43919119135026674,
+     "n_years": 17
+    },
+    "stored_estimator": {
+     "slope": -0.8032623463230011,
+     "ci95": 0.3197300285254363
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -0.8032623463230011,
+     "ci95": 0.3197300285254363
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 1.373631351974582,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": true,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "G30_T_nir_whole_2003-07_2019-12",
+   "group": "post-hoc",
+   "label": "MISR near-infrared albedo, ocean 60S-60N (ln A); whole_2003-07_2019-12; % per decade (section 15, G29/G30 g16.trend)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g16.trend)",
+   "stored_json": {
+    "file": "outputs/g30/misr_desert_ensemble.json",
+    "path": "results.whole_2003-07_2019-12.<T_nir>",
+    "slope": -1.5959539910824958,
+    "ci95": 0.44915513496730974
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 198,
+   "start": "2003-07",
+   "residual_acf": {
+    "1": 0.1997955024472855,
+    "2": 0.15613382965926426,
+    "3": 0.11834707976170139,
+    "6": 0.09935917653051597,
+    "12": -0.16175281232764607
+   },
+   "intervals": {
+    "m1": {
+     "slope": -1.5959539910824958,
+     "ci95": 0.44915513496730974,
+     "r1": 0.1997955024472855,
+     "n_eff": 132.05624641220786
+    },
+    "m4": {
+     "slope": -1.519928992124892,
+     "ci95": 0.6070842614875512,
+     "n_years": 17
+    },
+    "stored_estimator": {
+     "slope": -1.5959539910824958,
+     "ci95": 0.44915513496730974
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -1.5959539910824958,
+     "ci95": 0.44915513496730974
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 1.3516137615386181,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": true,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "G30_d_nir_whole_2003-07_2019-12",
+   "group": "post-hoc",
+   "label": "MISR near-infrared, 593-cell desert ensemble (ln A); whole_2003-07_2019-12; % per decade (section 15, G29/G30 g16.trend)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g16.trend)",
+   "stored_json": {
+    "file": "outputs/g30/misr_desert_ensemble.json",
+    "path": "results.whole_2003-07_2019-12.<d_nir>",
+    "slope": -1.1687537335135731,
+    "ci95": 0.24993679099108265
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 198,
+   "start": "2003-07",
+   "residual_acf": {
+    "1": 0.041354138513253334,
+    "2": 0.006549959623181792,
+    "3": -0.029580922076125084,
+    "6": 0.018661610751363234,
+    "12": -0.10694251962576672
+   },
+   "intervals": {
+    "m1": {
+     "slope": -1.1687537335135731,
+     "ci95": 0.24993679099108265,
+     "r1": 0.04135413851325331,
+     "n_eff": 182.2740925055248
+    },
+    "m4": {
+     "slope": -1.2015186512456362,
+     "ci95": 0.29503850641785295,
+     "n_years": 17
+    },
+    "stored_estimator": {
+     "slope": -1.1687537335135731,
+     "ci95": 0.24993679099108265
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -1.1687537335135731,
+     "ci95": 0.24993679099108265
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 1.1804524865984194,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": true,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "G30_dK_whole_2003-07_2019-12",
+   "group": "post-hoc",
+   "label": "CERES clear-sky albedo at the desert ensemble (ln A); whole_2003-07_2019-12; % per decade (section 15, G29/G30 g16.trend)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g16.trend)",
+   "stored_json": {
+    "file": "outputs/g30/misr_desert_ensemble.json",
+    "path": "results.whole_2003-07_2019-12.<dK>",
+    "slope": -0.5141927876402249,
+    "ci95": 0.24657111264727744
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 198,
+   "start": "2003-07",
+   "residual_acf": {
+    "1": 0.14679265827235646,
+    "2": 0.05352745717349246,
+    "3": 0.04271810413502054,
+    "6": 0.0085980024832592,
+    "12": -0.06928029804944495
+   },
+   "intervals": {
+    "m1": {
+     "slope": -0.5141927876402249,
+     "ci95": 0.24657111264727744,
+     "r1": 0.14679265827235652,
+     "n_eff": 147.31089569109565
+    },
+    "m4": {
+     "slope": -0.5138403505102316,
+     "ci95": 0.22693052934299973,
+     "n_years": 17
+    },
+    "stored_estimator": {
+     "slope": -0.5141927876402249,
+     "ci95": 0.24657111264727744
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -0.5141927876402249,
+     "ci95": 0.24657111264727744
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 0.9203451568457909,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": true,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "G30_pi_nir_whole_2003-07_2019-12",
+   "group": "post-hoc",
+   "label": "MISR NIR minus s x CERES, ocean (ln A); whole_2003-07_2019-12; % per decade (section 15, G29/G30 g16.trend)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g16.trend)",
+   "stored_json": {
+    "file": "outputs/g30/misr_desert_ensemble.json",
+    "path": "results.whole_2003-07_2019-12.<pi_nir>",
+    "slope": -0.5275257755489223,
+    "ci95": 0.20499976425326716
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 198,
+   "start": "2003-07",
+   "residual_acf": {
+    "1": 0.30175560172071764,
+    "2": 0.1477415081245863,
+    "3": 0.11775430662927552,
+    "6": 0.015092065438350472,
+    "12": 0.029480340090536822
+   },
+   "intervals": {
+    "m1": {
+     "slope": -0.5275257755489223,
+     "ci95": 0.20499976425326716,
+     "r1": 0.3017556017207176,
+     "n_eff": 106.2045676443027
+    },
+    "m4": {
+     "slope": -0.5556506075228818,
+     "ci95": 0.27188264243916316,
+     "n_years": 17
+    },
+    "stored_estimator": {
+     "slope": -0.5275257755489223,
+     "ci95": 0.20499976425326716
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -0.5275257755489223,
+     "ci95": 0.20499976425326716
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 1.32625831756209,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": true,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "G30_T_C_H1_2003-07_2011-06",
+   "group": "post-hoc",
+   "label": "CERES all-sky albedo, ocean 60S-60N (ln A); H1_2003-07_2011-06; % per decade (section 15, G29/G30 g16.trend)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g16.trend)",
+   "stored_json": {
+    "file": "outputs/g30/misr_desert_ensemble.json",
+    "path": "results.H1_2003-07_2011-06.<T_C>",
+    "slope": 0.3017391805343504,
+    "ci95": 0.7984988782068803
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 96,
+   "start": "2003-07",
+   "residual_acf": {
+    "1": 0.11582985347709193,
+    "2": 0.17573113976206087,
+    "3": 0.009423816150410734,
+    "6": 0.06584820519435679,
+    "12": -0.10841308931463398
+   },
+   "intervals": {
+    "m1": {
+     "slope": 0.3017391805343504,
+     "ci95": 0.7984988782068803,
+     "r1": 0.1158298534770919,
+     "n_eff": 76.06924460902299
+    },
+    "m4": {
+     "slope": 0.3632667991850111,
+     "ci95": 1.204689171197386,
+     "n_years": 9
+    },
+    "stored_estimator": {
+     "slope": 0.3017391805343504,
+     "ci95": 0.7984988782068803
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": 0.3017391805343504,
+     "ci95": 0.7984988782068803
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 1.5086923777559362,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": false,
+    "m1": false,
+    "m4": false,
+    "chosen": false
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "G30_T_nir_H1_2003-07_2011-06",
+   "group": "post-hoc",
+   "label": "MISR near-infrared albedo, ocean 60S-60N (ln A); H1_2003-07_2011-06; % per decade (section 15, G29/G30 g16.trend)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g16.trend)",
+   "stored_json": {
+    "file": "outputs/g30/misr_desert_ensemble.json",
+    "path": "results.H1_2003-07_2011-06.<T_nir>",
+    "slope": -0.8089131956157616,
+    "ci95": 1.297642334537937
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 96,
+   "start": "2003-07",
+   "residual_acf": {
+    "1": 0.1903171484184037,
+    "2": 0.2786903742469216,
+    "3": 0.06667260809363174,
+    "6": 0.09461756021211823,
+    "12": -0.2813854112258849
+   },
+   "intervals": {
+    "m1": {
+     "slope": -0.8089131956157616,
+     "ci95": 1.297642334537937,
+     "r1": 0.1903171484184037,
+     "n_eff": 65.30154913345065
+    },
+    "m4": {
+     "slope": -0.5857173034611146,
+     "ci95": 2.156062868916573,
+     "n_years": 9
+    },
+    "stored_estimator": {
+     "slope": -0.8089131956157616,
+     "ci95": 1.297642334537937
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -0.8089131956157616,
+     "ci95": 1.297642334537937
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 1.6615232190958853,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": false,
+    "m1": false,
+    "m4": false,
+    "chosen": false
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "G30_d_nir_H1_2003-07_2011-06",
+   "group": "post-hoc",
+   "label": "MISR near-infrared, 593-cell desert ensemble (ln A); H1_2003-07_2011-06; % per decade (section 15, G29/G30 g16.trend)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g16.trend)",
+   "stored_json": {
+    "file": "outputs/g30/misr_desert_ensemble.json",
+    "path": "results.H1_2003-07_2011-06.<d_nir>",
+    "slope": -1.8839524521289537,
+    "ci95": 0.7475153769510241
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 96,
+   "start": "2003-07",
+   "residual_acf": {
+    "1": 0.10276531609471594,
+    "2": -0.046408260500876077,
+    "3": 0.02183446057059889,
+    "6": -0.04346563557683643,
+    "12": -0.16793599273664073
+   },
+   "intervals": {
+    "m1": {
+     "slope": -1.8839524521289537,
+     "ci95": 0.7475153769510241,
+     "r1": 0.10276531609471597,
+     "n_eff": 78.1077609150243
+    },
+    "m4": {
+     "slope": -1.8354102296547756,
+     "ci95": 0.6605335267944742,
+     "n_years": 9
+    },
+    "stored_estimator": {
+     "slope": -1.8839524521289537,
+     "ci95": 0.7475153769510241
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -1.8839524521289537,
+     "ci95": 0.7475153769510241
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 0.8836387145488128,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": true,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "G30_dK_H1_2003-07_2011-06",
+   "group": "post-hoc",
+   "label": "CERES clear-sky albedo at the desert ensemble (ln A); H1_2003-07_2011-06; % per decade (section 15, G29/G30 g16.trend)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g16.trend)",
+   "stored_json": {
+    "file": "outputs/g30/misr_desert_ensemble.json",
+    "path": "results.H1_2003-07_2011-06.<dK>",
+    "slope": -0.36273720079254235,
+    "ci95": 0.6369072699809915
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 96,
+   "start": "2003-07",
+   "residual_acf": {
+    "1": 0.0583791472994833,
+    "2": 0.022589253123257637,
+    "3": -0.09657624125985836,
+    "6": -0.029195069775662205,
+    "12": -0.263486355082019
+   },
+   "intervals": {
+    "m1": {
+     "slope": -0.36273720079254235,
+     "ci95": 0.6369072699809915,
+     "r1": 0.058379147299483285,
+     "n_eff": 85.40946983876177
+    },
+    "m4": {
+     "slope": -0.49673351572386726,
+     "ci95": 0.7423415630950784,
+     "n_years": 9
+    },
+    "stored_estimator": {
+     "slope": -0.36273720079254235,
+     "ci95": 0.6369072699809915
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -0.36273720079254235,
+     "ci95": 0.6369072699809915
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 1.16554104197497,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": false,
+    "m1": false,
+    "m4": false,
+    "chosen": false
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  },
+  {
+   "id": "G30_pi_nir_H1_2003-07_2011-06",
+   "group": "post-hoc",
+   "label": "MISR NIR minus s x CERES, ocean (ln A); H1_2003-07_2011-06; % per decade (section 15, G29/G30 g16.trend)",
+   "estimator_of_stored_value": "darkening.stats.linear_trend (g16.trend)",
+   "stored_json": {
+    "file": "outputs/g30/misr_desert_ensemble.json",
+    "path": "results.H1_2003-07_2011-06.<pi_nir>",
+    "slope": -1.2102600330615891,
+    "ci95": 0.5732056363177109
+   },
+   "reproduced_max_abs_diff": 0.0,
+   "reproduced": true,
+   "n_months_finite": 96,
+   "start": "2003-07",
+   "residual_acf": {
+    "1": 0.3148847840791123,
+    "2": 0.05162258887524014,
+    "3": 0.016927428859316383,
+    "6": -0.09378275344027187,
+    "12": -0.1625281615528418
+   },
+   "intervals": {
+    "m1": {
+     "slope": -1.2102600330615891,
+     "ci95": 0.5732056363177109,
+     "r1": 0.31488478407911236,
+     "n_eff": 50.02039838377807
+    },
+    "m4": {
+     "slope": -1.0689033497435632,
+     "ci95": 0.7968882970020984,
+     "n_years": 9
+    },
+    "stored_estimator": {
+     "slope": -1.2102600330615891,
+     "ci95": 0.5732056363177109
+    },
+    "chosen": {
+     "method": "m1",
+     "slope": -1.2102600330615891,
+     "ci95": 0.5732056363177109
+    }
+   },
+   "halfwidth_ratio": {
+    "m4_over_m1": 1.3902310907501383,
+    "m1_over_stored_estimator": 1.0,
+    "chosen_over_m1": 1.0
+   },
+   "excludes_zero": {
+    "stored_estimator": true,
+    "m1": true,
+    "m4": true,
+    "chosen": true
+   },
+   "verdict_flips_vs_m1": {
+    "m4": false,
+    "chosen": false,
+    "stored_estimator": false
+   },
+   "reference_values": "zero only (no other reference value is stated for this series in the findings)"
+  }
+ ],
+ "g30_f_verdicts": {
+  "H2_2011-07_2019-12": {
+   "stored_f": {
+    "slope": 0.7500851363612073,
+    "ci95": 0.3119972170394682
+   },
+   "f_m1": {
+    "slope": 0.7500851363612073,
+    "ci95": 0.3119972170394682
+   },
+   "f_m1_reproduces_stored": true,
+   "f_m4_intervals": {
+    "slope": 0.7500851363612073,
+    "ci95": 0.4310434147690608
+   },
+   "verdict_m1": "does not discriminate",
+   "verdict_m4": "does not discriminate",
+   "verdict_flips": false,
+   "note": "m4 half-widths of pi and d (monthly slopes kept); reference value 0.5 of the registered G30 verdict"
+  },
+  "whole_2003-07_2019-12": {
+   "stored_f": {
+    "slope": 0.39983957454371344,
+    "ci95": 0.3025513766461931
+   },
+   "f_m1": {
+    "slope": 0.39983957454371344,
+    "ci95": 0.3025513766461931
+   },
+   "f_m1_reproduces_stored": true,
+   "f_m4_intervals": {
+    "slope": 0.39983957454371344,
+    "ci95": 0.3755126162513077
+   },
+   "verdict_m1": "does not discriminate",
+   "verdict_m4": "does not discriminate",
+   "verdict_flips": false,
+   "note": "m4 half-widths of pi and d (monthly slopes kept); reference value 0.5 of the registered G30 verdict"
+  },
+  "H1_2003-07_2011-06": {
+   "stored_f": {
+    "slope": 2.678580866068451,
+    "ci95": 2.347073023903474
+   },
+   "f_m1": {
+    "slope": 2.678580866068451,
+    "ci95": 2.347073023903474
+   },
+   "f_m1_reproduces_stored": true,
+   "f_m4_intervals": {
+    "slope": 2.678580866068451,
+    "ci95": 2.578952573329064
+   },
+   "verdict_m1": "does not discriminate",
+   "verdict_m4": "does not discriminate",
+   "verdict_flips": false,
+   "note": "m4 half-widths of pi and d (monthly slopes kept); reference value 0.5 of the registered G30 verdict"
+  }
+ },
+ "g30_ensemble": {
+  "n_cells": 593,
+  "n_cells_stored": 593,
+  "s_nir": 1.3301103886238463
+ },
+ "not_reproduced": [],
+ "summary": {
+  "n_series": 23,
+  "n_used": 23,
+  "n_flip_m4_vs_m1": 4,
+  "n_flip_chosen_vs_m1": 0
+ },
+ "wall_seconds": 49.12728571891785
+}

@@ -1,0 +1,23 @@
+{
+ "utc": "2026-11-27T12:05:24Z",
+ "command": "scripts/g100_airs_counts.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "4e76803e9c99c1b69ae4f985a7ca0bbd1b6884ee",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g6/sonde_t700.json",
+   "IGRA2",
+   "AIRS3STM v7 700 hPa T and _ct",
+   "ERA5 LSM"
+  ]
+ },
+ "seed": 100
+}

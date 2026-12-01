@@ -1,0 +1,143 @@
+{
+ "period": "2012-02..2023-12",
+ "ocean": "land fraction < 0.5, 60S-60N",
+ "cldprop_aqua_standard": {
+  "label": "CLDPROP Aqua MODIS",
+  "pct_per_decade": -9.43581768258722,
+  "ci95_halfwidth": 1.7006494873538163,
+  "n_months": 142
+ },
+ "cldprop_aqua_re37": {
+  "label": "CLDPROP Aqua MODIS",
+  "pct_per_decade": -6.459070744273651,
+  "ci95_halfwidth": 1.2594855457036247,
+  "n_months": 142
+ },
+ "cldprop_aqua_re16": {
+  "label": "CLDPROP Aqua MODIS",
+  "pct_per_decade": -7.576258777937263,
+  "ci95_halfwidth": 3.8854375895522737,
+  "n_months": 142
+ },
+ "cldprop_snpp_standard": {
+  "label": "CLDPROP SNPP VIIRS",
+  "pct_per_decade": -9.272393695507064,
+  "ci95_halfwidth": 1.4989785576668933,
+  "n_months": 142
+ },
+ "cldprop_snpp_re37": {
+  "label": "CLDPROP SNPP VIIRS",
+  "pct_per_decade": -6.804141662139966,
+  "ci95_halfwidth": 1.4695225677116912,
+  "n_months": 142
+ },
+ "cldprop_snpp_re16": {
+  "label": "CLDPROP SNPP VIIRS",
+  "pct_per_decade": -7.994057717710741,
+  "ci95_halfwidth": 1.566453826015811,
+  "n_months": 142
+ },
+ "cldprop_n20_standard": {
+  "label": "CLDPROP NOAA-20 VIIRS",
+  "pct_per_decade": -8.860547525336164,
+  "ci95_halfwidth": 6.277973390810419,
+  "n_months": 68
+ },
+ "cldprop_n20_re37": {
+  "label": "CLDPROP NOAA-20 VIIRS",
+  "pct_per_decade": -6.0997948401537005,
+  "ci95_halfwidth": 5.23198290343251,
+  "n_months": 68
+ },
+ "cldprop_n20_re16": {
+  "label": "CLDPROP NOAA-20 VIIRS",
+  "pct_per_decade": -5.572663887927723,
+  "ci95_halfwidth": 7.067471693034441,
+  "n_months": 68
+ },
+ "myd08_m3_standard": {
+  "label": "MYD08 C6.1 (Aqua, operational)",
+  "pct_per_decade": -8.668574309971113,
+  "ci95_halfwidth": 1.6688854954577832,
+  "n_months": 143
+ },
+ "myd08_m3_re37": {
+  "label": "MYD08 C6.1 (Aqua, operational)",
+  "pct_per_decade": -6.528701912928458,
+  "ci95_halfwidth": 1.306639605402039,
+  "n_months": 143
+ },
+ "mod08_m3_standard": {
+  "label": "MOD08 C6.1 (Terra, operational)",
+  "pct_per_decade": -3.9555631860877574,
+  "ci95_halfwidth": 5.919185908696537,
+  "n_months": 143
+ },
+ "mod08_m3_re37": {
+  "label": "MOD08 C6.1 (Terra, operational)",
+  "pct_per_decade": -4.2343888129595895,
+  "ci95_halfwidth": 1.3318956774309545,
+  "n_months": 143
+ },
+ "diff_cldprop_aqua-cldprop_snpp_standard": {
+  "period": "2012-02..2023-12",
+  "pct_per_decade": -0.21120990580655896,
+  "ci95_halfwidth": 0.5781276044504265,
+  "n_months": 141
+ },
+ "diff_cldprop_aqua-cldprop_snpp_re37": {
+  "period": "2012-02..2023-12",
+  "pct_per_decade": 0.3193571617343219,
+  "ci95_halfwidth": 0.42236296124273287,
+  "n_months": 141
+ },
+ "diff_cldprop_aqua-cldprop_snpp_re16": {
+  "period": "2012-02..2023-12",
+  "pct_per_decade": 0.37100179151755885,
+  "ci95_halfwidth": 3.405543120695615,
+  "n_months": 141
+ },
+ "diff_cldprop_n20-cldprop_snpp_standard": {
+  "period": "2018-05..2023-12",
+  "pct_per_decade": -0.20144488643435862,
+  "ci95_halfwidth": 1.5472520228174036,
+  "n_months": 68
+ },
+ "diff_cldprop_n20-cldprop_snpp_re37": {
+  "period": "2018-05..2023-12",
+  "pct_per_decade": -1.4813791946700618,
+  "ci95_halfwidth": 1.0496028052859248,
+  "n_months": 68
+ },
+ "diff_cldprop_n20-cldprop_snpp_re16": {
+  "period": "2018-05..2023-12",
+  "pct_per_decade": 2.668163134242954,
+  "ci95_halfwidth": 1.631527030153113,
+  "n_months": 68
+ },
+ "diff_myd08_m3-mod08_m3_standard": {
+  "period": "2012-02..2023-12",
+  "pct_per_decade": -4.713011123883356,
+  "ci95_halfwidth": 79.07250878049487,
+  "n_months": 143
+ },
+ "diff_myd08_m3-mod08_m3_re37": {
+  "period": "2012-02..2023-12",
+  "pct_per_decade": -2.294313099968869,
+  "ci95_halfwidth": 0.8040263631177266,
+  "n_months": 143
+ },
+ "diff_myd08_m3-cldprop_aqua_standard": {
+  "period": "2012-02..2023-12",
+  "pct_per_decade": 0.6551405114150413,
+  "ci95_halfwidth": 0.5936912507971579,
+  "n_months": 142
+ },
+ "diff_myd08_m3-cldprop_aqua_re37": {
+  "period": "2012-02..2023-12",
+  "pct_per_decade": -0.1514940695764652,
+  "ci95_halfwidth": 0.26025593828345944,
+  "n_months": 142
+ },
+ "decision": "physical or Terra artefact"
+}

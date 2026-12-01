@@ -1,0 +1,575 @@
+{
+ "check_g5_reconstruction": 0.15548783664306054,
+ "frac60": 0.8650532439377459,
+ "gmst_trend_K_per_dec": {
+  "hadcrut5": {
+   "slope": 0.2544715950432037,
+   "ci95": 0.07474772393060393
+  },
+  "gistemp": {
+   "slope": 0.26300399756141996,
+   "ci95": 0.07109067750911194
+  }
+ },
+ "primary_g6b": {
+  "n_members": 16,
+  "60S-60N": {
+   "observed": 0.5405044746644517,
+   "reconstructed_mean": 0.14816785878444466,
+   "reconstructed_sd": 0.05889043140491232,
+   "reconstructed_min": 0.03896312524365339,
+   "reconstructed_max": 0.2346498478912187,
+   "fraction_explained": 0.27412882913953324,
+   "fraction_min": 0.07208659145299753,
+   "fraction_max": 0.43413118464355116
+  },
+  "NH": {
+   "observed": 0.5968286804308087,
+   "reconstructed_mean": 0.24559815216214523,
+   "reconstructed_sd": 0.08245831391073054,
+   "reconstructed_min": 0.14310549847806162,
+   "reconstructed_max": 0.40829654890813094,
+   "fraction_explained": 0.4115052781727332,
+   "fraction_min": 0.23977651069778316,
+   "fraction_max": 0.6841101346091651
+  },
+  "SH": {
+   "observed": 0.6528157280545249,
+   "reconstructed_mean": 0.09696540637670385,
+   "reconstructed_sd": 0.09268570568106008,
+   "reconstructed_min": -0.08525327454778106,
+   "reconstructed_max": 0.24452229553632512,
+   "fraction_explained": 0.14853411492654026,
+   "fraction_min": -0.13059316876731328,
+   "fraction_max": 0.37456557038696525
+  },
+  "-60..-50": {
+   "observed": 0.5967167389527201,
+   "reconstructed_mean": -0.530000673547516,
+   "reconstructed_sd": 0.17232115915459956,
+   "reconstructed_min": -0.7827626024005051,
+   "reconstructed_max": -0.2551567263850811,
+   "fraction_explained": -0.88819474794306,
+   "fraction_min": -1.3117825448877276,
+   "fraction_max": -0.42760108729796836
+  },
+  "-50..-40": {
+   "observed": 0.8160291573883004,
+   "reconstructed_mean": -0.22682417637880092,
+   "reconstructed_sd": 0.1610249735131405,
+   "reconstructed_min": -0.5283585573557363,
+   "reconstructed_max": 0.08172431893330492,
+   "fraction_explained": -0.27796087226190697,
+   "fraction_min": -0.647475096412911,
+   "fraction_max": 0.10014877310862695
+  },
+  "-40..-30": {
+   "observed": 0.33529175936389066,
+   "reconstructed_mean": -0.25419722258676125,
+   "reconstructed_sd": 0.24049482728898122,
+   "reconstructed_min": -0.6417926475363218,
+   "reconstructed_max": 0.14129345934139173,
+   "fraction_explained": -0.7581373997053179,
+   "fraction_min": -1.914131885477648,
+   "fraction_max": 0.42140450934270224
+  },
+  "-30..-20": {
+   "observed": 0.5959395332426298,
+   "reconstructed_mean": 0.08632441960155847,
+   "reconstructed_sd": 0.23282540415945602,
+   "reconstructed_min": -0.30880166703013234,
+   "reconstructed_max": 0.44121902516981926,
+   "fraction_explained": 0.1448543262969139,
+   "fraction_min": -0.5181761735957989,
+   "fraction_max": 0.7403754920722504
+  },
+  "-20..-10": {
+   "observed": 0.9520582199082299,
+   "reconstructed_mean": 0.4198862070600001,
+   "reconstructed_sd": 0.10891287947457749,
+   "reconstructed_min": 0.24738101827524092,
+   "reconstructed_max": 0.5996231453217616,
+   "fraction_explained": 0.441029968840008,
+   "fraction_min": 0.2598381202980279,
+   "fraction_max": 0.6298177283523271
+  },
+  "-10..0": {
+   "observed": 0.5924844066269145,
+   "reconstructed_mean": 0.6788187013354618,
+   "reconstructed_sd": 0.24876891222295858,
+   "reconstructed_min": 0.24101182227449328,
+   "reconstructed_max": 1.0671763811493407,
+   "fraction_explained": 1.145715724739591,
+   "fraction_min": 0.40678171371058147,
+   "fraction_max": 1.8011889751240966
+  },
+  "0..10": {
+   "observed": -0.03130085956375486,
+   "reconstructed_mean": 0.3339801990290933,
+   "reconstructed_sd": 0.23164181428558284,
+   "reconstructed_min": -0.057319381019240355,
+   "reconstructed_max": 0.6778595608250471,
+   "fraction_explained": -10.670000878053488,
+   "fraction_min": -21.656260252034137,
+   "fraction_max": 1.8312398387172055
+  },
+  "10..20": {
+   "observed": 0.5947006102967314,
+   "reconstructed_mean": 0.6377560124709538,
+   "reconstructed_sd": 0.1757572869072375,
+   "reconstructed_min": 0.2824091417967748,
+   "reconstructed_max": 0.8739284020757812,
+   "fraction_explained": 1.0723984496211287,
+   "fraction_min": 0.47487615937684025,
+   "fraction_max": 1.4695266608852586
+  },
+  "20..30": {
+   "observed": 0.6629477934753368,
+   "reconstructed_mean": 0.3518754968123964,
+   "reconstructed_sd": 0.1832121715904335,
+   "reconstructed_min": 0.06530595074014453,
+   "reconstructed_max": 0.6537715564032606,
+   "fraction_explained": 0.5307740673934183,
+   "fraction_min": 0.0985084366866877,
+   "fraction_max": 0.9861584318367331
+  },
+  "30..40": {
+   "observed": 1.252106235984641,
+   "reconstructed_mean": 0.46592200968247327,
+   "reconstructed_sd": 0.2545490440609004,
+   "reconstructed_min": 0.1366445941702337,
+   "reconstructed_max": 0.9644142797745874,
+   "fraction_explained": 0.3721106055478415,
+   "fraction_min": 0.10913178949450568,
+   "fraction_max": 0.7702335888585234
+  },
+  "40..50": {
+   "observed": 0.9034045310093405,
+   "reconstructed_mean": -0.14483147614688796,
+   "reconstructed_sd": 0.13907216651102933,
+   "reconstructed_min": -0.37383189814567314,
+   "reconstructed_max": 0.12314583809122359,
+   "fraction_explained": -0.16031741171928052,
+   "fraction_min": -0.41380343502152306,
+   "fraction_max": 0.13631306227082712
+  },
+  "50..60": {
+   "observed": 0.26928640213362853,
+   "reconstructed_mean": -0.5615206656365039,
+   "reconstructed_sd": 0.16937945229615142,
+   "reconstructed_min": -0.873237361515678,
+   "reconstructed_max": -0.34240982963683364,
+   "fraction_explained": -2.0852173046519424,
+   "fraction_min": -3.242782979744925,
+   "fraction_max": -1.2715451910078954
+  },
+  "by_ccf_60S60N": {
+   "SST": 0.19253932008698305,
+   "EIS": -0.22477614090452452,
+   "RH700": 0.03597948124277166,
+   "omega700": 0.04998171107646387,
+   "SSTadv": 0.016089727450012012,
+   "WS": 0.052794886745788305,
+   "aer": 0.02555887308695029
+  },
+  "verdict": "meteorology explains a minority",
+  "residual_NH_SH_unscaled": {
+   "NH": 0.3512305282686634,
+   "SH": 0.5558503216778211
+  },
+  "residual_vs_sulphate_decline": {
+   "aer_cams_aod": {
+    "r": 0.030067188397495913,
+    "p_rotation": 0.546
+   },
+   "aer_m2_aod": {
+    "r": 0.08443226275619616,
+    "p_rotation": 0.434
+   }
+  },
+  "apparent_response_per_K": {
+   "hadcrut5": {
+    "observed": 2.1240267487327453,
+    "reconstructed": 0.582256965691157
+   },
+   "gistemp": {
+    "observed": 2.0551188562760396,
+    "reconstructed": 0.5633673258135274
+   }
+  }
+ },
+ "g6_set": {
+  "n_members": 24,
+  "60S-60N": {
+   "observed": 0.5405044746644517,
+   "reconstructed_mean": 0.1756758091358962,
+   "reconstructed_sd": 0.07097874276615658,
+   "reconstructed_min": 0.03896312524365339,
+   "reconstructed_max": 0.31540196457133707,
+   "fraction_explained": 0.32502193297281534,
+   "fraction_min": 0.07208659145299753,
+   "fraction_max": 0.5835325688416186
+  },
+  "NH": {
+   "observed": 0.5968286804308087,
+   "reconstructed_mean": 0.2456007441584771,
+   "reconstructed_sd": 0.08271142917747808,
+   "reconstructed_min": 0.14310549847806162,
+   "reconstructed_max": 0.4180931709832302,
+   "fraction_explained": 0.4115096211214166,
+   "fraction_min": 0.23977651069778316,
+   "fraction_max": 0.70052459724529
+  },
+  "SH": {
+   "observed": 0.6528157280545249,
+   "reconstructed_mean": 0.16056109701609653,
+   "reconstructed_sd": 0.1306401566373475,
+   "reconstructed_min": -0.08525327454778106,
+   "reconstructed_max": 0.42716496490530675,
+   "fraction_explained": 0.24595163706393733,
+   "fraction_min": -0.13059316876731328,
+   "fraction_max": 0.6543423305353158
+  },
+  "-60..-50": {
+   "observed": 0.5967167389527201,
+   "reconstructed_mean": -0.430775065897352,
+   "reconstructed_sd": 0.2075856218340907,
+   "reconstructed_min": -0.7827626024005051,
+   "reconstructed_max": -0.1113834211355073,
+   "fraction_explained": -0.7219088015754217,
+   "fraction_min": -1.3117825448877276,
+   "fraction_max": -0.18666046025622313
+  },
+  "-50..-40": {
+   "observed": 0.8160291573883004,
+   "reconstructed_mean": -0.11926216328832895,
+   "reconstructed_sd": 0.21820884978198404,
+   "reconstructed_min": -0.5283585573557363,
+   "reconstructed_max": 0.3287086134731961,
+   "fraction_explained": -0.14614938964929544,
+   "fraction_min": -0.647475096412911,
+   "fraction_max": 0.40281478976220325
+  },
+  "-40..-30": {
+   "observed": 0.33529175936389066,
+   "reconstructed_mean": -0.18975242496157393,
+   "reconstructed_sd": 0.2541889753760473,
+   "reconstructed_min": -0.6417926475363218,
+   "reconstructed_max": 0.3023746755073892,
+   "fraction_explained": -0.5659322654441873,
+   "fraction_min": -1.914131885477648,
+   "fraction_max": 0.9018255506220877
+  },
+  "-30..-20": {
+   "observed": 0.5959395332426298,
+   "reconstructed_mean": 0.14433690911145028,
+   "reconstructed_sd": 0.23992859858547838,
+   "reconstructed_min": -0.30880166703013234,
+   "reconstructed_max": 0.5603392279738675,
+   "fraction_explained": 0.24220059428862423,
+   "fraction_min": -0.5181761735957989,
+   "fraction_max": 0.9402618834916795
+  },
+  "-20..-10": {
+   "observed": 0.9520582199082299,
+   "reconstructed_mean": 0.4834157393414434,
+   "reconstructed_sd": 0.1392485561668146,
+   "reconstructed_min": 0.24738101827524092,
+   "reconstructed_max": 0.7555284746111192,
+   "fraction_explained": 0.5077585900030782,
+   "fraction_min": 0.2598381202980279,
+   "fraction_max": 0.7935738159835913
+  },
+  "-10..0": {
+   "observed": 0.5924844066269145,
+   "reconstructed_mean": 0.6947599101431384,
+   "reconstructed_sd": 0.2300590996218859,
+   "reconstructed_min": 0.24101182227449328,
+   "reconstructed_max": 1.0671763811493407,
+   "fraction_explained": 1.17262142661018,
+   "fraction_min": 0.40678171371058147,
+   "fraction_max": 1.8011889751240966
+  },
+  "0..10": {
+   "observed": -0.03130085956375486,
+   "reconstructed_mean": 0.35537637896387103,
+   "reconstructed_sd": 0.2126967886403642,
+   "reconstructed_min": -0.057319381019240355,
+   "reconstructed_max": 0.6778595608250471,
+   "fraction_explained": -11.353566129390984,
+   "fraction_min": -21.656260252034137,
+   "fraction_max": 1.8312398387172055
+  },
+  "10..20": {
+   "observed": 0.5947006102967314,
+   "reconstructed_mean": 0.6292992659936,
+   "reconstructed_sd": 0.16766572531497742,
+   "reconstructed_min": 0.2824091417967748,
+   "reconstructed_max": 0.8739284020757812,
+   "fraction_explained": 1.058178275081314,
+   "fraction_min": 0.47487615937684025,
+   "fraction_max": 1.4695266608852586
+  },
+  "20..30": {
+   "observed": 0.6629477934753368,
+   "reconstructed_mean": 0.34717510853303585,
+   "reconstructed_sd": 0.1791617335165859,
+   "reconstructed_min": 0.06530595074014453,
+   "reconstructed_max": 0.6537715564032606,
+   "fraction_explained": 0.5236839340139557,
+   "fraction_min": 0.0985084366866877,
+   "fraction_max": 0.9861584318367331
+  },
+  "30..40": {
+   "observed": 1.252106235984641,
+   "reconstructed_mean": 0.4620425754958051,
+   "reconstructed_sd": 0.2557272946374791,
+   "reconstructed_min": 0.12349073669523135,
+   "reconstructed_max": 0.9644142797745874,
+   "fraction_explained": 0.3690122788442631,
+   "fraction_min": 0.0986264049696388,
+   "fraction_max": 0.7702335888585234
+  },
+  "40..50": {
+   "observed": 0.9034045310093405,
+   "reconstructed_mean": -0.15872026565491335,
+   "reconstructed_sd": 0.14430126871157486,
+   "reconstructed_min": -0.4079180035085068,
+   "reconstructed_max": 0.12314583809122359,
+   "fraction_explained": -0.17569124374169462,
+   "fraction_min": -0.451534157187318,
+   "fraction_max": 0.13631306227082712
+  },
+  "50..60": {
+   "observed": 0.26928640213362853,
+   "reconstructed_mean": -0.554228647726876,
+   "reconstructed_sd": 0.16672149895006336,
+   "reconstructed_min": -0.873237361515678,
+   "reconstructed_max": -0.34240982963683364,
+   "fraction_explained": -2.0581382622203477,
+   "fraction_min": -3.242782979744925,
+   "fraction_max": -1.2715451910078954
+  },
+  "by_ccf_60S60N": {
+   "SST": 0.19204986684693648,
+   "EIS": -0.1940570612722922,
+   "RH700": 0.03499822261072169,
+   "omega700": 0.048500826620273774,
+   "SSTadv": 0.016082564146145166,
+   "WS": 0.053003566724850626,
+   "aer": 0.0250978234592607
+  },
+  "verdict": "mixed",
+  "residual_NH_SH_unscaled": {
+   "NH": 0.3512279362723316,
+   "SH": 0.4922546310384284
+  },
+  "residual_vs_sulphate_decline": {
+   "aer_cams_aod": {
+    "r": 0.056871972532701966,
+    "p_rotation": 0.404
+   },
+   "aer_m2_aod": {
+    "r": 0.09438097004354248,
+    "p_rotation": 0.311
+   }
+  },
+  "apparent_response_per_K": {
+   "hadcrut5": {
+    "observed": 2.1240267487327453,
+    "reconstructed": 0.6903552795590812
+   },
+   "gistemp": {
+    "observed": 2.0551188562760396,
+    "reconstructed": 0.6679587031557199
+   }
+  }
+ },
+ "all_40": {
+  "n_members": 40,
+  "60S-60N": {
+   "observed": 0.5405044746644517,
+   "reconstructed_mean": 0.2770310730282829,
+   "reconstructed_sd": 0.1487539834689283,
+   "reconstructed_min": 0.03896312524365339,
+   "reconstructed_max": 0.5725499672076633,
+   "fraction_explained": 0.5125416828422472,
+   "fraction_min": 0.07208659145299753,
+   "fraction_max": 1.059288117019023
+  },
+  "NH": {
+   "observed": 0.5968286804308087,
+   "reconstructed_mean": 0.3532880959563015,
+   "reconstructed_sd": 0.16830499641286903,
+   "reconstructed_min": 0.14310549847806162,
+   "reconstructed_max": 0.7653902994555549,
+   "fraction_explained": 0.5919422231875446,
+   "fraction_min": 0.23977651069778316,
+   "fraction_max": 1.2824288184392771
+  },
+  "SH": {
+   "observed": 0.6528157280545249,
+   "reconstructed_mean": 0.2872067521231762,
+   "reconstructed_sd": 0.20044233992095903,
+   "reconstructed_min": -0.08525327454778106,
+   "reconstructed_max": 0.6571833387959296,
+   "fraction_explained": 0.439950723888178,
+   "fraction_min": -0.13059316876731328,
+   "fraction_max": 1.0066904189861061
+  },
+  "-60..-50": {
+   "observed": 0.5967167389527201,
+   "reconstructed_mean": -0.3816015230603398,
+   "reconstructed_sd": 0.18913746225756853,
+   "reconstructed_min": -0.7827626024005051,
+   "reconstructed_max": -0.10453846299360485,
+   "fraction_explained": -0.6395019582156809,
+   "fraction_min": -1.3117825448877276,
+   "fraction_max": -0.17518942601991894
+  },
+  "-50..-40": {
+   "observed": 0.8160291573883004,
+   "reconstructed_mean": -0.02870336975284953,
+   "reconstructed_sd": 0.21752689768727315,
+   "reconstructed_min": -0.5283585573557363,
+   "reconstructed_max": 0.3287086134731961,
+   "fraction_explained": -0.03517444137010325,
+   "fraction_min": -0.647475096412911,
+   "fraction_max": 0.40281478976220325
+  },
+  "-40..-30": {
+   "observed": 0.33529175936389066,
+   "reconstructed_mean": -0.03039128776947726,
+   "reconstructed_sd": 0.3071573103782301,
+   "reconstructed_min": -0.6417926475363218,
+   "reconstructed_max": 0.5735995445218935,
+   "fraction_explained": -0.09064132034480969,
+   "fraction_min": -1.914131885477648,
+   "fraction_max": 1.7107475161635826
+  },
+  "-30..-20": {
+   "observed": 0.5959395332426298,
+   "reconstructed_mean": 0.28895077577724126,
+   "reconstructed_sd": 0.2863958893009611,
+   "reconstructed_min": -0.30880166703013234,
+   "reconstructed_max": 0.8145086068277859,
+   "fraction_explained": 0.4848659296103424,
+   "fraction_min": -0.5181761735957989,
+   "fraction_max": 1.3667638432977869
+  },
+  "-20..-10": {
+   "observed": 0.9520582199082299,
+   "reconstructed_mean": 0.5997359571236747,
+   "reconstructed_sd": 0.21511226101520062,
+   "reconstructed_min": 0.24738101827524092,
+   "reconstructed_max": 1.085157121108663,
+   "fraction_explained": 0.6299362208977975,
+   "fraction_min": 0.2598381202980279,
+   "fraction_max": 1.1398012205737404
+  },
+  "-10..0": {
+   "observed": 0.5924844066269145,
+   "reconstructed_mean": 0.8588082983157715,
+   "reconstructed_sd": 0.36237236281607554,
+   "reconstructed_min": 0.24101182227449328,
+   "reconstructed_max": 1.746734126508526,
+   "fraction_explained": 1.4495036303234903,
+   "fraction_min": 0.40678171371058147,
+   "fraction_max": 2.9481520643773482
+  },
+  "0..10": {
+   "observed": -0.03130085956375486,
+   "reconstructed_mean": 0.5123873896946222,
+   "reconstructed_sd": 0.28565238723299446,
+   "reconstructed_min": -0.057319381019240355,
+   "reconstructed_max": 1.0067209225273535,
+   "fraction_explained": -16.369754595747466,
+   "fraction_min": -32.16272449249591,
+   "fraction_max": 1.8312398387172055
+  },
+  "10..20": {
+   "observed": 0.5947006102967314,
+   "reconstructed_mean": 0.764794565799377,
+   "reconstructed_sd": 0.26638058622684985,
+   "reconstructed_min": 0.2824091417967748,
+   "reconstructed_max": 1.3604974650631556,
+   "fraction_explained": 1.286016110556496,
+   "fraction_min": 0.47487615937684025,
+   "fraction_max": 2.287701477865178
+  },
+  "20..30": {
+   "observed": 0.6629477934753368,
+   "reconstructed_mean": 0.4627324607656993,
+   "reconstructed_sd": 0.23187133733885473,
+   "reconstructed_min": 0.06530595074014453,
+   "reconstructed_max": 0.9983681892929447,
+   "fraction_explained": 0.6979923084741574,
+   "fraction_min": 0.0985084366866877,
+   "fraction_max": 1.5059529560529208
+  },
+  "30..40": {
+   "observed": 1.252106235984641,
+   "reconstructed_mean": 0.5568369738784658,
+   "reconstructed_sd": 0.2850317494757501,
+   "reconstructed_min": 0.12349073669523135,
+   "reconstructed_max": 1.2464261077130259,
+   "fraction_explained": 0.4447202305007098,
+   "fraction_min": 0.0986264049696388,
+   "fraction_max": 0.9954635412648125
+  },
+  "40..50": {
+   "observed": 0.9034045310093405,
+   "reconstructed_mean": -0.09779320218822496,
+   "reconstructed_sd": 0.16715559236617383,
+   "reconstructed_min": -0.4079180035085068,
+   "reconstructed_max": 0.32895840140057697,
+   "fraction_explained": -0.10824962553482462,
+   "fraction_min": -0.451534157187318,
+   "fraction_max": 0.36413189231300835
+  },
+  "50..60": {
+   "observed": 0.26928640213362853,
+   "reconstructed_mean": -0.5144205654025693,
+   "reconstructed_sd": 0.1796348619959047,
+   "reconstructed_min": -0.873237361515678,
+   "reconstructed_max": -0.20000141957509293,
+   "fraction_explained": -1.9103102173993076,
+   "fraction_min": -3.242782979744925,
+   "fraction_max": -0.7427089447904831
+  },
+  "by_ccf_60S60N": {
+   "SST": 0.1914242630925,
+   "EIS": -0.08619989264955541,
+   "RH700": 0.032423891299550964,
+   "omega700": 0.047608955432574575,
+   "SSTadv": 0.014816228763227916,
+   "WS": 0.052700503972546574,
+   "aer": 0.024257123117438363
+  },
+  "verdict": "mixed",
+  "residual_NH_SH_unscaled": {
+   "NH": 0.2435405844745072,
+   "SH": 0.3656089759313489
+  },
+  "residual_vs_sulphate_decline": {
+   "aer_cams_aod": {
+    "r": 0.06623072479753206,
+    "p_rotation": 0.314
+   },
+   "aer_m2_aod": {
+    "r": 0.09960152459530965,
+    "p_rotation": 0.151
+   }
+  },
+  "apparent_response_per_K": {
+   "hadcrut5": {
+    "observed": 2.1240267487327453,
+    "reconstructed": 1.0886522441974282
+   },
+   "gistemp": {
+    "observed": 2.0551188562760396,
+    "reconstructed": 1.053334077036556
+   }
+  }
+ }
+}

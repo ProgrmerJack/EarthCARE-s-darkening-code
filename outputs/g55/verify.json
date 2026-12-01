@@ -1,0 +1,37 @@
+{
+ "terra": {
+  "n_independent": 30890,
+  "n_stored": 30890,
+  "lat_maxabsdiff": 1.9073486328125e-06,
+  "lon_maxabsdiff": 0.0,
+  "sza_maxabsdiff": 0.0,
+  "vza_maxabsdiff": 0.0,
+  "sw_rad_maxabsdiff": 0.0,
+  "img_0469_maxabsdiff": 0.0,
+  "img_0555_maxabsdiff": 0.0,
+  "img_0645_maxabsdiff": 0.0,
+  "img_0858_maxabsdiff": 0.0,
+  "img_1240_maxabsdiff": 0.0,
+  "img_swir_maxabsdiff": 0.0,
+  "pass": true,
+  "granule": "CER_SSF_Terra-FM1-MODIS_Edition4A_400403.2010030812"
+ },
+ "aqua": {
+  "n_independent": 5434,
+  "n_stored": 5434,
+  "lat_maxabsdiff": 1.9073486328125e-06,
+  "lon_maxabsdiff": 0.0,
+  "sza_maxabsdiff": 0.0,
+  "vza_maxabsdiff": 0.0,
+  "sw_rad_maxabsdiff": 0.0,
+  "img_0469_maxabsdiff": 0.0,
+  "img_0555_maxabsdiff": 0.0,
+  "img_0645_maxabsdiff": 0.0,
+  "img_0858_maxabsdiff": 0.0,
+  "img_1240_maxabsdiff": 0.0,
+  "img_swir_maxabsdiff": 0.0,
+  "pass": true,
+  "granule": "CER_SSF_Aqua-FM3-MODIS_Edition4A_400403.2010030812"
+ },
+ "pass": true
+}

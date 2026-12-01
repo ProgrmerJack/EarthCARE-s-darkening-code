@@ -1,0 +1,3059 @@
+{
+ "definitions": {
+  "nsim": 2000,
+  "seed": 20261118,
+  "windows": [
+   [
+    "2011-01-01",
+    "2015-12-01"
+   ],
+   [
+    "2017-01-01",
+    "2019-12-01"
+   ]
+  ],
+  "gate": "primary region 40-60 S: median half-width of the window step < |size needed| (point value), size defensible",
+  "noise": "residual of calendar-month means and a linear trend over record start..2015-12; AR(1) with phi floored at 0 and capped at 0.95; sigma with dof n - months - 1"
+ },
+ "summary": {
+  "testable": [
+   "LWCRE@S",
+   "L_Fop|d@S",
+   "L_Fop|n@S",
+   "L_tr_mid|d@S",
+   "L_tr_mid|n@S",
+   "MISR_all|mid@S",
+   "MISR_all|thick@S",
+   "MISR_all|thin@S",
+   "MISR_low|mid@S",
+   "MISR_low|thick@S",
+   "MISR_low|thin@S",
+   "MISR_mid|thin@S",
+   "MWLWP_amsr2@S",
+   "MWLWP_f17@S",
+   "MWLWP_gmi@S",
+   "MWLWP_pair@S"
+  ],
+  "cannot_decide": [
+   "L_Ftr|d@S",
+   "L_Ftr|n@S",
+   "L_op_high|d@S",
+   "L_op_high|n@S",
+   "L_op_low|d@S",
+   "L_op_low|n@S",
+   "L_op_mid|d@S",
+   "L_op_mid|n@S",
+   "L_tr_high|d@S",
+   "L_tr_high|n@S",
+   "L_tr_low|d@S",
+   "L_tr_low|n@S",
+   "MISR_above3|mid@S",
+   "MISR_above3|thick@S",
+   "MISR_above3|thin@S",
+   "MISR_high|mid@S",
+   "MISR_high|thick@S",
+   "MISR_high|thin@S",
+   "MISR_mid|mid@S",
+   "MISR_mid|thick@S",
+   "MWRAIN_amsr2@S",
+   "MWRAIN_f17@S",
+   "MWRAIN_gmi@S",
+   "MWRAIN_pair@S"
+  ]
+ },
+ "quantities": {
+  "LWCRE@S": {
+   "key": "LWCRE@S",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.7661318193276574,
+    "phi": 0.010659802397640378
+   },
+   "hw_window_median": 0.32245245492504304,
+   "hw_window_p10_p90": [
+    0.28368956489208624,
+    0.3733021808349644
+   ],
+   "hw_joint_median": 0.3595853699050679,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.6746271818112,
+    "b_pct_per_unit": 0.4264334541328412,
+    "b_ci95": 0.2545363842180813,
+    "n_months": 156,
+    "r2": 0.09976721512298765,
+    "defensible": true,
+    "D": -2.34503177531771,
+    "D_conservative": -1.468493821138481,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 2.34503177531771,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.3225 < size needed 2.345"
+  },
+  "LWCRE@N": {
+   "key": "LWCRE@N",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.9558475118666644,
+    "phi": 0.018592346969510048
+   },
+   "hw_window_median": 0.40400169612983894,
+   "hw_window_p10_p90": [
+    0.3580317825455031,
+    0.47270949943576684
+   ],
+   "hw_joint_median": 0.45128119918259035,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.85779913877829,
+    "b_pct_per_unit": 0.5439026378791274,
+    "b_ci95": 0.4090216505543293,
+    "n_months": 156,
+    "r2": 0.07050445768296507,
+    "defensible": true,
+    "D": -1.8385643502288584,
+    "D_conservative": -1.0494013135544404,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 1.8385643502288584,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.404 < size needed 1.839"
+  },
+  "LWCRE@T": {
+   "key": "LWCRE@T",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.7773183657536018,
+    "phi": 0.12379425488543994
+   },
+   "hw_window_median": 0.34973998083668667,
+   "hw_window_p10_p90": [
+    0.29882276945794156,
+    0.42734128216620604
+   ],
+   "hw_joint_median": 0.399174927546329,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 86.93219664157965,
+    "b_pct_per_unit": 1.454209052619038,
+    "b_ci95": 0.2844968632034343,
+    "n_months": 156,
+    "r2": 0.5137697024701612,
+    "defensible": true,
+    "D": -0.6876590392550471,
+    "D_conservative": -0.5751403908503773,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 0.6876590392550471,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.3497 < size needed 0.6877"
+  },
+  "L_Fop|n@S": {
+   "key": "L_Fop|n@S",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.042740676520738,
+    "phi": 0.21914531981443125
+   },
+   "hw_window_median": 0.5122883982402442,
+   "hw_window_p10_p90": [
+    0.42208915851158235,
+    0.6312405941384558
+   ],
+   "hw_joint_median": 0.6811451036283535,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.432081968888,
+    "b_pct_per_unit": 0.42522189340571886,
+    "b_ci95": 0.23002571762026577,
+    "n_months": 115,
+    "r2": 0.16819236606127627,
+    "defensible": true,
+    "D": -2.3517133419230265,
+    "D_conservative": -1.5261406271046196,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 2.3517133419230265,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.5123 < size needed 2.352"
+  },
+  "L_Ftr|n@S": {
+   "key": "L_Ftr|n@S",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.3425116273728683,
+    "phi": 0.05622548160752584
+   },
+   "hw_window_median": 0.5758052573532946,
+   "hw_window_p10_p90": [
+    0.501660003498265,
+    0.6859653567697375
+   ],
+   "hw_joint_median": 0.7491879077984948,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.432081968888,
+    "b_pct_per_unit": 0.03246158968733997,
+    "b_ci95": 0.18949280197020582,
+    "n_months": 115,
+    "r2": 0.001624793208086482,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_op_low|n@S": {
+   "key": "L_op_low|n@S",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.49194962076370946,
+    "phi": 0.46942414053718023
+   },
+   "hw_window_median": 0.3066241384168188,
+   "hw_window_p10_p90": [
+    0.237056573602121,
+    0.4086099447877661
+   ],
+   "hw_joint_median": 0.42243360581460376,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.432081968888,
+    "b_pct_per_unit": 0.016704327634156742,
+    "b_ci95": 0.5146451866697521,
+    "n_months": 115,
+    "r2": 5.7772568309618314e-05,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_tr_low|n@S": {
+   "key": "L_tr_low|n@S",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.6351303938478077,
+    "phi": 0.5296449959325116
+   },
+   "hw_window_median": 0.42647339220117125,
+   "hw_window_p10_p90": [
+    0.3263783632043169,
+    0.5640610724562674
+   ],
+   "hw_joint_median": 0.5764266936146645,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.432081968888,
+    "b_pct_per_unit": -0.28537119896713875,
+    "b_ci95": 0.3933950748620583,
+    "n_months": 115,
+    "r2": 0.028104022703148983,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_op_mid|n@S": {
+   "key": "L_op_mid|n@S",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.4206998395069751,
+    "phi": 0.0
+   },
+   "hw_window_median": 0.17571163984393398,
+   "hw_window_p10_p90": [
+    0.15577003312925036,
+    0.2032048452640285
+   ],
+   "hw_joint_median": 0.22739739037703519,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.432081968888,
+    "b_pct_per_unit": -0.18226703110984674,
+    "b_ci95": 0.601497487605883,
+    "n_months": 115,
+    "r2": 0.005030177927786997,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_tr_mid|n@S": {
+   "key": "L_tr_mid|n@S",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.9990084296140195,
+    "phi": 0.25904904401765294
+   },
+   "hw_window_median": 0.5017907857955995,
+   "hw_window_p10_p90": [
+    0.4132889926239324,
+    0.6341101905343989
+   ],
+   "hw_joint_median": 0.6785976595861907,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.432081968888,
+    "b_pct_per_unit": -0.31548448281086133,
+    "b_ci95": 0.23194896791607592,
+    "n_months": 115,
+    "r2": 0.08498000014519456,
+    "defensible": true,
+    "D": 3.1697280040220495,
+    "D_conservative": 1.826706056548242,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 3.1697280040220495,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.5018 < size needed 3.17"
+  },
+  "L_op_high|n@S": {
+   "key": "L_op_high|n@S",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.1742376455553962,
+    "phi": 0.13091275617761142
+   },
+   "hw_window_median": 0.5248008087718775,
+   "hw_window_p10_p90": [
+    0.449727183992491,
+    0.6411428673424797
+   ],
+   "hw_joint_median": 0.6966673101622688,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.432081968888,
+    "b_pct_per_unit": 0.2039121891450341,
+    "b_ci95": 0.2120298568818728,
+    "n_months": 115,
+    "r2": 0.04904794191781152,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_tr_high|n@S": {
+   "key": "L_tr_high|n@S",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.0805499342378384,
+    "phi": 0.08293387583317852
+   },
+   "hw_window_median": 0.47112697718992236,
+   "hw_window_p10_p90": [
+    0.40747782895033136,
+    0.5619819077510059
+   ],
+   "hw_joint_median": 0.6153826764632415,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.432081968888,
+    "b_pct_per_unit": 0.15162074897617148,
+    "b_ci95": 0.22372399660202477,
+    "n_months": 115,
+    "r2": 0.022963039518063198,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_Fop|n@N": {
+   "key": "L_Fop|n@N",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.8372869480464094,
+    "phi": 0.23827109206364333
+   },
+   "hw_window_median": 0.9147958100288478,
+   "hw_window_p10_p90": [
+    0.7441861844033678,
+    1.140382779208421
+   ],
+   "hw_joint_median": 1.2255065012731086,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.99952097353727,
+    "b_pct_per_unit": 0.7528279252501282,
+    "b_ci95": 0.2067692606942673,
+    "n_months": 115,
+    "r2": 0.44262983387203886,
+    "defensible": true,
+    "D": -1.3283247956931838,
+    "D_conservative": -1.042103931365578,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 1.3283247956931838,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.9148 < size needed 1.328"
+  },
+  "L_Ftr|n@N": {
+   "key": "L_Ftr|n@N",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.3925858714348966,
+    "phi": 0.13673657790081004
+   },
+   "hw_window_median": 0.6299811412463314,
+   "hw_window_p10_p90": [
+    0.537045888850117,
+    0.7709781283421823
+   ],
+   "hw_joint_median": 0.8363339006067521,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.99952097353727,
+    "b_pct_per_unit": -0.11967883516307518,
+    "b_ci95": 0.3821507739829088,
+    "n_months": 115,
+    "r2": 0.006426491518646774,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_op_low|n@N": {
+   "key": "L_op_low|n@N",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.562003168846946,
+    "phi": 0.09866870642415271
+   },
+   "hw_window_median": 0.2466577792249442,
+   "hw_window_p10_p90": [
+    0.21304210025265943,
+    0.29586394897984564
+   ],
+   "hw_joint_median": 0.3256767678527454,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.99952097353727,
+    "b_pct_per_unit": 0.565923444999917,
+    "b_ci95": 0.9162749562593501,
+    "n_months": 115,
+    "r2": 0.02340389620186504,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_tr_low|n@N": {
+   "key": "L_tr_low|n@N",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.7251945074318945,
+    "phi": 0.3995466016638486
+   },
+   "hw_window_median": 0.42055569354685207,
+   "hw_window_p10_p90": [
+    0.33128116700604493,
+    0.5432522869807153
+   ],
+   "hw_joint_median": 0.5713536296744874,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.99952097353727,
+    "b_pct_per_unit": -0.5568910530686275,
+    "b_ci95": 0.757461505573702,
+    "n_months": 115,
+    "r2": 0.037735034878266335,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_op_mid|n@N": {
+   "key": "L_op_mid|n@N",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.6224613654033377,
+    "phi": 0.0
+   },
+   "hw_window_median": 0.26098116308306,
+   "hw_window_p10_p90": [
+    0.22998426876175365,
+    0.302111682564434
+   ],
+   "hw_joint_median": 0.33700332216545936,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.99952097353727,
+    "b_pct_per_unit": 0.5838311547000805,
+    "b_ci95": 0.8450756874053023,
+    "n_months": 115,
+    "r2": 0.03055586601142358,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_tr_mid|n@N": {
+   "key": "L_tr_mid|n@N",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.599100358880819,
+    "phi": 0.0
+   },
+   "hw_window_median": 0.6737633659168678,
+   "hw_window_p10_p90": [
+    0.5950418373851935,
+    0.7741419988739696
+   ],
+   "hw_joint_median": 0.8681021730824598,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.99952097353727,
+    "b_pct_per_unit": -0.32421338427701546,
+    "b_ci95": 0.33183117129029593,
+    "n_months": 115,
+    "r2": 0.06218828537793263,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_op_high|n@N": {
+   "key": "L_op_high|n@N",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.7580563468210892,
+    "phi": 0.035193203469404376
+   },
+   "hw_window_median": 0.7425556803339419,
+   "hw_window_p10_p90": [
+    0.6556315512052465,
+    0.8610827507733786
+   ],
+   "hw_joint_median": 0.9656554929224932,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.99952097353727,
+    "b_pct_per_unit": 0.1359964137472552,
+    "b_ci95": 0.30789878856582187,
+    "n_months": 115,
+    "r2": 0.01322561131502853,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_tr_high|n@N": {
+   "key": "L_tr_high|n@N",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 2.5125666818579355,
+    "phi": 0.040838559422634195
+   },
+   "hw_window_median": 1.0742702521127439,
+   "hw_window_p10_p90": [
+    0.9402396866506719,
+    1.267731436181135
+   ],
+   "hw_joint_median": 1.3932099077132276,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.99952097353727,
+    "b_pct_per_unit": 0.04698847952615934,
+    "b_ci95": 0.2121800919353237,
+    "n_months": 115,
+    "r2": 0.0032248776283750656,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_Fop|n@T": {
+   "key": "L_Fop|n@T",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.1474654192804767,
+    "phi": 0.14915976304224215
+   },
+   "hw_window_median": 0.5250178680371973,
+   "hw_window_p10_p90": [
+    0.44468565527937287,
+    0.6413487202819259
+   ],
+   "hw_joint_median": 0.6957688256611718,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 87.05273689601732,
+    "b_pct_per_unit": 1.066076974974033,
+    "b_ci95": 0.17512498382762762,
+    "n_months": 115,
+    "r2": 0.619328446699996,
+    "defensible": true,
+    "D": -0.9380185703985938,
+    "D_conservative": -0.805670658919574,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 0.9380185703985938,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.525 < size needed 0.938"
+  },
+  "L_Ftr|n@T": {
+   "key": "L_Ftr|n@T",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.1838392200732344,
+    "phi": 0.16676391992338757
+   },
+   "hw_window_median": 0.5507081750504732,
+   "hw_window_p10_p90": [
+    0.46404071258304114,
+    0.6741876138781824
+   ],
+   "hw_joint_median": 0.7324398038768674,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 87.05273689601732,
+    "b_pct_per_unit": 0.004824791371011153,
+    "b_ci95": 0.27866444931402357,
+    "n_months": 115,
+    "r2": 1.3502283232577615e-05,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_op_low|n@T": {
+   "key": "L_op_low|n@T",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.5348447156026095,
+    "phi": 0.46062041733539105
+   },
+   "hw_window_median": 0.3335533123533015,
+   "hw_window_p10_p90": [
+    0.2580131047600409,
+    0.4395369906754829
+   ],
+   "hw_joint_median": 0.45052532049577554,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 87.05273689601732,
+    "b_pct_per_unit": 1.0500276202092615,
+    "b_ci95": 0.5464387754715346,
+    "n_months": 115,
+    "r2": 0.13053337080278873,
+    "defensible": true,
+    "D": -0.9523559006959346,
+    "D_conservative": -0.6263833693621598,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 0.9523559006959346,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.3336 < size needed 0.9524"
+  },
+  "L_tr_low|n@T": {
+   "key": "L_tr_low|n@T",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.591858137431234,
+    "phi": 0.6103619507485071
+   },
+   "hw_window_median": 0.44206065686290547,
+   "hw_window_p10_p90": [
+    0.3221757123964304,
+    0.590901732592805
+   ],
+   "hw_joint_median": 0.5996984974145032,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 87.05273689601732,
+    "b_pct_per_unit": 0.31944060893732606,
+    "b_ci95": 0.5312026379519866,
+    "n_months": 115,
+    "r2": 0.014793815049002767,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_op_mid|n@T": {
+   "key": "L_op_mid|n@T",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.24969082491424288,
+    "phi": 0.0079563732304197
+   },
+   "hw_window_median": 0.104484708586779,
+   "hw_window_p10_p90": [
+    0.09217407076078271,
+    0.12114925576529334
+   ],
+   "hw_joint_median": 0.13549094630910957,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 87.05273689601732,
+    "b_pct_per_unit": 1.1236540654985139,
+    "b_ci95": 1.264313414301673,
+    "n_months": 115,
+    "r2": 0.032578802117836515,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_tr_mid|n@T": {
+   "key": "L_tr_mid|n@T",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.33808160722252956,
+    "phi": 0.49459911247805344
+   },
+   "hw_window_median": 0.21878970620426724,
+   "hw_window_p10_p90": [
+    0.16725022788563046,
+    0.2909868903309968
+   ],
+   "hw_joint_median": 0.2975645693784141,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 87.05273689601732,
+    "b_pct_per_unit": 0.006395283765200412,
+    "b_ci95": 0.975109593025432,
+    "n_months": 115,
+    "r2": 1.934761407151343e-06,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_op_high|n@T": {
+   "key": "L_op_high|n@T",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.9175096296208112,
+    "phi": 0.2076435892356285
+   },
+   "hw_window_median": 0.44543490726061474,
+   "hw_window_p10_p90": [
+    0.3672160934165028,
+    0.5566280358718633
+   ],
+   "hw_joint_median": 0.5933703932631849,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 87.05273689601732,
+    "b_pct_per_unit": 0.44250533648215107,
+    "b_ci95": 0.3589241304676696,
+    "n_months": 115,
+    "r2": 0.06822176887157817,
+    "defensible": true,
+    "D": -2.2598597520876136,
+    "D_conservative": -1.2477704417407107,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 2.2598597520876136,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.4454 < size needed 2.26"
+  },
+  "L_tr_high|n@T": {
+   "key": "L_tr_high|n@T",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.4192579235458613,
+    "phi": 0.3945687519733063
+   },
+   "hw_window_median": 0.8135416312778212,
+   "hw_window_p10_p90": [
+    0.6459006790050448,
+    1.0405523206827723
+   ],
+   "hw_joint_median": 1.1050194127549238,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 87.05273689601732,
+    "b_pct_per_unit": -0.4247474488725914,
+    "b_ci95": 0.2033958245393362,
+    "n_months": 115,
+    "r2": 0.15040036900176346,
+    "defensible": true,
+    "D": 2.3543402147659824,
+    "D_conservative": 1.5919934867219598,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 2.3543402147659824,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.8135 < size needed 2.354"
+  },
+  "L_Fop|d@S": {
+   "key": "L_Fop|d@S",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.165604355551108,
+    "phi": 0.04304853733842234
+   },
+   "hw_window_median": 0.4995727826938739,
+   "hw_window_p10_p90": [
+    0.43519972510243404,
+    0.5825762940196652
+   ],
+   "hw_joint_median": 0.6442951867130865,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.432081968888,
+    "b_pct_per_unit": 0.46697337656568244,
+    "b_ci95": 0.17572246391116844,
+    "n_months": 115,
+    "r2": 0.2534597373913576,
+    "defensible": true,
+    "D": -2.14144970609335,
+    "D_conservative": -1.5559459654477392,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 2.14144970609335,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.4996 < size needed 2.141"
+  },
+  "L_Ftr|d@S": {
+   "key": "L_Ftr|d@S",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.5345158075378221,
+    "phi": 0.04448989325619554
+   },
+   "hw_window_median": 0.22887745853232883,
+   "hw_window_p10_p90": [
+    0.19983703631417338,
+    0.2679853586893587
+   ],
+   "hw_joint_median": 0.29534814017733135,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.432081968888,
+    "b_pct_per_unit": 0.009969267752072476,
+    "b_ci95": 0.47394736648272295,
+    "n_months": 115,
+    "r2": 2.4292378700638764e-05,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_op_low|d@S": {
+   "key": "L_op_low|d@S",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.6952137171370325,
+    "phi": 0.2463132325444725
+   },
+   "hw_window_median": 0.3460720698394698,
+   "hw_window_p10_p90": [
+    0.28467570007041765,
+    0.43437688746098485
+   ],
+   "hw_joint_median": 0.46430752170433076,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.432081968888,
+    "b_pct_per_unit": 0.264295590705322,
+    "b_ci95": 0.3402956810816057,
+    "n_months": 115,
+    "r2": 0.028882774930629605,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_tr_low|d@S": {
+   "key": "L_tr_low|d@S",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.4043453880367259,
+    "phi": 0.47925709526789895
+   },
+   "hw_window_median": 0.2571100386752774,
+   "hw_window_p10_p90": [
+    0.19822183024320708,
+    0.34289982163886334
+   ],
+   "hw_joint_median": 0.34946062783362375,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.432081968888,
+    "b_pct_per_unit": -0.6025760075346723,
+    "b_ci95": 0.6108248891985604,
+    "n_months": 115,
+    "r2": 0.05078682631375227,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_op_mid|d@S": {
+   "key": "L_op_mid|d@S",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.5487684104591408,
+    "phi": 0.42821468682633373
+   },
+   "hw_window_median": 0.33274837085534764,
+   "hw_window_p10_p90": [
+    0.2590576251139278,
+    0.42370646443595894
+   ],
+   "hw_joint_median": 0.44656996779317043,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.432081968888,
+    "b_pct_per_unit": -0.4374107065505314,
+    "b_ci95": 0.4572913441464148,
+    "n_months": 115,
+    "r2": 0.04929234059554182,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_tr_mid|d@S": {
+   "key": "L_tr_mid|d@S",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.2384465362344999,
+    "phi": 0.2985262914371835
+   },
+   "hw_window_median": 0.647178240947869,
+   "hw_window_p10_p90": [
+    0.5200052734665421,
+    0.8151032795864585
+   ],
+   "hw_joint_median": 0.8709331081643812,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.432081968888,
+    "b_pct_per_unit": -0.27530407379250904,
+    "b_ci95": 0.19370374398448592,
+    "n_months": 115,
+    "r2": 0.0994494113544161,
+    "defensible": true,
+    "D": 3.6323472668758225,
+    "D_conservative": 2.132160620988801,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 3.6323472668758225,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.6472 < size needed 3.632"
+  },
+  "L_op_high|d@S": {
+   "key": "L_op_high|d@S",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.6286249469993586,
+    "phi": 0.34554117057081596
+   },
+   "hw_window_median": 0.8946492466425113,
+   "hw_window_p10_p90": [
+    0.7127685214699098,
+    1.1366723399834202
+   ],
+   "hw_joint_median": 1.2061291781458496,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.432081968888,
+    "b_pct_per_unit": 0.12611770335661954,
+    "b_ci95": 0.15650880545566162,
+    "n_months": 115,
+    "r2": 0.036092476998632904,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_tr_high|d@S": {
+   "key": "L_tr_high|d@S",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.2093500605256506,
+    "phi": 0.06990447942510532
+   },
+   "hw_window_median": 0.5257200342095578,
+   "hw_window_p10_p90": [
+    0.4559317767476013,
+    0.6238953557982022
+   ],
+   "hw_joint_median": 0.6871130086881494,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.432081968888,
+    "b_pct_per_unit": 0.1300719086890354,
+    "b_ci95": 0.20656218779829036,
+    "n_months": 115,
+    "r2": 0.021168666609111136,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_Fop|d@N": {
+   "key": "L_Fop|d@N",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 2.4439987821818545,
+    "phi": 0.31970703814306806
+   },
+   "hw_window_median": 1.3174914437573395,
+   "hw_window_p10_p90": [
+    1.0490572838697956,
+    1.6748542485634328
+   ],
+   "hw_joint_median": 1.7661763256679586,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.99952097353727,
+    "b_pct_per_unit": 0.5423428387041938,
+    "b_ci95": 0.15242645687894493,
+    "n_months": 115,
+    "r2": 0.40648549460938643,
+    "defensible": true,
+    "D": -1.8438521330700617,
+    "D_conservative": -1.4393267036371733,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 1.8438521330700617,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 1.317 < size needed 1.844"
+  },
+  "L_Ftr|d@N": {
+   "key": "L_Ftr|d@N",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.6055871523744389,
+    "phi": 0.09533668660340888
+   },
+   "hw_window_median": 0.2683277775008915,
+   "hw_window_p10_p90": [
+    0.2305888112452558,
+    0.3208917397220432
+   ],
+   "hw_joint_median": 0.3502157503168045,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.99952097353727,
+    "b_pct_per_unit": -0.37052794316143306,
+    "b_ci95": 0.8803681796945002,
+    "n_months": 115,
+    "r2": 0.011649049733798657,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_op_low|d@N": {
+   "key": "L_op_low|d@N",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.9676345025971439,
+    "phi": 0.17391417621945388
+   },
+   "hw_window_median": 0.4529875182306564,
+   "hw_window_p10_p90": [
+    0.37814056581714217,
+    0.5572605366958406
+   ],
+   "hw_joint_median": 0.6021482150469318,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.99952097353727,
+    "b_pct_per_unit": 0.20100216092263165,
+    "b_ci95": 0.5467190916998877,
+    "n_months": 115,
+    "r2": 0.008752243785024535,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_tr_low|d@N": {
+   "key": "L_tr_low|d@N",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.6035748882241228,
+    "phi": 0.4593889918920778
+   },
+   "hw_window_median": 0.3718420879421783,
+   "hw_window_p10_p90": [
+    0.2873008370260227,
+    0.48446599415922736
+   ],
+   "hw_joint_median": 0.5087542250506218,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.99952097353727,
+    "b_pct_per_unit": -0.8634324748461473,
+    "b_ci95": 0.9110290468990738,
+    "n_months": 115,
+    "r2": 0.06283684127819987,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_op_mid|d@N": {
+   "key": "L_op_mid|d@N",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.6976013056192253,
+    "phi": 0.27802430562884334
+   },
+   "hw_window_median": 0.3597707765090544,
+   "hw_window_p10_p90": [
+    0.29204789206325693,
+    0.4467313261333962
+   ],
+   "hw_joint_median": 0.48382305022610556,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.99952097353727,
+    "b_pct_per_unit": 0.4032829575031174,
+    "b_ci95": 0.7484130896416263,
+    "n_months": 115,
+    "r2": 0.018311738191035754,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_tr_mid|d@N": {
+   "key": "L_tr_mid|d@N",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.6006028741871543,
+    "phi": 0.065052648768259
+   },
+   "hw_window_median": 0.685778499251346,
+   "hw_window_p10_p90": [
+    0.6005782043128551,
+    0.8188954919542437
+   ],
+   "hw_joint_median": 0.8992997137510872,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.99952097353727,
+    "b_pct_per_unit": -0.2907840884003023,
+    "b_ci95": 0.3248976211538641,
+    "n_months": 115,
+    "r2": 0.05011915310867265,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_op_high|d@N": {
+   "key": "L_op_high|d@N",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 2.0119947860976257,
+    "phi": 0.30494287911021745
+   },
+   "hw_window_median": 1.0703011281575319,
+   "hw_window_p10_p90": [
+    0.8528823984325085,
+    1.3376543190610106
+   ],
+   "hw_joint_median": 1.428000485531825,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.99952097353727,
+    "b_pct_per_unit": 0.1859708966473063,
+    "b_ci95": 0.25465721859834267,
+    "n_months": 115,
+    "r2": 0.03239208729282727,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_tr_high|d@N": {
+   "key": "L_tr_high|d@N",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 2.055992352943103,
+    "phi": 0.1331486257469335
+   },
+   "hw_window_median": 0.92925788207156,
+   "hw_window_p10_p90": [
+    0.7921022269780004,
+    1.1321770676558311
+   ],
+   "hw_joint_median": 1.2322115441958852,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 106.99952097353727,
+    "b_pct_per_unit": -0.0183984809656961,
+    "b_ci95": 0.25801458864719856,
+    "n_months": 115,
+    "r2": 0.0003310565523020389,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_Fop|d@T": {
+   "key": "L_Fop|d@T",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.2008229753153548,
+    "phi": 0.14442550238731885
+   },
+   "hw_window_median": 0.549913309738667,
+   "hw_window_p10_p90": [
+    0.46409202287742557,
+    0.6680191952492643
+   ],
+   "hw_joint_median": 0.7238382674698602,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 87.05273689601732,
+    "b_pct_per_unit": 1.0153433659254474,
+    "b_ci95": 0.1926812520840066,
+    "n_months": 115,
+    "r2": 0.6152456291053392,
+    "defensible": true,
+    "D": -0.9848884954190227,
+    "D_conservative": -0.8277976997254984,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 0.9848884954190227,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.5499 < size needed 0.9849"
+  },
+  "L_Ftr|d@T": {
+   "key": "L_Ftr|d@T",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.5239524293942674,
+    "phi": 0.2351499125949159
+   },
+   "hw_window_median": 0.2590592020890774,
+   "hw_window_p10_p90": [
+    0.21142554483314246,
+    0.3221405939301637
+   ],
+   "hw_joint_median": 0.3461094469180569,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 87.05273689601732,
+    "b_pct_per_unit": -0.5079285564509988,
+    "b_ci95": 0.5951349031261522,
+    "n_months": 115,
+    "r2": 0.029312554373305467,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_op_low|d@T": {
+   "key": "L_op_low|d@T",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.9441096198481826,
+    "phi": 0.5573805736062677
+   },
+   "hw_window_median": 0.6620192855036888,
+   "hw_window_p10_p90": [
+    0.5034473387495154,
+    0.9020287106931956
+   ],
+   "hw_joint_median": 0.9024498697095203,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 87.05273689601732,
+    "b_pct_per_unit": 0.6489234091818679,
+    "b_ci95": 0.3068596351679461,
+    "n_months": 115,
+    "r2": 0.1553446913320401,
+    "defensible": true,
+    "D": -1.5410139098861497,
+    "D_conservative": -1.0462625445299307,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 1.5410139098861497,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.662 < size needed 1.541"
+  },
+  "L_tr_low|d@T": {
+   "key": "L_tr_low|d@T",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.38204079874710356,
+    "phi": 0.642607289928018
+   },
+   "hw_window_median": 0.2966244765482702,
+   "hw_window_p10_p90": [
+    0.21822851757065675,
+    0.41671713821987094
+   ],
+   "hw_joint_median": 0.40690456797331187,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 87.05273689601732,
+    "b_pct_per_unit": 0.6247001615902332,
+    "b_ci95": 0.8153306207028462,
+    "n_months": 115,
+    "r2": 0.023573681629110194,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_op_mid|d@T": {
+   "key": "L_op_mid|d@T",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.3772398443996775,
+    "phi": 0.029812399777781284
+   },
+   "hw_window_median": 0.16023764858005268,
+   "hw_window_p10_p90": [
+    0.1402214760209701,
+    0.1872216402215069
+   ],
+   "hw_joint_median": 0.2076864208336809,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 87.05273689601732,
+    "b_pct_per_unit": 1.0187860120152865,
+    "b_ci95": 0.8107513933763506,
+    "n_months": 115,
+    "r2": 0.061131598146093195,
+    "defensible": true,
+    "D": -0.9815603946327007,
+    "D_conservative": -0.5465862556584005,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 0.9815603946327007,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.1602 < size needed 0.9816"
+  },
+  "L_tr_mid|d@T": {
+   "key": "L_tr_mid|d@T",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 0.20999336073959765,
+    "phi": 0.37359184984995525
+   },
+   "hw_window_median": 0.11882827790826384,
+   "hw_window_p10_p90": [
+    0.09468988344928747,
+    0.15134938983461763
+   ],
+   "hw_joint_median": 0.16137132044573782,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 87.05273689601732,
+    "b_pct_per_unit": -0.032979810325833234,
+    "b_ci95": 1.5714321825235644,
+    "n_months": 115,
+    "r2": 1.985053078579954e-05,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_op_high|d@T": {
+   "key": "L_op_high|d@T",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.209319341107797,
+    "phi": 0.3204185670112705
+   },
+   "hw_window_median": 0.645912086960811,
+   "hw_window_p10_p90": [
+    0.5231100560469745,
+    0.8211686935157502
+   ],
+   "hw_joint_median": 0.8762834543265298,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 87.05273689601732,
+    "b_pct_per_unit": 0.11377001823535894,
+    "b_ci95": 0.27830558999258265,
+    "n_months": 115,
+    "r2": 0.007834338666624559,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "L_tr_high|d@T": {
+   "key": "L_tr_high|d@T",
+   "record_start": "2006-06-01",
+   "n_pre_months": 115,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 115,
+    "dof": 102,
+    "sigma": 1.5825041592019684,
+    "phi": 0.4403224739940604
+   },
+   "hw_window_median": 0.9605454126097372,
+   "hw_window_p10_p90": [
+    0.7484982264769544,
+    1.2801328692280576
+   ],
+   "hw_joint_median": 1.305161213536553,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 87.05273689601732,
+    "b_pct_per_unit": -0.39112578401564235,
+    "b_ci95": 0.19250218084211274,
+    "n_months": 115,
+    "r2": 0.15855768715602994,
+    "defensible": true,
+    "D": 2.5567222639559013,
+    "D_conservative": 1.7134202954851987,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 2.5567222639559013,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.9605 < size needed 2.557"
+  },
+  "MISR_low|thin@S": {
+   "key": "MISR_low|thin@S",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.8662237958860809,
+    "phi": 0.25244234907286267
+   },
+   "hw_window_median": 0.4385938429801326,
+   "hw_window_p10_p90": [
+    0.3554474168824415,
+    0.5506482565792251
+   ],
+   "hw_joint_median": 0.5058864898238175,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.6746271818112,
+    "b_pct_per_unit": -0.6883657298115731,
+    "b_ci95": 0.174140405308882,
+    "n_months": 156,
+    "r2": 0.3319628998424879,
+    "defensible": true,
+    "D": 1.4527161313997006,
+    "D_conservative": 1.159412042744882,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 1.4527161313997006,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.4386 < size needed 1.453"
+  },
+  "MISR_low|mid@S": {
+   "key": "MISR_low|mid@S",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 1.1135589856288979,
+    "phi": 0.0
+   },
+   "hw_window_median": 0.46602110465136926,
+   "hw_window_p10_p90": [
+    0.4119579261915246,
+    0.5370543174771071
+   ],
+   "hw_joint_median": 0.5177427954586509,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.6746271818112,
+    "b_pct_per_unit": 0.20496550658731852,
+    "b_ci95": 0.16219486937098562,
+    "n_months": 156,
+    "r2": 0.048696012458117666,
+    "defensible": true,
+    "D": -4.878869701785575,
+    "D_conservative": -2.7236054473197377,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 4.878869701785575,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.466 < size needed 4.879"
+  },
+  "MISR_low|thick@S": {
+   "key": "MISR_low|thick@S",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.3518412561293081,
+    "phi": 0.2567986020177405
+   },
+   "hw_window_median": 0.1773429389916703,
+   "hw_window_p10_p90": [
+    0.14441739985948684,
+    0.2208288844352618
+   ],
+   "hw_joint_median": 0.20603116521640796,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.6746271818112,
+    "b_pct_per_unit": 1.3026290277583161,
+    "b_ci95": 0.4466883280312079,
+    "n_months": 156,
+    "r2": 0.19605034209071853,
+    "defensible": true,
+    "D": -0.7676782711658836,
+    "D_conservative": -0.571651562645514,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 0.7676782711658836,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.1773 < size needed 0.7677"
+  },
+  "MISR_mid|thin@S": {
+   "key": "MISR_mid|thin@S",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.2858302304276036,
+    "phi": 0.2589467501643092
+   },
+   "hw_window_median": 0.14420079960318893,
+   "hw_window_p10_p90": [
+    0.1186016360659824,
+    0.18142088462509937
+   ],
+   "hw_joint_median": 0.16787315947725245,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.6746271818112,
+    "b_pct_per_unit": -0.797273608314713,
+    "b_ci95": 0.662070636842661,
+    "n_months": 156,
+    "r2": 0.04865215406465485,
+    "defensible": true,
+    "D": 1.2542745546460676,
+    "D_conservative": 0.6852392801207512,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 1.2542745546460676,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.1442 < size needed 1.254"
+  },
+  "MISR_mid|mid@S": {
+   "key": "MISR_mid|mid@S",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.5412083414102496,
+    "phi": 0.2175570830331381
+   },
+   "hw_window_median": 0.26382172352574573,
+   "hw_window_p10_p90": [
+    0.21800837029233294,
+    0.3275903745176018
+   ],
+   "hw_joint_median": 0.304515829810718,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.6746271818112,
+    "b_pct_per_unit": -0.0784040624920289,
+    "b_ci95": 0.35773882532437346,
+    "n_months": 156,
+    "r2": 0.001684572139118465,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "MISR_mid|thick@S": {
+   "key": "MISR_mid|thick@S",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.3067550440828686,
+    "phi": 0.0
+   },
+   "hw_window_median": 0.1291188551638475,
+   "hw_window_p10_p90": [
+    0.11425944932976587,
+    0.14865205067176843
+   ],
+   "hw_joint_median": 0.1433947021787822,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.6746271818112,
+    "b_pct_per_unit": 0.5653254301807972,
+    "b_ci95": 0.6382436866659482,
+    "n_months": 156,
+    "r2": 0.02816587839153424,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "MISR_high|thin@S": {
+   "key": "MISR_high|thin@S",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.17218815029955548,
+    "phi": 0.029579081795605592
+   },
+   "hw_window_median": 0.07360104817746228,
+   "hw_window_p10_p90": [
+    0.06445237541404687,
+    0.08654549196273767
+   ],
+   "hw_joint_median": 0.08173908078571293,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.6746271818112,
+    "b_pct_per_unit": 0.03027071947294454,
+    "b_ci95": 1.1343671449532207,
+    "n_months": 156,
+    "r2": 2.5378563824251942e-05,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "MISR_high|mid@S": {
+   "key": "MISR_high|mid@S",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.3215579407376508,
+    "phi": 0.03497282337298448
+   },
+   "hw_window_median": 0.13772726967726748,
+   "hw_window_p10_p90": [
+    0.12098654819835158,
+    0.1607704952468259
+   ],
+   "hw_joint_median": 0.152726503140458,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.6746271818112,
+    "b_pct_per_unit": 0.312575297677762,
+    "b_ci95": 0.6055151512862196,
+    "n_months": 156,
+    "r2": 0.009436054715719051,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "MISR_high|thick@S": {
+   "key": "MISR_high|thick@S",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.3006528001328576,
+    "phi": 0.0
+   },
+   "hw_window_median": 0.12672959194835756,
+   "hw_window_p10_p90": [
+    0.111837254554409,
+    0.1470029811309374
+   ],
+   "hw_joint_median": 0.1408271557831917,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.6746271818112,
+    "b_pct_per_unit": 0.37643218420542024,
+    "b_ci95": 0.6583575312906347,
+    "n_months": 156,
+    "r2": 0.011981455043321588,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "MISR_above3|thin@S": {
+   "key": "MISR_above3|thin@S",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.3642160264305073,
+    "phi": 0.2030467578820262
+   },
+   "hw_window_median": 0.1760255377291901,
+   "hw_window_p10_p90": [
+    0.1455360256714327,
+    0.21650902663095567
+   ],
+   "hw_joint_median": 0.20348469456300022,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.6746271818112,
+    "b_pct_per_unit": -0.48473042141048994,
+    "b_ci95": 0.5305510175554868,
+    "n_months": 156,
+    "r2": 0.029173390053999774,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "MISR_above3|mid@S": {
+   "key": "MISR_above3|mid@S",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.6540207177500913,
+    "phi": 0.09210302747428535
+   },
+   "hw_window_median": 0.28946054490023143,
+   "hw_window_p10_p90": [
+    0.2503074214619288,
+    0.343980592110033
+   ],
+   "hw_joint_median": 0.3242409945322615,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.6746271818112,
+    "b_pct_per_unit": 0.021763621203896456,
+    "b_ci95": 0.2993950859719226,
+    "n_months": 156,
+    "r2": 0.00018939410488045158,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "MISR_above3|thick@S": {
+   "key": "MISR_above3|thick@S",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.4864330155507073,
+    "phi": 0.0
+   },
+   "hw_window_median": 0.20506241875891812,
+   "hw_window_p10_p90": [
+    0.18085618214412197,
+    0.23617376661334197
+   ],
+   "hw_joint_median": 0.22768433068164434,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.6746271818112,
+    "b_pct_per_unit": 0.36847375215906913,
+    "b_ci95": 0.40658584909408974,
+    "n_months": 156,
+    "r2": 0.030086398540713547,
+    "defensible": false,
+    "note": "the sensitivity interval includes zero: no defensible size"
+   },
+   "testable": false,
+   "reason": "the sensitivity interval includes zero: no defensible size"
+  },
+  "MISR_all|thin@S": {
+   "key": "MISR_all|thin@S",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.9870379899954648,
+    "phi": 0.18784365930222463
+   },
+   "hw_window_median": 0.46569117370498175,
+   "hw_window_p10_p90": [
+    0.3912505458906609,
+    0.5719417030547657
+   ],
+   "hw_joint_median": 0.5389449106428521,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.6746271818112,
+    "b_pct_per_unit": -0.6509579320381074,
+    "b_ci95": 0.14369573956136836,
+    "n_months": 156,
+    "r2": 0.3856134411128012,
+    "defensible": true,
+    "D": 1.5361975801862717,
+    "D_conservative": 1.2584098403361101,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 1.5361975801862717,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.4657 < size needed 1.536"
+  },
+  "MISR_all|mid@S": {
+   "key": "MISR_all|mid@S",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.9039007969943359,
+    "phi": 0.05430998495118266
+   },
+   "hw_window_median": 0.39040404150545926,
+   "hw_window_p10_p90": [
+    0.33872246558011687,
+    0.4617494536257972
+   ],
+   "hw_joint_median": 0.43724961766119225,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.6746271818112,
+    "b_pct_per_unit": 0.41062283045244813,
+    "b_ci95": 0.18736106554856333,
+    "n_months": 156,
+    "r2": 0.1287318144282835,
+    "defensible": true,
+    "D": -2.435324891453653,
+    "D_conservative": -1.6722858369388405,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 2.435324891453653,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.3904 < size needed 2.435"
+  },
+  "MISR_all|thick@S": {
+   "key": "MISR_all|thick@S",
+   "record_start": "2003-01-01",
+   "n_pre_months": 156,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 156,
+    "dof": 143,
+    "sigma": 0.6434772131644929,
+    "phi": 0.013170017888151309
+   },
+   "hw_window_median": 0.2715052026224344,
+   "hw_window_p10_p90": [
+    0.23891157300758126,
+    0.31653159419332577
+   ],
+   "hw_joint_median": 0.302510206088077,
+   "n_sim": 2000,
+   "size": {
+    "kind": "regression_on_EBAF_SW",
+    "Sbar_W_m2": 107.6746271818112,
+    "b_pct_per_unit": 0.7204577378705592,
+    "b_ci95": 0.269526972418034,
+    "n_months": 156,
+    "r2": 0.20091739453572505,
+    "defensible": true,
+    "D": -1.3880064678820405,
+    "D_conservative": -1.0101166104964259,
+    "note": "D = -1/b: change of x that goes with -1 % of the band reflected SW (pre-2016 regression)"
+   },
+   "size_needed_abs": 1.3880064678820405,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.2715 < size needed 1.388"
+  },
+  "MWLWP_f17@S": {
+   "key": "MWLWP_f17@S",
+   "record_start": "2006-12-01",
+   "n_pre_months": 109,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 109,
+    "dof": 96,
+    "sigma": 2.4051177184493646,
+    "phi": 0.3900012406657637
+   },
+   "hw_window_median": 1.3815992675253663,
+   "hw_window_p10_p90": [
+    1.0910521102523678,
+    1.76425646900283
+   ],
+   "hw_joint_median": 1.8908058091477655,
+   "n_sim": 2000,
+   "size": {
+    "kind": "G26_chain",
+    "K_measured": 29.640236712333934,
+    "K_analytic": 57.55181158655624,
+    "Sbar_W_m2": 108.28604916913794,
+    "D_for_K_analytic_pct": -2.2578482834990288,
+    "D_for_K_measured_pct": -4.384015561822196,
+    "D": -2.2578482834990288,
+    "D_conservative": -2.2578482834990288,
+    "defensible": true,
+    "note": "-1 % of reflected SW = -0.01 Sbar through (5/6) K per unit ln L; the smaller size (analytic K) is used"
+   },
+   "size_needed_abs": 2.2578482834990288,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 1.382 < size needed 2.258"
+  },
+  "MWLWP_amsr2@S": {
+   "key": "MWLWP_amsr2@S",
+   "record_start": "2012-07-01",
+   "n_pre_months": 42,
+   "n_before_window": 42,
+   "n_after_window": 36,
+   "noise": {
+    "n": 42,
+    "dof": 29,
+    "sigma": 1.7517975440116684,
+    "phi": 0.138630318980244
+   },
+   "hw_window_median": 0.8446952185243422,
+   "hw_window_p10_p90": [
+    0.7112271698957351,
+    1.0417542097370422
+   ],
+   "hw_joint_median": 1.1987392710697562,
+   "n_sim": 2000,
+   "size": {
+    "kind": "G26_chain",
+    "K_measured": 29.640236712333934,
+    "K_analytic": 57.55181158655624,
+    "Sbar_W_m2": 108.60276340302967,
+    "D_for_K_analytic_pct": -2.264452021421309,
+    "D_for_K_measured_pct": -4.396837898038962,
+    "D": -2.264452021421309,
+    "D_conservative": -2.264452021421309,
+    "defensible": true,
+    "note": "-1 % of reflected SW = -0.01 Sbar through (5/6) K per unit ln L; the smaller size (analytic K) is used"
+   },
+   "size_needed_abs": 2.264452021421309,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.8447 < size needed 2.264"
+  },
+  "MWLWP_gmi@S": {
+   "key": "MWLWP_gmi@S",
+   "record_start": "2014-03-01",
+   "n_pre_months": 22,
+   "n_before_window": 22,
+   "n_after_window": 36,
+   "noise": {
+    "n": 22,
+    "dof": 9,
+    "sigma": 3.347238562398211,
+    "phi": 0.0
+   },
+   "hw_window_median": 1.7647569409639616,
+   "hw_window_p10_p90": [
+    1.50493383423297,
+    2.1253226247444257
+   ],
+   "hw_joint_median": 2.130253177436409,
+   "n_sim": 2000,
+   "size": {
+    "kind": "G26_chain",
+    "K_measured": 29.640236712333934,
+    "K_analytic": 57.55181158655624,
+    "Sbar_W_m2": 102.76857150684704,
+    "D_for_K_analytic_pct": -2.1428045861378893,
+    "D_for_K_measured_pct": -4.160637683331975,
+    "D": -2.1428045861378893,
+    "D_conservative": -2.1428045861378893,
+    "defensible": true,
+    "note": "-1 % of reflected SW = -0.01 Sbar through (5/6) K per unit ln L; the smaller size (analytic K) is used"
+   },
+   "size_needed_abs": 2.1428045861378893,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 1.765 < size needed 2.143"
+  },
+  "MWLWP_pair@S": {
+   "key": "MWLWP_pair@S",
+   "record_start": "2014-03-01",
+   "n_pre_months": 22,
+   "n_before_window": 22,
+   "n_after_window": 36,
+   "noise": {
+    "n": 22,
+    "dof": 9,
+    "sigma": 1.8779052846158688,
+    "phi": 0.0
+   },
+   "hw_window_median": 0.9937691369578643,
+   "hw_window_p10_p90": [
+    0.8455245188153795,
+    1.186785497045786
+   ],
+   "hw_joint_median": 1.2046296245731367,
+   "n_sim": 2000,
+   "size": {
+    "kind": "G26_chain",
+    "K_measured": 29.640236712333934,
+    "K_analytic": 57.55181158655624,
+    "Sbar_W_m2": 102.76857150684704,
+    "D_for_K_analytic_pct": -2.1428045861378893,
+    "D_for_K_measured_pct": -4.160637683331975,
+    "D": -2.1428045861378893,
+    "D_conservative": -2.1428045861378893,
+    "defensible": true,
+    "note": "-1 % of reflected SW = -0.01 Sbar through (5/6) K per unit ln L; the smaller size (analytic K) is used"
+   },
+   "size_needed_abs": 2.1428045861378893,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": true,
+   "testable": true,
+   "reason": "half-width 0.9938 < size needed 2.143"
+  },
+  "MWRAIN_f17@S": {
+   "key": "MWRAIN_f17@S",
+   "record_start": "2006-12-01",
+   "n_pre_months": 109,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 109,
+    "dof": 96,
+    "sigma": 5.981351684010242,
+    "phi": 0.19173127044055724
+   },
+   "hw_window_median": 2.82862499877729,
+   "hw_window_p10_p90": [
+    2.3656325051270652,
+    3.4782358855773943
+   ],
+   "hw_joint_median": 3.830290713070217,
+   "n_sim": 2000,
+   "size": {
+    "kind": "none",
+    "defensible": false,
+    "note": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+   },
+   "testable": false,
+   "reason": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+  },
+  "MWRAIN_amsr2@S": {
+   "key": "MWRAIN_amsr2@S",
+   "record_start": "2012-07-01",
+   "n_pre_months": 42,
+   "n_before_window": 42,
+   "n_after_window": 36,
+   "noise": {
+    "n": 42,
+    "dof": 29,
+    "sigma": 4.066534290922115,
+    "phi": 0.0
+   },
+   "hw_window_median": 1.8144979820253693,
+   "hw_window_p10_p90": [
+    1.5894149894430132,
+    2.093498980385777
+   ],
+   "hw_joint_median": 2.545440366541648,
+   "n_sim": 2000,
+   "size": {
+    "kind": "none",
+    "defensible": false,
+    "note": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+   },
+   "testable": false,
+   "reason": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+  },
+  "MWRAIN_gmi@S": {
+   "key": "MWRAIN_gmi@S",
+   "record_start": "2014-03-01",
+   "n_pre_months": 22,
+   "n_before_window": 22,
+   "n_after_window": 36,
+   "noise": {
+    "n": 22,
+    "dof": 9,
+    "sigma": 7.836904754765315,
+    "phi": 0.0
+   },
+   "hw_window_median": 4.140178822639641,
+   "hw_window_p10_p90": [
+    3.5312257541636183,
+    5.032144983745739
+   ],
+   "hw_joint_median": 5.004720253596991,
+   "n_sim": 2000,
+   "size": {
+    "kind": "none",
+    "defensible": false,
+    "note": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+   },
+   "testable": false,
+   "reason": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+  },
+  "MWRAIN_pair@S": {
+   "key": "MWRAIN_pair@S",
+   "record_start": "2014-03-01",
+   "n_pre_months": 22,
+   "n_before_window": 22,
+   "n_after_window": 36,
+   "noise": {
+    "n": 22,
+    "dof": 9,
+    "sigma": 5.05428887376963,
+    "phi": 0.0
+   },
+   "hw_window_median": 2.654820086477204,
+   "hw_window_p10_p90": [
+    2.2696878911138127,
+    3.2105065836573137
+   ],
+   "hw_joint_median": 3.2230234421637904,
+   "n_sim": 2000,
+   "size": {
+    "kind": "none",
+    "defensible": false,
+    "note": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+   },
+   "testable": false,
+   "reason": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+  },
+  "MWLWP_f17@N": {
+   "key": "MWLWP_f17@N",
+   "record_start": "2006-12-01",
+   "n_pre_months": 109,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 109,
+    "dof": 96,
+    "sigma": 5.1354760290372505,
+    "phi": 0.2692029454578343
+   },
+   "hw_window_median": 2.6177182898724647,
+   "hw_window_p10_p90": [
+    2.1288468095948065,
+    3.242270829013314
+   ],
+   "hw_joint_median": 3.5678807270835486,
+   "n_sim": 2000,
+   "size": {
+    "kind": "G26_chain",
+    "K_measured": 31.215758526362546,
+    "K_analytic": 57.383648627370896,
+    "Sbar_W_m2": 106.40203843422987,
+    "D_for_K_analytic_pct": -2.2250667075947095,
+    "D_for_K_measured_pct": -4.090320150741959,
+    "D": -2.2250667075947095,
+    "D_conservative": -2.2250667075947095,
+    "defensible": true,
+    "note": "-1 % of reflected SW = -0.01 Sbar through (5/6) K per unit ln L; the smaller size (analytic K) is used"
+   },
+   "size_needed_abs": 2.2250667075947095,
+   "testable_point": false,
+   "testable_conservative": false,
+   "testable_joint": false,
+   "testable": false,
+   "reason": "half-width 2.618 >= size needed 2.225"
+  },
+  "MWLWP_amsr2@N": {
+   "key": "MWLWP_amsr2@N",
+   "record_start": "2012-07-01",
+   "n_pre_months": 42,
+   "n_before_window": 42,
+   "n_after_window": 36,
+   "noise": {
+    "n": 42,
+    "dof": 29,
+    "sigma": 4.046495001497782,
+    "phi": 0.1645042622022221
+   },
+   "hw_window_median": 1.9992617942573563,
+   "hw_window_p10_p90": [
+    1.6671200921179108,
+    2.4766502577916536
+   ],
+   "hw_joint_median": 2.831852586458228,
+   "n_sim": 2000,
+   "size": {
+    "kind": "G26_chain",
+    "K_measured": 31.215758526362546,
+    "K_analytic": 57.383648627370896,
+    "Sbar_W_m2": 105.05750701540993,
+    "D_for_K_analytic_pct": -2.1969500273002756,
+    "D_for_K_measured_pct": -4.038633509803173,
+    "D": -2.1969500273002756,
+    "D_conservative": -2.1969500273002756,
+    "defensible": true,
+    "note": "-1 % of reflected SW = -0.01 Sbar through (5/6) K per unit ln L; the smaller size (analytic K) is used"
+   },
+   "size_needed_abs": 2.1969500273002756,
+   "testable_point": true,
+   "testable_conservative": true,
+   "testable_joint": false,
+   "testable": true,
+   "reason": "half-width 1.999 < size needed 2.197"
+  },
+  "MWLWP_gmi@N": {
+   "key": "MWLWP_gmi@N",
+   "record_start": "2014-03-01",
+   "n_pre_months": 22,
+   "n_before_window": 22,
+   "n_after_window": 36,
+   "noise": {
+    "n": 22,
+    "dof": 9,
+    "sigma": 7.519843893950527,
+    "phi": 0.0
+   },
+   "hw_window_median": 3.953812739069612,
+   "hw_window_p10_p90": [
+    3.342856135104684,
+    4.754111848481099
+   ],
+   "hw_joint_median": 4.797525408727818,
+   "n_sim": 2000,
+   "size": {
+    "kind": "G26_chain",
+    "K_measured": 31.215758526362546,
+    "K_analytic": 57.383648627370896,
+    "Sbar_W_m2": 110.31572012467818,
+    "D_for_K_analytic_pct": -2.3069091512328765,
+    "D_for_K_measured_pct": -4.240770380057121,
+    "D": -2.3069091512328765,
+    "D_conservative": -2.3069091512328765,
+    "defensible": true,
+    "note": "-1 % of reflected SW = -0.01 Sbar through (5/6) K per unit ln L; the smaller size (analytic K) is used"
+   },
+   "size_needed_abs": 2.3069091512328765,
+   "testable_point": false,
+   "testable_conservative": false,
+   "testable_joint": false,
+   "testable": false,
+   "reason": "half-width 3.954 >= size needed 2.307"
+  },
+  "MWLWP_pair@N": {
+   "key": "MWLWP_pair@N",
+   "record_start": "2014-03-01",
+   "n_pre_months": 22,
+   "n_before_window": 22,
+   "n_after_window": 36,
+   "noise": {
+    "n": 22,
+    "dof": 9,
+    "sigma": 5.125660096281537,
+    "phi": 0.0
+   },
+   "hw_window_median": 2.6966994323237734,
+   "hw_window_p10_p90": [
+    2.297631326057539,
+    3.23360835874977
+   ],
+   "hw_joint_median": 3.2616019030620254,
+   "n_sim": 2000,
+   "size": {
+    "kind": "G26_chain",
+    "K_measured": 31.215758526362546,
+    "K_analytic": 57.383648627370896,
+    "Sbar_W_m2": 110.31572012467818,
+    "D_for_K_analytic_pct": -2.3069091512328765,
+    "D_for_K_measured_pct": -4.240770380057121,
+    "D": -2.3069091512328765,
+    "D_conservative": -2.3069091512328765,
+    "defensible": true,
+    "note": "-1 % of reflected SW = -0.01 Sbar through (5/6) K per unit ln L; the smaller size (analytic K) is used"
+   },
+   "size_needed_abs": 2.3069091512328765,
+   "testable_point": false,
+   "testable_conservative": false,
+   "testable_joint": false,
+   "testable": false,
+   "reason": "half-width 2.697 >= size needed 2.307"
+  },
+  "MWRAIN_f17@N": {
+   "key": "MWRAIN_f17@N",
+   "record_start": "2006-12-01",
+   "n_pre_months": 109,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 109,
+    "dof": 96,
+    "sigma": 8.841009166187686,
+    "phi": 0.0
+   },
+   "hw_window_median": 3.691578110042064,
+   "hw_window_p10_p90": [
+    3.252375615369964,
+    4.279831450898951
+   ],
+   "hw_joint_median": 4.862848171864302,
+   "n_sim": 2000,
+   "size": {
+    "kind": "none",
+    "defensible": false,
+    "note": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+   },
+   "testable": false,
+   "reason": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+  },
+  "MWRAIN_amsr2@N": {
+   "key": "MWRAIN_amsr2@N",
+   "record_start": "2012-07-01",
+   "n_pre_months": 42,
+   "n_before_window": 42,
+   "n_after_window": 36,
+   "noise": {
+    "n": 42,
+    "dof": 29,
+    "sigma": 14.060537529232645,
+    "phi": 0.3181774007402254
+   },
+   "hw_window_median": 7.953749502035133,
+   "hw_window_p10_p90": [
+    6.351513428087771,
+    10.022459515657566
+   ],
+   "hw_joint_median": 11.314387508484554,
+   "n_sim": 2000,
+   "size": {
+    "kind": "none",
+    "defensible": false,
+    "note": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+   },
+   "testable": false,
+   "reason": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+  },
+  "MWRAIN_gmi@N": {
+   "key": "MWRAIN_gmi@N",
+   "record_start": "2014-03-01",
+   "n_pre_months": 22,
+   "n_before_window": 22,
+   "n_after_window": 36,
+   "noise": {
+    "n": 22,
+    "dof": 9,
+    "sigma": 9.26461891103597,
+    "phi": 0.0
+   },
+   "hw_window_median": 4.8802469399550965,
+   "hw_window_p10_p90": [
+    4.144767025829895,
+    5.8161820283725785
+   ],
+   "hw_joint_median": 5.905526032352274,
+   "n_sim": 2000,
+   "size": {
+    "kind": "none",
+    "defensible": false,
+    "note": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+   },
+   "testable": false,
+   "reason": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+  },
+  "MWRAIN_pair@N": {
+   "key": "MWRAIN_pair@N",
+   "record_start": "2014-03-01",
+   "n_pre_months": 22,
+   "n_before_window": 22,
+   "n_after_window": 36,
+   "noise": {
+    "n": 22,
+    "dof": 9,
+    "sigma": 7.893317776138628,
+    "phi": 0.0
+   },
+   "hw_window_median": 4.162169233688885,
+   "hw_window_p10_p90": [
+    3.529248491647186,
+    5.045296580977123
+   ],
+   "hw_joint_median": 5.049917573169157,
+   "n_sim": 2000,
+   "size": {
+    "kind": "none",
+    "defensible": false,
+    "note": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+   },
+   "testable": false,
+   "reason": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+  },
+  "MWLWP_f17@T": {
+   "key": "MWLWP_f17@T",
+   "record_start": "2006-12-01",
+   "n_pre_months": 109,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 109,
+    "dof": 96,
+    "sigma": 4.421821009375827,
+    "phi": 0.44360792580798775
+   },
+   "hw_window_median": 2.6872923016923718,
+   "hw_window_p10_p90": [
+    2.09961509891416,
+    3.513580125980187
+   ],
+   "hw_joint_median": 3.6888582145883606,
+   "n_sim": 2000,
+   "size": {
+    "kind": "none",
+    "defensible": false,
+    "note": "no K for the tropics in the project"
+   },
+   "testable": false,
+   "reason": "no K for the tropics in the project"
+  },
+  "MWLWP_amsr2@T": {
+   "key": "MWLWP_amsr2@T",
+   "record_start": "2012-07-01",
+   "n_pre_months": 42,
+   "n_before_window": 42,
+   "n_after_window": 36,
+   "noise": {
+    "n": 42,
+    "dof": 29,
+    "sigma": 2.088751859024085,
+    "phi": 0.020597762264039025
+   },
+   "hw_window_median": 0.9395025281064691,
+   "hw_window_p10_p90": [
+    0.8218214878207873,
+    1.0956884185148894
+   ],
+   "hw_joint_median": 1.3133647499119863,
+   "n_sim": 2000,
+   "size": {
+    "kind": "none",
+    "defensible": false,
+    "note": "no K for the tropics in the project"
+   },
+   "testable": false,
+   "reason": "no K for the tropics in the project"
+  },
+  "MWLWP_gmi@T": {
+   "key": "MWLWP_gmi@T",
+   "record_start": "2014-03-01",
+   "n_pre_months": 22,
+   "n_before_window": 22,
+   "n_after_window": 36,
+   "noise": {
+    "n": 22,
+    "dof": 9,
+    "sigma": 2.026750602675075,
+    "phi": 0.0
+   },
+   "hw_window_median": 1.0682120433850328,
+   "hw_window_p10_p90": [
+    0.8992213278665623,
+    1.279936482693485
+   ],
+   "hw_joint_median": 1.2927344839676036,
+   "n_sim": 2000,
+   "size": {
+    "kind": "none",
+    "defensible": false,
+    "note": "no K for the tropics in the project"
+   },
+   "testable": false,
+   "reason": "no K for the tropics in the project"
+  },
+  "MWLWP_pair@T": {
+   "key": "MWLWP_pair@T",
+   "record_start": "2014-03-01",
+   "n_pre_months": 22,
+   "n_before_window": 22,
+   "n_after_window": 36,
+   "noise": {
+    "n": 22,
+    "dof": 9,
+    "sigma": 2.087032933550815,
+    "phi": 0.0
+   },
+   "hw_window_median": 1.090977865808552,
+   "hw_window_p10_p90": [
+    0.9289189078878272,
+    1.3186550868954419
+   ],
+   "hw_joint_median": 1.3270460471025616,
+   "n_sim": 2000,
+   "size": {
+    "kind": "none",
+    "defensible": false,
+    "note": "no K for the tropics in the project"
+   },
+   "testable": false,
+   "reason": "no K for the tropics in the project"
+  },
+  "MWRAIN_f17@T": {
+   "key": "MWRAIN_f17@T",
+   "record_start": "2006-12-01",
+   "n_pre_months": 109,
+   "n_before_window": 60,
+   "n_after_window": 36,
+   "noise": {
+    "n": 109,
+    "dof": 96,
+    "sigma": 5.5376488909775095,
+    "phi": 0.40896667197718606
+   },
+   "hw_window_median": 3.2558493771366868,
+   "hw_window_p10_p90": [
+    2.55815805745487,
+    4.208671622047499
+   ],
+   "hw_joint_median": 4.449666796121817,
+   "n_sim": 2000,
+   "size": {
+    "kind": "none",
+    "defensible": false,
+    "note": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+   },
+   "testable": false,
+   "reason": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+  },
+  "MWRAIN_amsr2@T": {
+   "key": "MWRAIN_amsr2@T",
+   "record_start": "2012-07-01",
+   "n_pre_months": 42,
+   "n_before_window": 42,
+   "n_after_window": 36,
+   "noise": {
+    "n": 42,
+    "dof": 29,
+    "sigma": 2.2863682130214174,
+    "phi": 0.13125466357092436
+   },
+   "hw_window_median": 1.0972669743413408,
+   "hw_window_p10_p90": [
+    0.9265071224508048,
+    1.338062973948965
+   ],
+   "hw_joint_median": 1.558101071815238,
+   "n_sim": 2000,
+   "size": {
+    "kind": "none",
+    "defensible": false,
+    "note": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+   },
+   "testable": false,
+   "reason": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+  },
+  "MWRAIN_gmi@T": {
+   "key": "MWRAIN_gmi@T",
+   "record_start": "2014-03-01",
+   "n_pre_months": 22,
+   "n_before_window": 22,
+   "n_after_window": 36,
+   "noise": {
+    "n": 22,
+    "dof": 9,
+    "sigma": 2.8057782381851597,
+    "phi": 0.22262116101966603
+   },
+   "hw_window_median": 1.6958892057288204,
+   "hw_window_p10_p90": [
+    1.3374184628737387,
+    2.2446280757324035
+   ],
+   "hw_joint_median": 2.111979097017609,
+   "n_sim": 2000,
+   "size": {
+    "kind": "none",
+    "defensible": false,
+    "note": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+   },
+   "testable": false,
+   "reason": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+  },
+  "MWRAIN_pair@T": {
+   "key": "MWRAIN_pair@T",
+   "record_start": "2014-03-01",
+   "n_pre_months": 22,
+   "n_before_window": 22,
+   "n_after_window": 36,
+   "noise": {
+    "n": 22,
+    "dof": 9,
+    "sigma": 2.297922500940409,
+    "phi": 0.10005350555468621
+   },
+   "hw_window_median": 1.2698152220640466,
+   "hw_window_p10_p90": [
+    1.0578896635059227,
+    1.6044900478346946
+   ],
+   "hw_joint_median": 1.5464912098221704,
+   "n_sim": 2000,
+   "size": {
+    "kind": "none",
+    "defensible": false,
+    "note": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+   },
+   "testable": false,
+   "reason": "no rain-rate to reflected-SW sensitivity exists in the project; cannot decide by rule"
+  }
+ },
+ "wall_seconds": 39.67613959312439
+}

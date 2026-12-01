@@ -1,0 +1,106 @@
+{
+ "item1_g42_ebaf_and_lidar": {
+  "delta_alpha": {
+   "here": -0.0029852105268479145,
+   "committed": -0.0029852105268479145
+  },
+  "delta_F_op_g42_functions": {
+   "here": 0.011636880334158987,
+   "committed": 0.011636880334158987
+  },
+  "delta_F_op_this_script_sums": {
+   "here": 0.011636880334158987,
+   "committed": 0.011636880334158987
+  },
+  "band_sum_max_abs_difference_N_TA0": 0.0,
+  "tolerance": 1e-09,
+  "pass": true
+ },
+ "item2_g45_microwave": {
+  "dlnL": {
+   "here": -0.0030280843135093373,
+   "committed": -0.0030280843135093373
+  },
+  "f17_minus_amsr2_pct_per_decade": {
+   "here": -2.7741561484849058,
+   "committed": -2.7741561484849058
+  },
+  "tolerance": 1e-09,
+  "pass": true
+ },
+ "item3_misr": {
+  "g11_class_trends": {
+   "low": {
+    "here": -0.3714576825413591,
+    "committed": -0.3714576825413591,
+    "diff": 0.0
+   },
+   "mid": {
+    "here": 0.020956049318212547,
+    "committed": 0.020956049318212547,
+    "diff": 0.0
+   },
+   "high": {
+    "here": 0.10352738944494809,
+    "committed": 0.10352738944494809,
+    "diff": 0.0
+   }
+  },
+  "g11_tolerance": 1e-06,
+  "pass_g11": true,
+  "reducer_max_abs_diff_8_months": 0.0,
+  "pass_reducer": true
+ },
+ "item4_synthetic": {
+  "noiseless_joint_step": {
+   "step": -0.7000000000000002,
+   "imposed": -0.7,
+   "trend_per_decade": 0.49999999999999994,
+   "trend_imposed": 0.5,
+   "pass": true
+  },
+  "noiseless_joint_step_after_dse": {
+   "step": -0.6960901186635314,
+   "imposed": -0.7,
+   "deviation": 0.003909881336468524,
+   "pass": true
+  },
+  "noiseless_window_step": {
+   "step": -0.44999999999999996,
+   "expected_arithmetic": -0.44999999999999996,
+   "pass": true
+  },
+  "dse_equals_g36": {
+   "max_abs_diff": 4.440892098500626e-16,
+   "pass": true
+  },
+  "coverage": {
+   "n_trials": 600,
+   "phi": 0.5,
+   "window_step": 0.8983333333333333,
+   "joint_step": 0.9383333333333334,
+   "nominal_minus_2sd": 0.9322048695799477,
+   "note": "G35's estimator was reported at 0.905 for the same AR(1); the window interval under-covers and the labels must say so",
+   "pass_report_only": true
+  },
+  "halfwidth_white_noise": {
+   "median_simulated": 0.4222073459658121,
+   "analytic": 0.41320428092866823,
+   "ratio": 1.021788411816329,
+   "pass": true
+  },
+  "sensitivity_regression": {
+   "slope": 0.2970362672358779,
+   "ci95": 0.032839972502536424,
+   "imposed_pct_per_unit": 0.3,
+   "pass": true
+  },
+  "passed": true
+ },
+ "item5_ebaf_cre_identity_max_abs_diff": {
+  "value": 0.0,
+  "pass": true
+ },
+ "passed": true,
+ "wall_seconds": 14.01076340675354
+}

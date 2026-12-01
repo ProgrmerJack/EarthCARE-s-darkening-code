@@ -1,0 +1,42 @@
+{
+ "verification": {
+  "v1_join_counts_and_months": {
+   "low_months_with_footprints": 198,
+   "expected": 198,
+   "join_counts_equal_g54": true,
+   "pass": true
+  },
+  "v2_one_slope_equals_g54": {
+   "here": 0.9965599981079465,
+   "g54": 0.9965599981079465,
+   "pass": true
+  },
+  "v3_injection": {
+   "recovered_shift": -2.1999999999735134,
+   "pass": true
+  }
+ },
+ "join_counts": {
+  "misr_rows": 7305342,
+  "misr_rows_after_filters": 5101320,
+  "joined": 5101320,
+  "joined_valid": 5100849,
+  "by_class": {
+   "1": 4276919,
+   "3": 717077,
+   "2": 106853
+  }
+ },
+ "approach_check": {
+  "months_with_ge100_high_sun_footprints_S": 114,
+  "pass": true
+ },
+ "power": {
+  "pre2016_halfwidth_DeltaA": 1.7802206705090937,
+  "span_pre": 12.752908966461519,
+  "span_full": 16.752908966461746,
+  "projected_halfwidth": 1.1823672338762525,
+  "gate": 1.1,
+  "pass": false
+ }
+}

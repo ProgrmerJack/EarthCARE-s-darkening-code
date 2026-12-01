@@ -1,0 +1,22 @@
+{
+ "utc": "2026-11-27T17:12:13Z",
+ "command": "scripts/g101b_lw_leak_aqua.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "5d8d6e415f141c3dd573d977e807aa220cfdde9a",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "SSF1deg-Hour Aqua Ed4A LW day/night",
+   "AIRS3STD v7 OLR_A/D",
+   "ERA5 LSM"
+  ]
+ },
+ "days": "1,8,15,22"
+}

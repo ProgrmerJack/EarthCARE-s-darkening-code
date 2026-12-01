@@ -1,0 +1,23 @@
+{
+ "utc": "2026-11-25T05:42:27Z",
+ "command": "scripts/g92_residual_after_drift.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "ed0c2b000fea98eea874a520b15b30c29fa273ff",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g13/allcloud.json",
+   "outputs/g88/result.json",
+   "outputs/g85/result.json",
+   "outputs/g20/cmip6_bands_esgf.json",
+   "outputs/g5/target5.nc"
+  ]
+ }
+}

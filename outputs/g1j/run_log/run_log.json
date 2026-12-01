@@ -1,0 +1,21 @@
+{
+ "utc": "2026-10-31T01:36:29Z",
+ "command": "scripts/g1j_misr_scene.py",
+ "python": "3.13.17",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "db16bc25d3a26a2190371a94e17e84b19524f217",
+ "git_dirty": true,
+ "inputs": {
+  "misr": "data/extract/misr_tc",
+  "ssf": "data/extract/ssf_terra",
+  "rt": "outputs/g1j/rt_866.json"
+ },
+ "seed": 20261029,
+ "n_boot": 1000
+}

@@ -1,0 +1,96 @@
+{
+ "n_common_months": 271,
+ "primary_2003-07_2019-12": {
+  "misr": {
+   "SH_minus_trop": {
+    "slope": -0.0011886608138293024,
+    "ci95": 0.005769395591310863
+   },
+   "NH_minus_trop": {
+    "slope": -0.005148800710631112,
+    "ci95": 0.007239183265692261
+   }
+  },
+  "ceres": {
+   "SH_minus_trop": {
+    "slope": -0.0011870773798502178,
+    "ci95": 0.005376324410748793
+   },
+   "NH_minus_trop": {
+    "slope": 0.00021206646850753576,
+    "ci95": 0.006301135226443998
+   }
+  },
+  "verdict_SH_minus_trop": "consistent",
+  "verdict_NH_minus_trop": "consistent",
+  "T16b": {
+   "r": 0.8277812865364027,
+   "p_rotation": 0.0,
+   "slope_misr_on_ceres": 1.0235686186425077,
+   "n_boxes": 1728,
+   "verdict": "pattern confirmed"
+  }
+ },
+ "sens_2000-03_2019-12": {
+  "misr": {
+   "SH_minus_trop": {
+    "slope": -0.002769284392766964,
+    "ci95": 0.004655744802066143
+   },
+   "NH_minus_trop": {
+    "slope": -0.009864968538422308,
+    "ci95": 0.005573247594224618
+   }
+  },
+  "ceres": {
+   "SH_minus_trop": {
+    "slope": -0.0010676909165182255,
+    "ci95": 0.004059293245822946
+   },
+   "NH_minus_trop": {
+    "slope": -0.001921278656532504,
+    "ci95": 0.0044956562560075335
+   }
+  },
+  "verdict_SH_minus_trop": "consistent",
+  "verdict_NH_minus_trop": "MISR confirms",
+  "T16b": {
+   "r": 0.7800365344779696,
+   "p_rotation": 0.0,
+   "slope_misr_on_ceres": 0.9947486289382017,
+   "n_boxes": 1728,
+   "verdict": "pattern confirmed"
+  }
+ },
+ "sens_2003-07_2022-09": {
+  "misr": {
+   "SH_minus_trop": {
+    "slope": 0.0008713591927183783,
+    "ci95": 0.0045754911178041875
+   },
+   "NH_minus_trop": {
+    "slope": -0.010327757308190553,
+    "ci95": 0.006003816279481565
+   }
+  },
+  "ceres": {
+   "SH_minus_trop": {
+    "slope": 0.00019136003371040243,
+    "ci95": 0.004089554862928
+   },
+   "NH_minus_trop": {
+    "slope": -0.004693931450378941,
+    "ci95": 0.005192913512381553
+   }
+  },
+  "verdict_SH_minus_trop": "consistent",
+  "verdict_NH_minus_trop": "MISR confirms",
+  "T16b": {
+   "r": 0.8559953309536111,
+   "p_rotation": 0.0,
+   "slope_misr_on_ceres": 1.0294842136632218,
+   "n_boxes": 1728,
+   "verdict": "pattern confirmed"
+  }
+ }
+}

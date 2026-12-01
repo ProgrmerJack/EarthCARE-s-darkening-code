@@ -1,0 +1,18 @@
+{
+ "lat": {
+  "p_primary_A": {
+   "aqua": 0.017,
+   "terra": 0.102
+  },
+  "informative": false,
+  "decision": "uninformative"
+ },
+ "season": {
+  "p_primary_A": {
+   "aqua": 0.091,
+   "terra": 0.408
+  },
+  "informative": true,
+  "decision": "homogeneous"
+ }
+}

@@ -1,0 +1,101 @@
+{
+ "label": "post hoc, not registered (2026-11-28)",
+ "verification": {
+  "max_abs_diff_primary_vs_committed": 0.0,
+  "pass": true
+ },
+ "era5_eis": {
+  "n_members": 8,
+  "60S-60N": {
+   "observed": 0.5405044746644517,
+   "reconstructed_mean": 0.14822747095473163,
+   "reconstructed_min": 0.042433201786117467,
+   "reconstructed_max": 0.22039450158222304,
+   "fraction_explained": 0.27423911901331083
+  },
+  "-60..-50": {
+   "observed": 0.5967167389527201,
+   "reconstructed_mean": -0.3916389661951044,
+   "reconstructed_min": -0.5507759266262086,
+   "reconstructed_max": -0.2551567263850811,
+   "fraction_explained": -0.6563230769803079
+  },
+  "-50..-40": {
+   "observed": 0.8160291573883004,
+   "reconstructed_mean": -0.12200984511481036,
+   "reconstructed_min": -0.35133535023409407,
+   "reconstructed_max": 0.08172431893330492,
+   "fraction_explained": -0.1495165264747434
+  },
+  "-40..-30": {
+   "observed": 0.33529175936389066,
+   "reconstructed_mean": -0.31507750729859263,
+   "reconstructed_min": -0.6417926475363218,
+   "reconstructed_max": 0.04101591201222028,
+   "fraction_explained": -0.9397114557672156
+  },
+  "-30..-20": {
+   "observed": 0.5959395332426298,
+   "reconstructed_mean": 0.012197405957253837,
+   "reconstructed_min": -0.30880166703013234,
+   "reconstructed_max": 0.25353086405473724,
+   "fraction_explained": 0.020467522755010455
+  },
+  "-20..-10": {
+   "observed": 0.9520582199082299,
+   "reconstructed_mean": 0.39087087021886197,
+   "reconstructed_min": 0.24738101827524092,
+   "reconstructed_max": 0.48840207109880984,
+   "fraction_explained": 0.41055353763611063
+  },
+  "-10..0": {
+   "observed": 0.5924844066269145,
+   "reconstructed_mean": 0.6211880561537129,
+   "reconstructed_min": 0.24101182227449328,
+   "reconstructed_max": 1.0018647434452093,
+   "fraction_explained": 1.0484462531093632
+  },
+  "0..10": {
+   "observed": -0.03130085956375486,
+   "reconstructed_mean": 0.2979290879364209,
+   "reconstructed_min": -0.057319381019240355,
+   "reconstructed_max": 0.577835116148831,
+   "fraction_explained": -9.518239821164874
+  },
+  "10..20": {
+   "observed": 0.5947006102967314,
+   "reconstructed_mean": 0.6981122452035815,
+   "reconstructed_min": 0.45280726453951564,
+   "reconstructed_max": 0.8739284020757812,
+   "fraction_explained": 1.1738885636173333
+  },
+  "20..30": {
+   "observed": 0.6629477934753368,
+   "reconstructed_mean": 0.3607275695228379,
+   "reconstructed_min": 0.13014072841661767,
+   "reconstructed_max": 0.6537715564032606,
+   "fraction_explained": 0.5441266613647124
+  },
+  "30..40": {
+   "observed": 1.252106235984641,
+   "reconstructed_mean": 0.47386620755133746,
+   "reconstructed_min": 0.1366445941702337,
+   "reconstructed_max": 0.9644142797745874,
+   "fraction_explained": 0.37845527314916283
+  },
+  "40..50": {
+   "observed": 0.9034045310093405,
+   "reconstructed_mean": -0.13448910448382578,
+   "reconstructed_min": -0.3346251487536754,
+   "reconstructed_max": 0.12314583809122359,
+   "fraction_explained": -0.14886919410683724
+  },
+  "50..60": {
+   "observed": 0.26928640213362853,
+   "reconstructed_mean": -0.5536899051034209,
+   "reconstructed_min": -0.873237361515678,
+   "reconstructed_max": -0.34240982963683364,
+   "fraction_explained": -2.056137631593675
+  }
+ }
+}

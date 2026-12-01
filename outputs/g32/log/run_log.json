@@ -1,0 +1,31 @@
+{
+ "utc": "2026-11-12T10:31:24Z",
+ "command": "scripts/g32_step.py b",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "5c30064ebcb6f6b1aa10a7036efd8cc113347db0",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g5/ccf5.nc",
+   "outputs/g5/target5.nc",
+   "outputs/g21/structural.json",
+   "outputs/g13/allcloud_boxes.nc",
+   "outputs/g31/dcc_absolute.json",
+   "data/extract/ssf_aqua",
+   "data/extract/ssf_terra",
+   "data/extract/fbct42_ta_4a",
+   "data/extract/fbct42_n20_1b"
+  ]
+ },
+ "stage": [
+  "b"
+ ],
+ "workers": 2
+}

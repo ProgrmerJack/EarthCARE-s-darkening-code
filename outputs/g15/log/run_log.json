@@ -1,0 +1,24 @@
+{
+ "utc": "2026-11-10T04:38:24Z",
+ "command": "scripts/g15_biogenic_smoke.py --workers 18",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "d7508cb7776c684adafc9be1185a99f2b16e8d01",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/extract/modisa_chl",
+   "data/raw/cams_eac4",
+   "data/extract/m2tmnxaer",
+   "outputs/g5/ccf5.nc",
+   "outputs/g5/target5.nc",
+   "outputs/g13/allcloud_boxes.nc"
+  ]
+ }
+}

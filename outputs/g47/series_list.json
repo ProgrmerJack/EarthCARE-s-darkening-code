@@ -1,0 +1,110 @@
+{
+ "written_utc": "2026-11-14T15:23:21Z",
+ "written_before": "any Part A or Part B computation, and before the verify stage was run",
+ "rule_as_registered": "every trend with a quoted +- interval in the first bold statement of sections 15-18 and 21 of docs/findings.md that comes from linear_trend (G16 trend, G42 trend, G45 P6)",
+ "reading_applied": "first bold statement = the first bold-led bullet of each section; a trend = a least-squares slope per time from the monthly series; a window-mean contrast (step) is not a trend",
+ "sections_with_no_qualifying_item": {
+  "16": "first bullet 'Shape': anomalies in W m-2 and window means with bootstrap brackets (G32); no trend with a quoted +-",
+  "17": "first bullet 'Pattern': correlations and a p value; no trend with a quoted +-",
+  "18": "first bullet 'Lidar closure': +- on window-mean contrasts (G42 step, g36.step), not on a linear_trend/g42.trend/g16.trend slope",
+  "21": "first bullet 'Result': Monte Carlo brackets of a budget residual; P6 (G45 water trend) is quoted only in the second bullet, without +-"
+ },
+ "series": [
+  {
+   "id": "S15_south_aqua_minus_terra_allsky",
+   "findings_section": 15,
+   "quoted": "+0.07 +- 0.12 W m-2 dec-1 (40-60 S, Aqua minus Terra, all-sky reflected SW, Jul 2003-Dec 2019)",
+   "estimator": "darkening.stats.linear_trend via g27.tr (G27 Part C, review-fix block, cell-months finite in both instruments)",
+   "regenerate": {
+    "script": "scripts/g27_outside_checks.py",
+    "steps": "ds={i: c_stack(i) for i in ('terra','aqua')}; t=intersect1d of ds time in C_WIN=('2003-07','2019-12'); cm=c_finite(ds['terra'].sel(time=t)) & c_finite(ds['aqua'].sel(time=t)); sc[i]=c_series(ds[i].sel(time=t), (-60.0,-40.0), C_WIN, common=cm); series=dsn(sc['aqua']['allsky_reflected'] - sc['terra']['allsky_reflected'], C_WIN); trend=tr(series)"
+   },
+   "stored_json": {
+    "file": "outputs/g27/outside_checks.json",
+    "path": [
+     "C",
+     "40-60S",
+     "common_cells_review_fix",
+     "aqua_minus_terra",
+     "allsky_reflected"
+    ],
+    "fields": [
+     "slope",
+     "ci95"
+    ],
+    "values_at_listing": [
+     0.07416200122617388,
+     0.12362091460948804
+    ]
+   }
+  },
+  {
+   "id": "S15_north_aqua_minus_terra_allsky",
+   "findings_section": 15,
+   "quoted": "-0.11 +- 0.08 W m-2 dec-1 (40-60 N, same definition)",
+   "estimator": "darkening.stats.linear_trend via g27.tr",
+   "regenerate": {
+    "script": "scripts/g27_outside_checks.py",
+    "steps": "as S15_south with bb = (40.0, 60.0)"
+   },
+   "stored_json": {
+    "file": "outputs/g27/outside_checks.json",
+    "path": [
+     "C",
+     "40-60N",
+     "common_cells_review_fix",
+     "aqua_minus_terra",
+     "allsky_reflected"
+    ],
+    "fields": [
+     "slope",
+     "ci95"
+    ],
+    "values_at_listing": [
+     -0.10665702092815367,
+     0.08279713771646113
+    ]
+   }
+  }
+ ],
+ "outside_literal_rule_candidates_NOT_ON_THE_LIST": {
+  "note": "trends with quoted values elsewhere in sections 15-21 (not the first bold statement); listed only so the owner can decide whether the registered rule should have reached them. They are not used by Part B unless added by a dated, written decision before Part B.",
+  "items": [
+   {
+    "section": 21,
+    "what": "P6, F17 minus AMSR2 water trend, 40-60 S -2.8 and 60 S-60 N -1.8 % per decade (second bullet, no +-)",
+    "estimator": "g42.trend (not linear_trend)",
+    "script": "scripts/g45_joint_budget.py water_terms",
+    "stored_json": "outputs/g45/joint_budget.json regions[k].water.f17_minus_amsr2_pct_per_decade, f17_minus_amsr2_ci95 (40-60S: -2.774, 1.290)"
+   },
+   {
+    "section": 21,
+    "what": "G46 pair P1 (F17 minus GMI) -3.2 +- 3.2 (40-60 S), -1.8 +- 2.3 (60 S-60 N) (fourth bullet)",
+    "estimator": "g46 annual_trend (annual-mean regression), not linear_trend",
+    "script": "scripts/g46_water_arbitration.py posthoc",
+    "stored_json": "outputs/g46/posthoc_pairs.json bands[k].annual.P1 (40-60S: -3.24, 3.15; lag-1 interval -3.27, 2.56)"
+   },
+   {
+    "section": 15,
+    "what": "CERES albedo +0.30 +- 0.80 and -1.88 +- 0.75 % dec-1 by half (second bullet)",
+    "estimator": "not located (G29 / G30 code not read)",
+    "script": "scripts/g29_misr_bands.py ?",
+    "stored_json": "not located"
+   },
+   {
+    "section": 15,
+    "what": "MISR minus CERES relative drift 0.40 +- 0.16 (ocean), 0.95 +- 0.34 (deserts), near-infrared drift -1.17 +- 0.25 (third and fourth bullets)",
+    "estimator": "g16.trend -> linear_trend (G27 Part A); the stored 60S-60N primary value is -0.493 +- 0.161, which is not the quoted 0.40, so the source of 0.40 is not identified",
+    "script": "scripts/g27_outside_checks.py part_a; g28_desert_sites.py; g30_misr_desert_ensemble.py",
+    "stored_json": "outputs/g27/outside_checks.json A; outputs/g28/desert_sites.json; outputs/g30"
+   },
+   {
+    "section": 18,
+    "what": "U = -1.98 +- 0.45 % of albedo per decade (third bullet)",
+    "estimator": "not located (derived from the G42 step and window-centre separation, not read)",
+    "script": "scripts/g42_lidar_closure_global.py",
+    "stored_json": "outputs/g42/lidar_closure_global.json"
+   }
+  ]
+ }
+}

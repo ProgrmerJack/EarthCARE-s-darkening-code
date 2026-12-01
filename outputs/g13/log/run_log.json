@@ -1,0 +1,24 @@
+{
+ "utc": "2026-11-25T06:42:02Z",
+ "command": "scripts/g13_global_allcloud.py --workers 6",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "a6db4a8327b21fe650dd49d9090013b439bcc748",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g5/ccf5.nc",
+   "outputs/g5/target5.nc",
+   "data/extract/fbct42_ta_4a",
+   "data/extract/fbct42_n20_1b",
+   "data/raw/hadcrut5",
+   "data/raw/gistemp"
+  ]
+ }
+}

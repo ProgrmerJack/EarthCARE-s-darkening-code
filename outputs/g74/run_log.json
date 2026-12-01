@@ -1,0 +1,25 @@
+{
+ "utc": "2026-11-24T07:52:50Z",
+ "command": "scripts/g74_matched_sun_angle.py --workers 4",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "ce0021018002eef9aea56afe50b85f69fd13344c",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g5/ccf5.nc",
+   "outputs/g5/target5.nc",
+   "data/extract/fbct42_ta_4a",
+   "data/extract/fbct42_n20_1b",
+   "outputs/g73/result_g73b.json"
+  ]
+ },
+ "inflation": 1.5,
+ "gamma_T_max": 0.004581
+}

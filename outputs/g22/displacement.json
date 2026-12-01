@@ -1,0 +1,971 @@
+{
+ "meta": {
+  "prereg": "docs/analysis_plan.md G22, 2026-11-10T13:53:18Z (text lines 3707-3810 sha256 4cc12fcd...)",
+  "seed": 20261110,
+  "n_resamples": 1000,
+  "block_months": 24,
+  "window": [
+   "2003-07",
+   "2024-06"
+  ],
+  "ebaf_file": "CERES_EBAF_Edition4.2.1_200003-202605.nc",
+  "domain_box_centres": [
+   31,
+   65
+  ],
+  "band_box_centres": [
+   41,
+   59
+  ],
+  "parts_last_run": [
+   "v",
+   "a",
+   "b",
+   "c",
+   "d",
+   "e"
+  ],
+  "box": "2 deg lat x 10 deg lon, cos(lat)-weighted mean of 1-degree cells; fit boxes are 2-degree-latitude boxes centred on odd degrees",
+  "S_clim_phi_min": 171.5223909875621
+ },
+ "verification_i": {
+  "cre_vs_clr_t_minus_all_max_abs_diff": 7.62939453125e-06,
+  "cre_vs_clr_c_minus_all_max_abs_diff": 122.13302612304688,
+  "cre_vs_clr_t_minus_all_rms_diff": 1.3057724454712076e-06,
+  "cre_vs_clr_c_minus_all_rms_diff": 2.7440333353348403,
+  "clear_sky_variable_matching_toa_cre_sw_mon": "toa_sw_clr_t_mon (total region)",
+  "g20_json_mtime_utc": "2026-11-10T13:57:05Z",
+  "g20_json_fresh_enough": true,
+  "band_trends": {
+   "40-60S": {
+    "g20_json_C_slope": 0.644279446138504,
+    "g20_functions_recomputed": 0.644279537556155,
+    "this_script_cos_weighted": 0.6442796147766902,
+    "this_script_via_stats_linear_trend": 0.6442796147766898,
+    "abs_diff_vs_json": 1.6863818619317072e-07,
+    "abs_diff_vs_recomputed": 7.722053518843808e-08,
+    "pass_0.005": true
+   },
+   "40-60N": {
+    "g20_json_C_slope": 0.617303154550339,
+    "g20_functions_recomputed": 0.6173029605097915,
+    "this_script_cos_weighted": 0.6173029744650016,
+    "this_script_via_stats_linear_trend": 0.6173029744650015,
+    "abs_diff_vs_json": 1.8008533742008836e-07,
+    "abs_diff_vs_recomputed": 1.3955210098615112e-08,
+    "pass_0.005": true
+   },
+   "edges": {
+    "40-60S": [
+     -60.0,
+     -40.0
+    ],
+    "40-60N": [
+     40.0,
+     60.0
+    ]
+   }
+  },
+  "pass_i": true,
+  "bootstrap_vs_g21_mbb_trend": {
+   "g21": [
+    -3.504238958614497,
+    4.442922900404134
+   ],
+   "this_script": [
+    -3.5042389586144966,
+    4.442922900404133
+   ],
+   "max_abs_diff": 8.881784197001252e-16,
+   "pass": true
+  },
+  "machinery": {
+   "to_boxes_constant_field": 1.3322676295501878e-15,
+   "to_boxes_one_box_vs_manual": 1.4210854715202004e-14,
+   "box_centre_of_row_60_and_29": [
+    31.0,
+    -31.0
+   ],
+   "shift_zero_identity": 0.0,
+   "shift_ramp_N_exact": 0.0,
+   "shift_ramp_S_exact": 0.0,
+   "shift_does_not_cross_equator": true,
+   "fit_vs_lstsq": 9.150666335777657e-17,
+   "n_rows_N_S_domain": [
+    18,
+    18
+   ],
+   "domain_box_centres_N": [
+    31.0,
+    65.0
+   ],
+   "domain_box_centres_S": [
+    -65.0,
+    -31.0
+   ],
+   "band_boxes_N": 10,
+   "gaussian_band_dadlat_sign_equatorward_flank(positive expected)": 0.03229324024511813,
+   "gaussian_band_dadlat_sign_poleward_flank(negative expected)": -0.03229324024511813
+  }
+ },
+ "A": {
+  "zones": {
+   "N": {
+    "zone_trend": 0.35763909043824715,
+    "alpha_mean": 0.09897871775873975,
+    "alpha_trend_per_decade": -0.01213566839005066,
+    "alpha_trend_percent_per_decade": -1.213566839005066,
+    "S_r_mean": -77.01708710917414,
+    "W_r_mean": -38.57634914050247,
+    "S_r_trend": 0.4793004566734715,
+    "W_r_trend": -0.17104862362915196,
+    "area_term": 0.46650404865662903,
+    "within_term": -0.10667790556522261,
+    "closure": -0.0021870526531592716,
+    "table1_terms": {
+     "S_r_dalpha": 0.9346538295245829,
+     "W_r_minus_dalpha": -0.46814978086795384,
+     "alpha_dS_r": 0.0474405446227186,
+     "one_minus_alpha_dW_r": -0.1541184501879412
+    },
+    "within_S": 0.0474405446227186,
+    "within_W": -0.1541184501879412,
+    "target_zone_trend": 0.44,
+    "target_area_term": 0.51,
+    "diff_zone_trend": -0.08236090956175285,
+    "diff_area_term": -0.043495951343370975,
+    "preprint_table1_terms": {
+     "S_r_dalpha": 1.02,
+     "W_r_minus_dalpha": -0.51,
+     "alpha_dS_r": 0.06,
+     "one_minus_alpha_dW_r": -0.13
+    },
+    "within_ok": false
+   },
+   "S": {
+    "zone_trend": 0.26961101732108833,
+    "alpha_mean": 0.35902377412777914,
+    "alpha_trend_per_decade": -0.015129521228065166,
+    "alpha_trend_percent_per_decade": -1.5129521228065166,
+    "S_r_mean": -72.02439513576354,
+    "W_r_mean": -42.998146189541934,
+    "S_r_trend": 0.33304090095617955,
+    "W_r_trend": -0.4518659619723716,
+    "area_term": 0.4391532496029639,
+    "within_term": -0.17006573770496775,
+    "closure": 0.0005235054230921521,
+    "table1_terms": {
+     "S_r_dalpha": 1.089694615145088,
+     "W_r_minus_dalpha": -0.650541365542124,
+     "alpha_dS_r": 0.11956960120020348,
+     "one_minus_alpha_dW_r": -0.28963533890517124
+    },
+    "within_S": 0.11956960120020348,
+    "within_W": -0.28963533890517124,
+    "target_zone_trend": 0.25,
+    "target_area_term": 0.38,
+    "diff_zone_trend": 0.01961101732108833,
+    "diff_area_term": 0.05915324960296392,
+    "preprint_table1_terms": {
+     "S_r_dalpha": 0.93,
+     "W_r_minus_dalpha": -0.55,
+     "alpha_dS_r": 0.12,
+     "one_minus_alpha_dW_r": -0.27
+    },
+    "within_ok": true
+   },
+   "low": {
+    "zone_trend": 0.597164997454887,
+    "alpha_mean": 0.16876927745716672,
+    "alpha_trend_per_decade": -0.00917277525006867,
+    "alpha_trend_percent_per_decade": -0.917277525006867,
+    "S_r_mean": -71.5728108795088,
+    "W_r_mean": -36.4821368448927,
+    "S_r_trend": -0.0661693539452637,
+    "W_r_trend": 0.3507259130671081,
+    "area_term": 0.3218788662929538,
+    "within_term": 0.2803668000781175,
+    "closure": -0.00508066891618425,
+    "table1_terms": {
+     "S_r_dalpha": 0.6565213082134039,
+     "W_r_minus_dalpha": -0.33464244192045006,
+     "alpha_dS_r": -0.011167354055149679,
+     "one_minus_alpha_dW_r": 0.29153415413326716
+    },
+    "within_S": -0.011167354055149679,
+    "within_W": 0.29153415413326716,
+    "target_zone_trend": 0.56,
+    "target_area_term": 0.3,
+    "diff_zone_trend": 0.037164997454886994,
+    "diff_area_term": 0.021878866292953825,
+    "preprint_table1_terms": {
+     "S_r_dalpha": 0.62,
+     "W_r_minus_dalpha": -0.32,
+     "alpha_dS_r": -0.02,
+     "one_minus_alpha_dW_r": 0.28
+    },
+    "within_ok": true
+   }
+  },
+  "verdict": "not replicated",
+  "tolerances": {
+   "zone_trend": 0.08,
+   "area_term": 0.15
+  },
+  "diagnostic_wgs84_area_weights_not_the_rule": {
+   "N": {
+    "zone_trend": 0.3553395675214611,
+    "alpha_mean": 0.09885074926266292,
+    "area_term": 0.4661336583603766,
+    "within_term": -0.10860899201363827,
+    "closure": -0.002185098825277232
+   },
+   "S": {
+    "zone_trend": 0.26831034855504865,
+    "alpha_mean": 0.3590138800621543,
+    "area_term": 0.43912447361703216,
+    "within_term": -0.17130905929709117,
+    "closure": 0.000494934235107658
+   },
+   "low": {
+    "zone_trend": 0.5971876931514929,
+    "alpha_mean": 0.16869508893670035,
+    "area_term": 0.32174520485264263,
+    "within_term": 0.28051587266788086,
+    "closure": -0.005073384369030598
+   }
+  }
+ },
+ "B": {
+  "zones": {
+   "N": {
+    "zone_trend_observed": 0.35763909043824715,
+    "epsilon_per_decade": 0.008437546695755775,
+    "S1": {
+     "zone_trend": 0.3576390904382471,
+     "area_term": 0.22326034252885324,
+     "within_term": 0.13436750290596888,
+     "closure": 1.1245003424975586e-05,
+     "alpha_trend_percent_per_decade": -0.5896588454272534,
+     "F": 0.6242615768183294
+    },
+    "S1n": {
+     "zone_trend": 0.35763909043824804,
+     "area_term": 0.19543998176970773,
+     "within_term": 0.1633002066793173,
+     "closure": -0.0011010980107769852,
+     "alpha_trend_percent_per_decade": -0.5093068159102032,
+     "F": 0.5464726507670544
+    },
+    "S2": {
+     "delta_deg_per_decade": 0.7924079545842424,
+     "delta_rule": "solved",
+     "zone_trend": 0.3576390904382496,
+     "area_term": 0.25813152590872246,
+     "within_term": 0.09937124576457491,
+     "closure": 0.00013631876495222295,
+     "alpha_trend_percent_per_decade": -0.6829672282997624,
+     "F": 0.721765413261758,
+     "trend_at_delta_3": 1.3588660991974253
+    }
+   },
+   "S": {
+    "zone_trend_observed": 0.26961101732108833,
+    "epsilon_per_decade": 0.005045822307173211,
+    "S1": {
+     "zone_trend": 0.26961101732108916,
+     "area_term": 0.4322103305490293,
+     "within_term": -0.1627267967131364,
+     "closure": 0.00012748348519625585,
+     "alpha_trend_percent_per_decade": -1.5360332800357548,
+     "F": 1.6030885341539842
+    },
+    "S1n": {
+     "zone_trend": 0.2696110173210874,
+     "area_term": 0.309063994801156,
+     "within_term": -0.039994565694471816,
+     "closure": 0.00054158821440322,
+     "alpha_trend_percent_per_decade": -1.0666931581325276,
+     "F": 1.1463329572807588
+    },
+    "S2": {
+     "delta_deg_per_decade": 0.48100263163278445,
+     "delta_rule": "solved",
+     "zone_trend": 0.26961101732108916,
+     "area_term": 0.7281284625686526,
+     "within_term": -0.45918727449832447,
+     "closure": 0.0006698292507610337,
+     "alpha_trend_percent_per_decade": -2.5904680076046223,
+     "F": 2.7006628653513034,
+     "trend_at_delta_3": 1.6510413815387717
+    }
+   },
+   "low": {
+    "zone_trend_observed": 0.597164997454887,
+    "epsilon_per_decade": 0.014082221858945237,
+    "S1": {
+     "zone_trend": 0.5971649974548866,
+     "area_term": 0.37994809845441574,
+     "within_term": 0.2171511026779116,
+     "closure": 6.579632255926393e-05,
+     "alpha_trend_percent_per_decade": -1.1237245820155592,
+     "F": 0.6362531294931084
+    },
+    "S1n": {
+     "zone_trend": 0.5971649974548869,
+     "area_term": 0.2701013377185031,
+     "within_term": 0.32916045750153083,
+     "closure": -0.002096797765146985,
+     "alpha_trend_percent_per_decade": -0.7707261815993331,
+     "F": 0.452306044174848
+    }
+   }
+  },
+  "rule_on_S1_high_latitude": {
+   "F_N": 0.6242615768183294,
+   "F_S": 1.6030885341539842,
+   "verdict": "does not discriminate"
+  }
+ },
+ "C": {
+  "method_check": {
+   "S1": {
+    "N": {
+     "eps": 0.012339432958130333,
+     "delta": 6.4112415219865095e-06,
+     "c_w": 0.6173023480089733,
+     "c_s": 3.827316381820271e-06,
+     "T_band": 0.6173029744650027,
+     "remainder": -3.2008603524357784e-06,
+     "R2_uncentred": 0.9999999990092286,
+     "cos_sim_Pw_Ps": 0.2940818007263791,
+     "n_boxes": 648,
+     "eps_used_per_decade": 0.012366925622708773,
+     "pass": true
+    },
+    "S": {
+     "eps": 0.00945723714058912,
+     "delta": -1.260073553633668e-06,
+     "c_w": 0.6442822415012633,
+     "c_s": -1.724097226882193e-06,
+     "T_band": 0.644279614776689,
+     "remainder": -9.026273474128323e-07,
+     "R2_uncentred": 0.9999999999052457,
+     "cos_sim_Pw_Ps": 0.4657454257096401,
+     "n_boxes": 648,
+     "eps_used_per_decade": 0.009478694372367083,
+     "pass": true
+    }
+   },
+   "S2": {
+    "N": {
+     "eps": -0.0016398891420156445,
+     "delta": 1.1366198307415014,
+     "c_w": -0.08199682400648631,
+     "c_s": 0.6767280708868616,
+     "T_band": 0.6413362571642456,
+     "remainder": 0.04660501028387032,
+     "R2_uncentred": 0.8217606645395663,
+     "cos_sim_Pw_Ps": 0.29828833703460006,
+     "n_boxes": 648,
+     "delta_true": 1.0,
+     "pass_delta_within_20pct": true,
+     "pass_c_w_below_quarter_of_band_trend": true,
+     "pass": true
+    },
+    "S": {
+     "eps": -0.0019980737987653086,
+     "delta": 1.1389116830771906,
+     "c_w": -0.13608409030167415,
+     "c_s": 1.5497555754051757,
+     "T_band": 1.3626648345379329,
+     "remainder": -0.051006650565568634,
+     "R2_uncentred": 0.9015142375036033,
+     "cos_sim_Pw_Ps": 0.4706776009203221,
+     "n_boxes": 648,
+     "delta_true": 1.0,
+     "pass_delta_within_20pct": true,
+     "pass_c_w_below_quarter_of_band_trend": true,
+     "pass": true
+    }
+   },
+   "pass_by_hemisphere": {
+    "N": true,
+    "S": true
+   },
+   "S2_pass_by_hemisphere": {
+    "N": true,
+    "S": true
+   },
+   "pass_all": true,
+   "note": "S1: monthly -M_clim(m)(1 - eps tau), eps per hemisphere scaled so the synthetic 41-59 band trend equals the observed band-mean trend; S2: -S_clim(phi,m) a_m(phi - s delta tau), delta = 1 deg/dec; tau = decades from the window centre; same Obj/Fit code as the observed fit"
+  },
+  "observed": {
+   "N": {
+    "eps": 0.010878118622220073,
+    "delta": 0.305742913648823,
+    "c_w": 0.5442137184066903,
+    "c_s": 0.18248264087609622,
+    "T_band": 0.6173029744650032,
+    "remainder": -0.10939338481778338,
+    "R2_uncentred": 0.37895442463211415,
+    "cos_sim_Pw_Ps": 0.29404814670127793,
+    "n_boxes": 648,
+    "boot_ci95": {
+     "eps": [
+      0.0036550495791173045,
+      0.020474986304400464
+     ],
+     "delta": [
+      0.18325102780098743,
+      0.43442430618389427
+     ],
+     "c_w": [
+      0.18285589553593995,
+      1.0243286378844203
+     ],
+     "c_s": [
+      0.10937336567281009,
+      0.25928612279877133
+     ],
+     "T_band": [
+      0.1395402735498979,
+      1.1372098899632068
+     ],
+     "remainder": [
+      -0.34570960591456457,
+      0.12790343778324123
+     ],
+     "R2_uncentred": [
+      0.11051547710510905,
+      0.45558152085825315
+     ]
+    },
+    "boot_mean": {
+     "eps": 0.01128771193813062,
+     "delta": 0.30982744316158123,
+     "c_w": 0.5647049733035517,
+     "c_s": 0.18492049208687064,
+     "T_band": 0.6423251133337743,
+     "remainder": -0.107300352056648,
+     "R2_uncentred": 0.29108399156597703
+    },
+    "verdict": "mixed",
+    "flank_Ps": {
+     "peak_Mbar_box_centre": 51.0,
+     "mean_Ps_equatorward_flank": 1.247431823152312,
+     "mean_Ps_poleward_flank": -0.5366238879345444,
+     "zonal_mean_Ps_by_box": {
+      "31": 1.3333652686813326,
+      "33": 1.4136500717547245,
+      "35": 1.4367617409463145,
+      "37": 1.3784164643316563,
+      "39": 1.3906415756330868,
+      "41": 1.3245849278913682,
+      "43": 1.1577952780516296,
+      "45": 0.9869813889285681,
+      "47": 0.9827112890249364,
+      "49": 0.9242559064799484,
+      "51": 0.6687211866380278,
+      "53": 0.32443295588026266,
+      "55": 0.015227198631445636,
+      "57": -0.3848796837350887,
+      "59": -0.8133158335872086,
+      "61": -1.1049292017186891,
+      "63": -1.1633875394137942,
+      "65": -1.0448840524120975
+     }
+    },
+    "Pw_band_mean": 50.028294166149095,
+    "Ps_band_mean": 0.5968499439555162
+   },
+   "S": {
+    "eps": 0.003459189992803751,
+    "delta": 0.18688475346337388,
+    "c_w": 0.23565646573531976,
+    "c_s": 0.25570106526939984,
+    "T_band": 0.6442796147766892,
+    "remainder": 0.15292208377196959,
+    "R2_uncentred": 0.21824563249819384,
+    "cos_sim_Pw_Ps": 0.46575910178266944,
+    "n_boxes": 648,
+    "boot_ci95": {
+     "eps": [
+      -0.0012371333804051953,
+      0.008449292810119333
+     ],
+     "delta": [
+      0.03688475690962792,
+      0.35840085304415875
+     ],
+     "c_w": [
+      -0.08427940664605667,
+      0.5756059903439169
+     ],
+     "c_s": [
+      0.05046677944139043,
+      0.4903742986974779
+     ],
+     "T_band": [
+      0.2799658906866278,
+      1.020000770619907
+     ],
+     "remainder": [
+      0.017065867457291817,
+      0.28580710577538976
+     ],
+     "R2_uncentred": [
+      0.02649815388772671,
+      0.310777200071311
+     ]
+    },
+    "boot_mean": {
+     "eps": 0.003364394004523775,
+     "delta": 0.19459647974648658,
+     "c_w": 0.22919851239641123,
+     "c_s": 0.26625246975325684,
+     "T_band": 0.650748643824459,
+     "remainder": 0.15529766167479095,
+     "R2_uncentred": 0.1563570669561887
+    },
+    "verdict": "mixed",
+    "flank_Ps": {
+     "peak_Mbar_box_centre": -55.0,
+     "mean_Ps_equatorward_flank": 1.9200921814402798,
+     "mean_Ps_poleward_flank": -1.6655661904251065,
+     "zonal_mean_Ps_by_box": {
+      "-65": -4.910841129265394,
+      "-63": -3.2377575835176655,
+      "-61": -1.2966901727367506,
+      "-59": -0.15559168963499678,
+      "-57": 0.40689526585816993,
+      "-55": 0.8551523196992693,
+      "-53": 1.2319296721352788,
+      "-51": 1.4204763768744204,
+      "-49": 1.542220776917681,
+      "-47": 1.7023218323700497,
+      "-45": 1.8453074323262735,
+      "-43": 1.9596355819662084,
+      "-41": 2.083690868624468,
+      "-39": 2.2116333380046873,
+      "-37": 2.312075735841372,
+      "-35": 2.327987697226547,
+      "-33": 2.1667607635053985,
+      "-31": 1.855760362306557
+     }
+    },
+    "Pw_band_mean": 68.12475354795846,
+    "Ps_band_mean": 1.3682286036218185
+   }
+  },
+  "sensitivities": {
+   "notes": "point estimates only; patterns computed once from all boxes (except 'annual_means'); band mean over the boxes centred 41-59 that are included",
+   "N": {
+    "ocean_boxes_land_lt_0.1": {
+     "eps": 0.012992503398735263,
+     "delta": 0.4075164708103596,
+     "c_w": 0.8817362448276146,
+     "c_s": 0.26500143924294595,
+     "T_band": 1.003670805124599,
+     "remainder": -0.14306687894596148,
+     "R2_uncentred": 0.6043692241956813,
+     "cos_sim_Pw_Ps": 0.555363165099937,
+     "n_boxes": 224
+    },
+    "domain_31_59": {
+     "eps": 0.01177599374488969,
+     "delta": 0.3029598231051619,
+     "c_w": 0.5891328791680732,
+     "c_s": 0.180821553441089,
+     "T_band": 0.6173029744650033,
+     "remainder": -0.15265145814415895,
+     "R2_uncentred": 0.41526240209459775,
+     "cos_sim_Pw_Ps": 0.364982903984024,
+     "n_boxes": 540
+    },
+    "with_intercept": {
+     "eps": 0.017796475497856838,
+     "delta": 0.3123583552332886,
+     "c_w": 0.8903273113274466,
+     "c_s": 0.1864310668150255,
+     "T_band": 0.6173029744650032,
+     "remainder": -0.09024244796911607,
+     "R2_uncentred": 0.3855520005079699,
+     "c_0": -0.3692129557083529,
+     "cos_sim_Pw_Ps": 0.29404814670127793,
+     "n_boxes": 648
+    },
+    "annual_means_2001_2023": {
+     "eps": 0.011992445012543986,
+     "delta": 0.25783009373210697,
+     "c_w": 0.6001489265888422,
+     "c_s": 0.15097901558473062,
+     "T_band": 0.6516375211536585,
+     "remainder": -0.09949042101991437,
+     "R2_uncentred": 0.40594339070289154,
+     "cos_sim_Pw_Ps": 0.29317837698417604,
+     "n_boxes": 648
+    },
+    "zonal_mean_profile": {
+     "eps": 0.005839985534838218,
+     "delta": 0.5855957585232388,
+     "c_w": 0.29216451426294193,
+     "c_s": 0.34951279565518306,
+     "T_band": 0.6173029744650032,
+     "remainder": -0.024374335453121843,
+     "R2_uncentred": 0.9443680563349292,
+     "cos_sim_Pw_Ps": 0.6371051552081457,
+     "n_boxes": 18
+    },
+    "ocean_to_69_ice_lt_15pct_all_months": {
+     "eps": 0.013332781489467564,
+     "delta": 0.3928966935291907,
+     "c_w": 0.9163794258036096,
+     "c_s": 0.3004991995060045,
+     "T_band": 1.0903594489843416,
+     "remainder": -0.1265191763252726,
+     "R2_uncentred": 0.6077000483655042,
+     "cos_sim_Pw_Ps": 0.611020902362534,
+     "n_boxes": 217,
+     "n_ocean_icefree_boxes_by_row": {
+      "31": 18,
+      "33": 17,
+      "35": 18,
+      "37": 15,
+      "39": 16,
+      "41": 15,
+      "43": 15,
+      "45": 13,
+      "47": 12,
+      "49": 12,
+      "51": 12,
+      "53": 11,
+      "55": 9,
+      "57": 9,
+      "59": 8,
+      "61": 5,
+      "63": 4,
+      "65": 2,
+      "67": 3,
+      "69": 3
+     }
+    }
+   },
+   "S": {
+    "ocean_boxes_land_lt_0.1": {
+     "eps": 0.0032277249176283235,
+     "delta": 0.20973951165737054,
+     "c_w": 0.22289801910538448,
+     "c_s": 0.2745499482552394,
+     "T_band": 0.6165034986837896,
+     "remainder": 0.11905553132316576,
+     "R2_uncentred": 0.23492488161159608,
+     "cos_sim_Pw_Ps": 0.45898299750688637,
+     "n_boxes": 589
+    },
+    "domain_31_59": {
+     "eps": 0.005709092883514273,
+     "delta": 0.12447213052539297,
+     "c_w": 0.3889305456718133,
+     "c_s": 0.17030632933859116,
+     "T_band": 0.6442796147766892,
+     "remainder": 0.08504273976628471,
+     "R2_uncentred": 0.250064750151314,
+     "cos_sim_Pw_Ps": 0.7547405663740094,
+     "n_boxes": 540
+    },
+    "with_intercept": {
+     "eps": 0.0318956931391523,
+     "delta": 0.1943042631605007,
+     "c_w": 2.17288623434606,
+     "c_s": 0.2658526506618582,
+     "T_band": 0.6442796147766892,
+     "remainder": 0.02945750376117995,
+     "R2_uncentred": 0.2868601181435486,
+     "c_0": -1.823916773992409,
+     "cos_sim_Pw_Ps": 0.46575910178266944,
+     "n_boxes": 648
+    },
+    "annual_means_2001_2023": {
+     "eps": 0.0044876056688145744,
+     "delta": 0.16873039769042475,
+     "c_w": 0.30616301691736725,
+     "c_s": 0.22978639813476998,
+     "T_band": 0.6365522016457412,
+     "remainder": 0.100602786593604,
+     "R2_uncentred": 0.2610602368829923,
+     "cos_sim_Pw_Ps": 0.4653663342525291,
+     "n_boxes": 648
+    },
+    "zonal_mean_profile": {
+     "eps": 0.0018876059985751664,
+     "delta": 0.2454624652170833,
+     "c_w": 0.12859269344858126,
+     "c_s": 0.33584876602553915,
+     "T_band": 0.6442796147766892,
+     "remainder": 0.17983815530256875,
+     "R2_uncentred": 0.7475192030266833,
+     "cos_sim_Pw_Ps": 0.555699469167178,
+     "n_boxes": 18
+    },
+    "ocean_to_69_ice_lt_15pct_all_months": {
+     "eps": 0.012610256725570652,
+     "delta": -0.09684022564222615,
+     "c_w": 0.8696192454301201,
+     "c_s": -0.15101176943171243,
+     "T_band": 0.7728022036609254,
+     "remainder": 0.05419472766251773,
+     "R2_uncentred": 0.3696041411884389,
+     "cos_sim_Pw_Ps": 0.8562103805485619,
+     "n_boxes": 468,
+     "n_ocean_icefree_boxes_by_row": {
+      "-69": 0,
+      "-67": 0,
+      "-65": 0,
+      "-63": 4,
+      "-61": 10,
+      "-59": 19,
+      "-57": 28,
+      "-55": 31,
+      "-53": 33,
+      "-51": 34,
+      "-49": 34,
+      "-47": 34,
+      "-45": 32,
+      "-43": 32,
+      "-41": 32,
+      "-39": 32,
+      "-37": 31,
+      "-35": 30,
+      "-33": 26,
+      "-31": 26
+     }
+    }
+   },
+   "oisst_icec_max_of_window_monthly_climatology_fraction_units": 0.9994009137153625
+  }
+ },
+ "D": {
+  "convention": "response for cloud fraction f is -(trend of f), so eps_f > 0 = loss of cloud fraction and delta_f > 0 = poleward displacement; raw f-trend fit coefficients are the negatives. Patterns f_bar and df_bar/dphi_p (3-point smooth, centred difference, per degree). Amount term -(df/dt) M_bar/f_bar, per-cloud term -f_bar d(M/f)/dt, per box on box-mean monthly series, then cos-weighted band mean over boxes centred 41-59; 'split_remainder' = T_band - sum.",
+  "windows": {
+   "full_Jul2003_Jun2024": {
+    "n_months": 252,
+    "N": {
+     "D_fit": {
+      "eps": 0.010878118622220073,
+      "delta": 0.305742913648823,
+      "c_w": 0.5442137184066903,
+      "c_s": 0.18248264087609622,
+      "T_band": 0.6173029744650032,
+      "remainder": -0.10939338481778338,
+      "R2_uncentred": 0.37895442463211415,
+      "cos_sim_Pw_Ps": 0.29404814670127793,
+      "n_boxes": 648
+     },
+     "cloud_fraction_fit": {
+      "eps": 0.0043714264635949,
+      "delta": 0.14409853011461288,
+      "c_w": 0.3084333114628691,
+      "c_s": 0.08332520538640945,
+      "T_band": 0.385788640240472,
+      "remainder": -0.0059698766088065736,
+      "R2_uncentred": 0.18835961857705208,
+      "cos_sim_Pw_Ps": 0.308086920514376,
+      "n_boxes": 648
+     },
+     "T_band_D": 0.6173029744650033,
+     "T_band_cloud_fraction_per_decade": -0.3857886402404721,
+     "amount_term": 0.27330000814623995,
+     "per_cloud_term": 0.3953042573911442,
+     "split_remainder": -0.051301291072380906
+    },
+    "S": {
+     "D_fit": {
+      "eps": 0.003459189992803751,
+      "delta": 0.18688475346337388,
+      "c_w": 0.23565646573531976,
+      "c_s": 0.25570106526939984,
+      "T_band": 0.6442796147766892,
+      "remainder": 0.15292208377196959,
+      "R2_uncentred": 0.21824563249819384,
+      "cos_sim_Pw_Ps": 0.46575910178266944,
+      "n_boxes": 648
+     },
+     "cloud_fraction_fit": {
+      "eps": 0.0019823091107955978,
+      "delta": -0.13674420665986262,
+      "c_w": 0.17142171129393638,
+      "c_s": -0.10287624713803908,
+      "T_band": 0.07010647489834403,
+      "remainder": 0.0015610107424467307,
+      "R2_uncentred": 0.13129823159310983,
+      "cos_sim_Pw_Ps": 0.5059270999514838,
+      "n_boxes": 648
+     },
+     "T_band_D": 0.6442796147766893,
+     "T_band_cloud_fraction_per_decade": -0.07010647489834401,
+     "amount_term": 0.06241099319723355,
+     "per_cloud_term": 0.5869133166724588,
+     "split_remainder": -0.005044695093003093
+    }
+   },
+   "Jul2003_Dec2019": {
+    "n_months": 198,
+    "N": {
+     "D_fit": {
+      "eps": 0.0020705182590584183,
+      "delta": 0.14742986886634046,
+      "c_w": 0.10380182489243807,
+      "c_s": 0.08673253018609689,
+      "T_band": 0.24727978126928307,
+      "remainder": 0.05674542619074813,
+      "R2_uncentred": 0.045324384460769473,
+      "cos_sim_Pw_Ps": 0.2970054255169437,
+      "n_boxes": 648
+     },
+     "cloud_fraction_fit": {
+      "eps": 0.0005429279327126814,
+      "delta": 0.0643579655954412,
+      "c_w": 0.03835838645704378,
+      "c_s": 0.036882468509352694,
+      "T_band": 0.2517960512083416,
+      "remainder": 0.1765551962419451,
+      "R2_uncentred": 0.008176447596877745,
+      "cos_sim_Pw_Ps": 0.3088284030055474,
+      "n_boxes": 648
+     },
+     "T_band_D": 0.24727978126928316,
+     "T_band_cloud_fraction_per_decade": -0.2517960512083417,
+     "amount_term": 0.17205458794478,
+     "per_cloud_term": 0.19202130914164764,
+     "split_remainder": -0.1167961158171445
+    },
+    "S": {
+     "D_fit": {
+      "eps": 0.0052610772256877665,
+      "delta": 0.14033901920388847,
+      "c_w": 0.36000455386898317,
+      "c_s": 0.19137992854249133,
+      "T_band": 0.6387383526988455,
+      "remainder": 0.08735387028737099,
+      "R2_uncentred": 0.11190160121622483,
+      "cos_sim_Pw_Ps": 0.45672608546378557,
+      "n_boxes": 648
+     },
+     "cloud_fraction_fit": {
+      "eps": 0.004644414639383253,
+      "delta": -0.18781016538607498,
+      "c_w": 0.4016355361955216,
+      "c_s": -0.14248096940513447,
+      "T_band": 0.17246949345510407,
+      "remainder": -0.08668507333528308,
+      "R2_uncentred": 0.17945854849937115,
+      "cos_sim_Pw_Ps": 0.5043415190994787,
+      "n_boxes": 648
+     },
+     "T_band_D": 0.6387383526988456,
+     "T_band_cloud_fraction_per_decade": -0.17246949345510407,
+     "amount_term": 0.14474835644466164,
+     "per_cloud_term": 0.5121482858446079,
+     "split_remainder": -0.01815828959042398
+    }
+   },
+   "Jul2003_Jun2019": {
+    "n_months": 192,
+    "N": {
+     "D_fit": {
+      "eps": -0.00056904209384404,
+      "delta": 0.19248372568384395,
+      "c_w": -0.028607026101784217,
+      "c_s": 0.11081826767756697,
+      "T_band": 0.15778929830016392,
+      "remainder": 0.07557805672438117,
+      "R2_uncentred": 0.04936542216337969,
+      "cos_sim_Pw_Ps": 0.2931954626564379,
+      "n_boxes": 648
+     },
+     "cloud_fraction_fit": {
+      "eps": 0.0008376504526847227,
+      "delta": 0.07557614120728832,
+      "c_w": 0.05920035980927622,
+      "c_s": 0.04244098320895985,
+      "T_band": 0.3056299023787735,
+      "remainder": 0.20398855936053745,
+      "R2_uncentred": 0.011837368455814179,
+      "cos_sim_Pw_Ps": 0.30645428053128415,
+      "n_boxes": 648
+     },
+     "T_band_D": 0.15778929830016392,
+     "T_band_cloud_fraction_per_decade": -0.30562990237877363,
+     "amount_term": 0.210393570560055,
+     "per_cloud_term": 0.06729157043632619,
+     "split_remainder": -0.11989584269621728
+    },
+    "S": {
+     "D_fit": {
+      "eps": 0.004671958220885447,
+      "delta": 0.0899633555736077,
+      "c_w": 0.3190836165696525,
+      "c_s": 0.12253001236836021,
+      "T_band": 0.6074401656144209,
+      "remainder": 0.16582653667640823,
+      "R2_uncentred": 0.06728302053332469,
+      "cos_sim_Pw_Ps": 0.460415190335365,
+      "n_boxes": 648
+     },
+     "cloud_fraction_fit": {
+      "eps": 0.004307463944075309,
+      "delta": -0.22504181741123147,
+      "c_w": 0.37246535872841763,
+      "c_s": -0.17075124996461238,
+      "T_band": 0.17445547646446657,
+      "remainder": -0.02725863229933867,
+      "R2_uncentred": 0.1817004889588949,
+      "cos_sim_Pw_Ps": 0.5057362602751304,
+      "n_boxes": 648
+     },
+     "T_band_D": 0.6074401656144209,
+     "T_band_cloud_fraction_per_decade": -0.17445547646446655,
+     "amount_term": 0.14461843388664442,
+     "per_cloud_term": 0.4563107371583926,
+     "split_remainder": 0.006510994569383921
+    }
+   }
+  },
+  "check_status": true
+ },
+ "E": {
+  "stored_field": "outputs/g9/extra5.nc STORM_era5, 5 x 5 degree boxes, -60..60 only (to5 in g5_ccf_ensemble)",
+  "box_centres_with_data_in_30_70S": [
+   -57.5,
+   -52.5,
+   -47.5,
+   -42.5,
+   -37.5,
+   -32.5
+  ],
+  "box_centres_in_60_70S_not_stored": [
+   -62.5,
+   -67.5
+  ],
+  "domain_actually_used_deg_S": [
+   60.0,
+   30.0
+  ],
+  "cos_lat_weighted": {
+   "centroid_trend_deg_poleward_per_decade": 0.1645089029114961,
+   "ci95": 0.10025470151482536,
+   "mean_centroid_deg_poleward": 45.87535937414607
+  },
+  "unweighted": {
+   "centroid_trend_deg_poleward_per_decade": 0.1617067244351735,
+   "ci95": 0.10149703774661353,
+   "mean_centroid_deg_poleward": 47.02677513710381
+  },
+  "sum_over_boxes_v2_trend_per_decade": {
+   "slope": 4.320405875223947,
+   "ci95": 3.088889510246332,
+   "mean": 141.8320492638482
+  }
+ }
+}

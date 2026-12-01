@@ -1,0 +1,16 @@
+{
+ "observed_regional_trend": 0.7176828389310574,
+ "base_residual_mean": 0.9766368049036958,
+ "base_reconstructed_fraction": -0.3608195040003097,
+ "storm_residual_mean": 1.0097302697414787,
+ "reduction_fraction_mean": -0.035910310552099,
+ "reduction_abs_p10_p90": [
+  -0.06328478729322526,
+  -0.005135330197082278
+ ],
+ "storm_contribution_mean": -0.03331055426365284,
+ "cv_skill_base": 0.37308259821014117,
+ "cv_skill_change": -0.005656286100158027,
+ "verdict": "does not explain",
+ "flag_reduction_without_cv_gain": false
+}

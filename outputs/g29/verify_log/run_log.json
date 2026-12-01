@@ -1,0 +1,23 @@
+{
+ "utc": "2026-11-12T05:51:50Z",
+ "command": "scripts/g29_misr_bands.py verify",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "48dc521e8d6396028df31863c64b47b9d0b725d0",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/extract/misr_mal_spec",
+   "data/extract/misr_mal",
+   "data/raw/ceres_ebaf_ed4.2.1",
+   "outputs/g28/desert_sites.json"
+  ]
+ },
+ "stage": "verify"
+}

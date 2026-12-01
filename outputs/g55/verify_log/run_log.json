@@ -1,0 +1,21 @@
+{
+ "utc": "2026-11-18T05:48:32Z",
+ "command": "scripts/g55_modis_broadband.py verify",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "22c1105aa97273bc0297145fbcf189861703630d",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/extract/ssf_allfp_terra",
+   "data/extract/ssf_allfp_aqua"
+  ]
+ },
+ "stage": "verify"
+}

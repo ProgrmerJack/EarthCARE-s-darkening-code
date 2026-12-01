@@ -1,0 +1,22 @@
+{
+ "utc": "2026-10-30T18:25:25Z",
+ "command": "scripts/g4_stage1_power.py",
+ "python": "3.13.17",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "a7ecf17e65eccb802621372fc31b16f6cdc3fb87",
+ "git_dirty": true,
+ "inputs": {
+  "myd08": "data/extract/myd08_m3",
+  "fbct": "data/extract/fbct42_ta_4a",
+  "ebaf": "data/raw/ceres_ebaf_ed4.2.1",
+  "edgar": "data/raw/edgar_htap_v32_so2",
+  "g1g": "outputs/g1g",
+  "g1i": "outputs/g1i/aqua.json"
+ }
+}

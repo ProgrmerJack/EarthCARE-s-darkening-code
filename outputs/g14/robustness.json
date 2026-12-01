@@ -1,0 +1,171 @@
+{
+ "T14a_ebaf": {
+  "observed": 0.6376806839690713,
+  "primary_g6b": {
+   "n": 16,
+   "reconstructed_mean": 0.16813282195529894,
+   "fraction": 0.26366303101546307,
+   "fraction_min": 0.09083748113851856,
+   "fraction_max": 0.4307720806111768,
+   "spatial_r_recon_vs_obs": 0.6119025227176509
+  },
+  "sounders": {
+   "n": 16,
+   "reconstructed_mean": 0.4586298304458505,
+   "fraction": 0.7192154976237212,
+   "fraction_min": 0.4564465577136551,
+   "fraction_max": 0.9682238107387159,
+   "spatial_r_recon_vs_obs": 0.6220965692033547
+  },
+  "all_40": {
+   "n": 40,
+   "reconstructed_mean": 0.30156382995764747,
+   "fraction": 0.472907267757657,
+   "fraction_min": 0.09083748113851856,
+   "fraction_max": 0.9682238107387159,
+   "spatial_r_recon_vs_obs": 0.6243691235846838
+  },
+  "robust": true
+ },
+ "T14b_terra_aqua": {
+  "observed": 0.49159505215396954,
+  "primary_g6b": {
+   "n": 16,
+   "reconstructed_mean": 0.09245857432108691,
+   "fraction": 0.18807873251769122,
+   "fraction_min": -0.04568826360072015,
+   "fraction_max": 0.41526973872264034,
+   "spatial_r_recon_vs_obs": 0.637619110058042
+  },
+  "sounders": {
+   "n": 16,
+   "reconstructed_mean": 0.3787203435576323,
+   "fraction": 0.7703908774065845,
+   "fraction_min": 0.419630249575853,
+   "fraction_max": 1.092386110346769,
+   "spatial_r_recon_vs_obs": 0.6398960875539391
+  },
+  "all_40": {
+   "n": 40,
+   "reconstructed_mean": 0.2303666796502327,
+   "fraction": 0.46861065554028586,
+   "fraction_min": -0.04568826360072015,
+   "fraction_max": 1.092386110346769,
+   "spatial_r_recon_vs_obs": 0.6443562671622679
+  },
+  "robust": true
+ },
+ "T14c_out_of_sample": {
+  "low_cloud": {
+   "observed": 0.43966512137838804,
+   "primary_g6b": {
+    "n": 16,
+    "reconstructed_mean": -0.034795573015699646,
+    "fraction": -0.07914108107236828,
+    "fraction_min": -0.44599868733742254,
+    "fraction_max": 0.31888688956755973,
+    "spatial_r_recon_vs_obs": 0.6984973342624373
+   },
+   "sounders": {
+    "n": 16,
+    "reconstructed_mean": 0.19301036102980546,
+    "fraction": 0.43899402441726865,
+    "fraction_min": 0.14253342198232194,
+    "fraction_max": 0.7304834749891462,
+    "spatial_r_recon_vs_obs": 0.7254258133505709
+   },
+   "all_40": {
+    "n": 40,
+    "reconstructed_mean": 0.06547916889697698,
+    "fraction": 0.14892964147734564,
+    "fraction_min": -0.44599868733742254,
+    "fraction_max": 0.7304834749891462,
+    "spatial_r_recon_vs_obs": 0.7194292794838911
+   }
+  },
+  "all_cloud": {
+   "observed": 0.9670860041566874,
+   "primary_g6b": {
+    "n": 16,
+    "reconstructed_mean": 0.2192187880066442,
+    "fraction": 0.22667972348313123,
+    "fraction_min": -0.2364630322468406,
+    "fraction_max": 0.5395627487590573,
+    "spatial_r_recon_vs_obs": 0.6989769560167689
+   },
+   "sounders": {
+    "n": 16,
+    "reconstructed_mean": 0.4944314436711129,
+    "fraction": 0.5112590209619092,
+    "fraction_min": 0.1363040570784076,
+    "fraction_max": 0.7365764875689715,
+    "spatial_r_recon_vs_obs": 0.713078995658825
+   },
+   "all_40": {
+    "n": 40,
+    "reconstructed_mean": 0.33272692682921323,
+    "fraction": 0.3440510206942306,
+    "fraction_min": -0.2364630322468406,
+    "fraction_max": 0.7365764875689715,
+    "spatial_r_recon_vs_obs": 0.7134950467757646
+   }
+  },
+  "in_sample_reference": {
+   "low_cloud": {
+    "observed": 0.25842981322097847,
+    "primary_g6b": {
+     "n": 16,
+     "reconstructed_mean": 0.05145459286040585,
+     "fraction": 0.19910470939515015,
+     "fraction_min": 0.10787900083863584,
+     "fraction_max": 0.2600156720280425,
+     "spatial_r_recon_vs_obs": 0.6794827329733273
+    },
+    "sounders": {
+     "n": 16,
+     "reconstructed_mean": 0.2652900933259715,
+     "fraction": 1.0265460088350058,
+     "fraction_min": 0.7885556025562076,
+     "fraction_max": 1.2630336286069594,
+     "spatial_r_recon_vs_obs": 0.6999725394079249
+    },
+    "all_40": {
+     "n": 40,
+     "reconstructed_mean": 0.15548783718169226,
+     "fraction": 0.6016636983316531,
+     "fraction_min": 0.10787900083863584,
+     "fraction_max": 1.2630336286069594,
+     "spatial_r_recon_vs_obs": 0.7025387939100456
+    }
+   },
+   "all_cloud": {
+    "observed": 0.5405044746644517,
+    "primary_g6b": {
+     "n": 16,
+     "reconstructed_mean": 0.14816785878444466,
+     "fraction": 0.27412882913953324,
+     "fraction_min": 0.07208659145299753,
+     "fraction_max": 0.43413118464355116,
+     "spatial_r_recon_vs_obs": 0.623704588586358
+    },
+    "sounders": {
+     "n": 16,
+     "reconstructed_mean": 0.42906396886686304,
+     "fraction": 0.7938213076463954,
+     "fraction_min": 0.48884057792868696,
+     "fraction_max": 1.059288117019023,
+     "spatial_r_recon_vs_obs": 0.6269177085472091
+    },
+    "all_40": {
+     "n": 40,
+     "reconstructed_mean": 0.2770310730282829,
+     "fraction": 0.5125416828422472,
+     "fraction_min": 0.07208659145299753,
+     "fraction_max": 1.059288117019023,
+     "spatial_r_recon_vs_obs": 0.6327983137318853
+    }
+   }
+  },
+  "reading": "intermediate (values reported)"
+ }
+}

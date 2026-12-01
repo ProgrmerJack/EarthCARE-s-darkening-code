@@ -1,0 +1,21 @@
+{
+ "utc": "2026-11-24T03:30:39Z",
+ "command": "scripts/g72_amount_vs_incloud.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "746630d6e84755353f71bdd67e13d6c9a2aa4995",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g66/series",
+   "data/raw/ceres_ebaf_ed4.2.1/CERES_EBAF_Edition4.2.1_200003-202605.nc"
+  ]
+ },
+ "seed": 20261124
+}

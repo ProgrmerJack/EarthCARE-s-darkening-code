@@ -1,0 +1,15 @@
+{
+ "convention": "same",
+ "position": "toa",
+ "corr_ocean_both_reported": {
+  "same": 0.9745016836186902,
+  "flip": 0.9794666868672036
+ },
+ "definitional_test_median_fold_mismatch_deg": {
+  "scarab": 0.12006612187579435,
+  "aqua": 0.004832910656929812,
+  "terra": 0.003037767910647915
+ },
+ "definitional_test_passed": true,
+ "rule": "G51 correction item 1: convention fixed to 'same'; supported by the definitional test fold(RAA) = 180 - fold(VAA - solar azimuth) (median mismatch < 1 deg for each instrument); the correlations of both conventions are reported only"
+}

@@ -1,0 +1,109 @@
+{
+ "registration": "G100",
+ "verification": {
+  "v1_b0": -0.12126841590174257,
+  "v1_stored_g95": -0.12126841590174257,
+  "v1_pass": true,
+  "v2": {
+   "A": {
+    "min_ct": 0.0,
+    "ct_missing_or_zero_where_T_present": 0,
+    "ct_positive_where_T_missing": 0
+   },
+   "D": {
+    "min_ct": 0.0,
+    "ct_missing_or_zero_where_T_present": 0,
+    "ct_positive_where_T_missing": 0
+   }
+  },
+  "v2_pass": true
+ },
+ "network": {
+  "b0_trend_only": -0.12126841590174257,
+  "b0_same_months_as_full_fit": -0.12126841590174253,
+  "b_with_count": -0.11586752773301034,
+  "c_K_per_unit_ln_count": 0.3483523821925007,
+  "c_t": 9.066745476783158,
+  "c_p_surrogate": 0.0,
+  "L_lag1": 0.04132327062830298,
+  "share_explained": 0.04453664318587491,
+  "L_network_trend_per_decade": -0.015504094258634313,
+  "corr_D_L_detrended": 0.4981984928501877
+ },
+ "cross_station": {
+  "slope_K_per_dec_per_unit_ln_count_trend": -0.21785393669820394,
+  "ci95": [
+   -2.228379630665868,
+   1.8834471863374196
+  ],
+  "n_stations": 460,
+  "n_boxes": 338,
+  "station_ln_count_trend_mean": {
+   "mean": -0.015722354164109095,
+   "ci95": [
+    -0.01691412442319461,
+    -0.014492295987925128
+   ],
+   "n_boxes": 338,
+   "n_stations": 460
+  }
+ },
+ "terciles": {
+  "T1": {
+   "ln_count_trend_range": [
+    -0.049588317832976174,
+    -0.02083744915369584
+   ],
+   "D_airs": {
+    "mean": -0.12713234997458617,
+    "ci95": [
+     -0.16182375629911538,
+     -0.09554631174570927
+    ],
+    "n_boxes": 137,
+    "n_stations": 153
+   }
+  },
+  "T2": {
+   "ln_count_trend_range": [
+    -0.020812948615685285,
+    -0.013088418564708118
+   ],
+   "D_airs": {
+    "mean": -0.08643703259176456,
+    "ci95": [
+     -0.11410544276225597,
+     -0.057083342993009566
+    ],
+    "n_boxes": 130,
+    "n_stations": 154
+   }
+  },
+  "T3": {
+   "ln_count_trend_range": [
+    -0.013056396192940859,
+    0.03569033916775206
+   ],
+   "D_airs": {
+    "mean": -0.14848944425420535,
+    "ci95": [
+     -0.18689361230830148,
+     -0.11795537172340569
+    ],
+    "n_boxes": 127,
+    "n_stations": 153
+   }
+  }
+ },
+ "global_descriptive": {
+  "A_all_ln_count_trend_per_decade": -0.016657049175796385,
+  "A_ocean_ln_count_trend_per_decade": -0.016421842737818014,
+  "A_land_ln_count_trend_per_decade": -0.017329103993307535,
+  "D_all_ln_count_trend_per_decade": -0.016425625389640364,
+  "D_ocean_ln_count_trend_per_decade": -0.017756648762875464,
+  "D_land_ln_count_trend_per_decade": -0.012623298830261255,
+  "airs_A_only_minus_sonde_network_trend": -0.13402927932529238,
+  "airs_D_only_minus_sonde_network_trend": -0.10850759778375456
+ },
+ "decision": "Not retrieval yield"
+}

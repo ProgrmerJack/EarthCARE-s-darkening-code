@@ -1,0 +1,78 @@
+{
+ "observed_raw": 0.48687962704570553,
+ "primary_g6b": {
+  "reconstructed_mean": 0.186432859724556,
+  "fraction": 0.38291365949279027,
+  "fraction_min": 0.13194531116915212,
+  "fraction_max": 0.5676610463785198,
+  "per_K_hadcrut5": {
+   "observed": 1.9132965585532014,
+   "reconstructed": 0.732627386930568
+  }
+ },
+ "sounders": {
+  "reconstructed_mean": 0.4832948023802718,
+  "fraction": 0.9926371438312468,
+  "fraction_min": 0.6138177175530802,
+  "fraction_max": 1.3096389596949483,
+  "per_K_hadcrut5": {
+   "observed": 1.9132965585532014,
+   "reconstructed": 1.8992092311844035
+  }
+ },
+ "all_40": {
+  "reconstructed_mean": 0.32349558350132573,
+  "fraction": 0.6644262062560234,
+  "fraction_min": 0.13194531116915212,
+  "fraction_max": 1.3096389596949483,
+  "per_K_hadcrut5": {
+   "observed": 1.9132965585532014,
+   "reconstructed": 1.2712443738422092
+  }
+ },
+ "verdict": "mixed",
+ "posthoc_bands_primary": {
+  "NH": {
+   "observed": 0.5820788788988063,
+   "reconstructed_mean": 0.30543711422542424,
+   "reconstructed_min": 0.18964273171866486,
+   "reconstructed_max": 0.48700901236810706
+  },
+  "SH": {
+   "observed": 0.5435850740607046,
+   "reconstructed_mean": 0.12559498936142216,
+   "reconstructed_min": -0.07531617132626114,
+   "reconstructed_max": 0.3030635466719499
+  },
+  "20S-20N": {
+   "observed": 0.5127477777889231,
+   "reconstructed_mean": 0.520073925823255,
+   "reconstructed_min": 0.37481527394695724,
+   "reconstructed_max": 0.6405998057995393
+  },
+  "20-40S": {
+   "observed": 0.31998489438758976,
+   "reconstructed_mean": -0.10543998233989461,
+   "reconstructed_min": -0.5450935907908084,
+   "reconstructed_max": 0.32415778708243
+  },
+  "40-60S": {
+   "observed": 0.5110957983881269,
+   "reconstructed_mean": -0.21012458726272396,
+   "reconstructed_min": -0.42414924391631276,
+   "reconstructed_max": 0.023728547316968048
+  },
+  "20-40N": {
+   "observed": 0.8673685790432255,
+   "reconstructed_mean": 0.4410516411425125,
+   "reconstructed_min": 0.26844702575290247,
+   "reconstructed_max": 0.636798225378703
+  },
+  "40-60N": {
+   "observed": 0.684184645616495,
+   "reconstructed_mean": -0.1573933798035542,
+   "reconstructed_min": -0.39017134185427876,
+   "reconstructed_max": 0.0030929568267312507
+  }
+ }
+}

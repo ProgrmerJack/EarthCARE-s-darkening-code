@@ -1,0 +1,20 @@
+{
+ "utc": "2026-11-24T12:19:10Z",
+ "command": "scripts/g82_feedback_link.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "00ed44c67b680726590d4436872d5843b2ab7382",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g23/perfect_model.json",
+   "data/raw/zelinka_ecs/cmip56_forcing_feedback_ecs.json"
+  ]
+ }
+}

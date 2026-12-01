@@ -1,0 +1,70 @@
+{
+ "40-60S": {
+  "ciO": 0.35467203497343713,
+  "R_clr_minus_R_all": -68.7872751357632,
+  "envelopes": {
+   "desert_G43": {
+    "A_central": 0.46139132880523964,
+    "ciA": 0.20153889735726124,
+    "halfwidth_r_prime": 0.4079340382220877,
+    "halfwidth_r_prime_worst_case_O_only": 0.35467203497343713
+   },
+   "scarab_aqua": {
+    "A_central": 0.5158067834412479,
+    "ciA": 0.24991003110204477,
+    "halfwidth_r_prime": 0.43387472389806714,
+    "halfwidth_r_prime_worst_case_O_only": 0.35467203497343713
+   },
+   "scarab_terra_aqua": {
+    "A_central": 0.2710961979910429,
+    "ciA": 0.29660668473827906,
+    "halfwidth_r_prime": 0.4623502761150164,
+    "halfwidth_r_prime_worst_case_O_only": 0.35467203497343713
+   },
+   "sun_angle": {
+    "A_central": -0.008624616109234685,
+    "ciA": 0.303602275782081,
+    "halfwidth_r_prime": 0.46686892620119597,
+    "halfwidth_r_prime_worst_case_O_only": 0.35467203497343713
+   }
+  },
+  "central_r_prime_range_if_A_were_zero": [
+   0.8951503486299065,
+   1.284249836451179
+  ]
+ },
+ "40-60N": {
+  "ciO": 0.4886107506207974,
+  "R_clr_minus_R_all": -67.68117352621942,
+  "envelopes": {
+   "desert_G43": {
+    "A_central": 0.45397214131142244,
+    "ciA": 0.19829814536770257,
+    "halfwidth_r_prime": 0.527316432589095,
+    "halfwidth_r_prime_worst_case_O_only": 0.4886107506207974
+   },
+   "scarab_aqua": {
+    "A_central": 0.5075125936764706,
+    "ciA": 0.24589146971699888,
+    "halfwidth_r_prime": 0.5469945890973739,
+    "halfwidth_r_prime_worst_case_O_only": 0.4886107506207974
+   },
+   "scarab_terra_aqua": {
+    "A_central": 0.266736962357021,
+    "ciA": 0.2918372396520631,
+    "halfwidth_r_prime": 0.5691304244810277,
+    "halfwidth_r_prime_worst_case_O_only": 0.4886107506207974
+   },
+   "sun_angle": {
+    "A_central": -0.008485932003180282,
+    "ciA": 0.2987203413655639,
+    "halfwidth_r_prime": 0.5726904119747231,
+    "halfwidth_r_prime_worst_case_O_only": 0.4886107506207974
+   }
+  },
+  "central_r_prime_range_if_A_were_zero": [
+   1.1737321293804353,
+   1.5515845170908371
+  ]
+ }
+}

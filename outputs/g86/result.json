@@ -1,0 +1,196 @@
+{
+ "stations": {
+  "COC": {
+   "code": "COC",
+   "kind": "ocean",
+   "used": true,
+   "n_months": 132,
+   "years": [
+    2006,
+    2019
+   ],
+   "beta": 0.7639881553864405,
+   "Rbar": 85.88402557373047,
+   "gamma_pct": -0.714475716108341,
+   "gamma_h_pct": 8.527970149573845,
+   "span_years": 13.0,
+   "v1_bsrn_over_ebafsfc": 0.9706358641463152
+  },
+  "MNM": {
+   "code": "MNM",
+   "kind": "ocean",
+   "used": true,
+   "n_months": 177,
+   "years": [
+    2010,
+    2024
+   ],
+   "beta": 0.8031954098592806,
+   "Rbar": 78.33909606933594,
+   "gamma_pct": -4.286552805986535,
+   "gamma_h_pct": 3.833328222391467,
+   "span_years": 14.0,
+   "v1_bsrn_over_ebafsfc": 0.9890774322285033
+  },
+  "ISH": {
+   "code": "ISH",
+   "kind": "ocean",
+   "used": true,
+   "n_months": 176,
+   "years": [
+    2010,
+    2024
+   ],
+   "beta": 0.8403206546926117,
+   "Rbar": 116.072509765625,
+   "gamma_pct": -1.259804216382816,
+   "gamma_h_pct": 3.070650326316398,
+   "span_years": 14.0,
+   "v1_bsrn_over_ebafsfc": 0.9885753713405407
+  },
+  "KWA": {
+   "code": "KWA",
+   "kind": "ocean",
+   "used": true,
+   "n_months": 151,
+   "years": [
+    2003,
+    2017
+   ],
+   "beta": 0.25793286958467665,
+   "Rbar": 93.1412582397461,
+   "gamma_pct": -4.696319635316761,
+   "gamma_h_pct": 8.313324617429469,
+   "span_years": 14.0,
+   "v1_bsrn_over_ebafsfc": 0.9391127527622345
+  },
+  "LAU": {
+   "code": "LAU",
+   "kind": "land",
+   "used": true,
+   "n_months": 255,
+   "years": [
+    2003,
+    2024
+   ],
+   "beta": 0.5444297459011386,
+   "Rbar": 113.28964233398438,
+   "gamma_pct": -1.4412920727621965,
+   "gamma_h_pct": 1.9380844949401086,
+   "span_years": 21.0,
+   "v1_bsrn_over_ebafsfc": 1.0645308998000096
+  },
+  "TAM": {
+   "code": "TAM",
+   "kind": "land",
+   "used": true,
+   "n_months": 263,
+   "years": [
+    2003,
+    2024
+   ],
+   "beta": 0.27519346616755985,
+   "Rbar": 112.28749084472656,
+   "gamma_pct": -0.43201044727250615,
+   "gamma_h_pct": 1.4681830623294345,
+   "span_years": 21.0,
+   "v1_bsrn_over_ebafsfc": 1.0030522729234446
+  },
+  "DRA": {
+   "code": "DRA",
+   "kind": "land",
+   "n_months": 94,
+   "used": false
+  },
+  "BON": {
+   "code": "BON",
+   "kind": "land",
+   "used": true,
+   "n_months": 130,
+   "years": [
+    2009,
+    2022
+   ],
+   "beta": 0.3552161168116091,
+   "Rbar": 116.93753051757812,
+   "gamma_pct": -5.108561284516751,
+   "gamma_h_pct": 9.981636120139962,
+   "span_years": 13.0,
+   "v1_bsrn_over_ebafsfc": 1.0484093988965086
+  },
+  "LIN": {
+   "code": "LIN",
+   "kind": "land",
+   "used": true,
+   "n_months": 249,
+   "years": [
+    2003,
+    2023
+   ],
+   "beta": 0.7417011717347772,
+   "Rbar": 100.6341781616211,
+   "gamma_pct": 0.7150335345689317,
+   "gamma_h_pct": 1.6259644329627283,
+   "span_years": 20.0,
+   "v1_bsrn_over_ebafsfc": 1.0787849246505992
+  },
+  "FPE": {
+   "code": "FPE",
+   "kind": "land",
+   "used": true,
+   "n_months": 131,
+   "years": [
+    2009,
+    2022
+   ],
+   "beta": 0.326456970919039,
+   "Rbar": 101.5932846069336,
+   "gamma_pct": -5.162747531410213,
+   "gamma_h_pct": 12.993983217059617,
+   "span_years": 13.0,
+   "v1_bsrn_over_ebafsfc": 1.0083799861252571
+  }
+ },
+ "verification": {
+  "v1_site_level": {
+   "values": {
+    "COC": 0.9706358641463152,
+    "MNM": 0.9890774322285033,
+    "ISH": 0.9885753713405407,
+    "KWA": 0.9391127527622345,
+    "LAU": 1.0645308998000096,
+    "TAM": 1.0030522729234446,
+    "BON": 1.0484093988965086,
+    "LIN": 1.0787849246505992,
+    "FPE": 1.0083799861252571
+   },
+   "pass": true
+  },
+  "v2_beta_range": {
+   "values": {
+    "COC": 0.7639881553864405,
+    "MNM": 0.8031954098592806,
+    "ISH": 0.8403206546926117,
+    "KWA": 0.25793286958467665,
+    "LAU": 0.5444297459011386,
+    "TAM": 0.27519346616755985,
+    "BON": 0.3552161168116091,
+    "LIN": 0.7417011717347772,
+    "FPE": 0.326456970919039
+   },
+   "pass": true
+  },
+  "v3_injection": {
+   "recovered_shift_pct": -0.9994512471976511,
+   "pass": true
+  }
+ },
+ "power": {
+  "projected_halfwidth_pct": {
+   "ocean": 9.015902755543106,
+   "all": 0.8553987908874608
+  },
+  "gate": 0.46,
+  "primary_pool": null
+ }
+}

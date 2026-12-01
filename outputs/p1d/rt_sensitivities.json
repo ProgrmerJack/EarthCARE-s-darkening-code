@@ -1,0 +1,325 @@
+{
+ "grid": [
+  {
+   "profile": "manabe",
+   "tau": 2,
+   "mu": 0.3,
+   "R0_frac": 0.3453564642038784,
+   "dR_dre_frac_per_um": -0.0005127788643223614,
+   "dR_dre_naive_frac_per_um": -0.0015210926996525622,
+   "dR_dWV7pct_frac": -0.0004091842293087139,
+   "lwp_ratio_re": 1.0095204308050274
+  },
+  {
+   "profile": "manabe",
+   "tau": 2,
+   "mu": 0.5,
+   "R0_frac": 0.2618073374506023,
+   "dR_dre_frac_per_um": -0.00043168634571333494,
+   "dR_dre_naive_frac_per_um": -0.0014494077207077118,
+   "dR_dWV7pct_frac": -0.0002720100758456804,
+   "lwp_ratio_re": 1.0095193212770726
+  },
+  {
+   "profile": "manabe",
+   "tau": 2,
+   "mu": 0.7,
+   "R0_frac": 0.20176176122235168,
+   "dR_dre_frac_per_um": -0.00033969560320476174,
+   "dR_dre_naive_frac_per_um": -0.0012063789982299897,
+   "dR_dWV7pct_frac": -0.00018703146190514629,
+   "lwp_ratio_re": 1.0096655986081766
+  },
+  {
+   "profile": "manabe",
+   "tau": 2,
+   "mu": 0.9,
+   "R0_frac": 0.15869520147977778,
+   "dR_dre_frac_per_um": -0.0002598748462012821,
+   "dR_dre_naive_frac_per_um": -0.0009596105860469477,
+   "dR_dWV7pct_frac": -0.0001264969504996197,
+   "lwp_ratio_re": 1.0099289092537653
+  },
+  {
+   "profile": "manabe",
+   "tau": 5,
+   "mu": 0.3,
+   "R0_frac": 0.4443058382335806,
+   "dR_dre_frac_per_um": -0.0007625458684504587,
+   "dR_dre_naive_frac_per_um": -0.0018187045853126286,
+   "dR_dWV7pct_frac": -0.0005654900313418917,
+   "lwp_ratio_re": 1.009660339483535
+  },
+  {
+   "profile": "manabe",
+   "tau": 5,
+   "mu": 0.5,
+   "R0_frac": 0.3775110390303505,
+   "dR_dre_frac_per_um": -0.000750357536197566,
+   "dR_dre_naive_frac_per_um": -0.002081417133487188,
+   "dR_dWV7pct_frac": -0.00043106525794422295,
+   "lwp_ratio_re": 1.0096293276520583
+  },
+  {
+   "profile": "manabe",
+   "tau": 5,
+   "mu": 0.7,
+   "R0_frac": 0.31290297151021224,
+   "dR_dre_frac_per_um": -0.0006901520191013218,
+   "dR_dre_naive_frac_per_um": -0.002121866229164734,
+   "dR_dWV7pct_frac": -0.00032688403091449763,
+   "lwp_ratio_re": 1.0096709515949231
+  },
+  {
+   "profile": "manabe",
+   "tau": 5,
+   "mu": 0.9,
+   "R0_frac": 0.2571744603283236,
+   "dR_dre_frac_per_um": -0.0006205715107586629,
+   "dR_dre_naive_frac_per_um": -0.0020192491858438996,
+   "dR_dWV7pct_frac": -0.00026320380225819406,
+   "lwp_ratio_re": 1.0097294728151067
+  },
+  {
+   "profile": "manabe",
+   "tau": 10,
+   "mu": 0.3,
+   "R0_frac": 0.5238669865083027,
+   "dR_dre_frac_per_um": -0.0010312020444422049,
+   "dR_dre_naive_frac_per_um": -0.0021298163413239492,
+   "dR_dWV7pct_frac": -0.0007292717449585597,
+   "lwp_ratio_re": 1.009608139102505
+  },
+  {
+   "profile": "manabe",
+   "tau": 10,
+   "mu": 0.5,
+   "R0_frac": 0.47740534655438555,
+   "dR_dre_frac_per_um": -0.0010798873824840432,
+   "dR_dre_naive_frac_per_um": -0.002441033075092759,
+   "dR_dWV7pct_frac": -0.0005995398024276819,
+   "lwp_ratio_re": 1.0095909637965619
+  },
+  {
+   "profile": "manabe",
+   "tau": 10,
+   "mu": 0.7,
+   "R0_frac": 0.42590049983436995,
+   "dR_dre_frac_per_um": -0.001075253225293266,
+   "dR_dre_naive_frac_per_um": -0.002666219490714106,
+   "dR_dWV7pct_frac": -0.0005096470526444402,
+   "lwp_ratio_re": 1.0095840726239775
+  },
+  {
+   "profile": "manabe",
+   "tau": 10,
+   "mu": 0.9,
+   "R0_frac": 0.37501913332741804,
+   "dR_dre_frac_per_um": -0.0010406041840316665,
+   "dR_dre_naive_frac_per_um": -0.0027901937001029373,
+   "dR_dWV7pct_frac": -0.0004610812304128549,
+   "lwp_ratio_re": 1.009596548230448
+  },
+  {
+   "profile": "manabe",
+   "tau": 20,
+   "mu": 0.3,
+   "R0_frac": 0.6010061024072202,
+   "dR_dre_frac_per_um": -0.001295000816457368,
+   "dR_dre_naive_frac_per_um": -0.0022922081813562586,
+   "dR_dWV7pct_frac": -0.0007584237606985996,
+   "lwp_ratio_re": 1.0097886143548493
+  },
+  {
+   "profile": "manabe",
+   "tau": 20,
+   "mu": 0.5,
+   "R0_frac": 0.5725266055159531,
+   "dR_dre_frac_per_um": -0.0014079121673695085,
+   "dR_dre_naive_frac_per_um": -0.002633408033539474,
+   "dR_dWV7pct_frac": -0.0006807408384102359,
+   "lwp_ratio_re": 1.0097735681073698
+  },
+  {
+   "profile": "manabe",
+   "tau": 20,
+   "mu": 0.7,
+   "R0_frac": 0.5380194670884176,
+   "dR_dre_frac_per_um": -0.0014625836007083949,
+   "dR_dre_naive_frac_per_um": -0.002909319701844142,
+   "dR_dWV7pct_frac": -0.0005577741978931535,
+   "lwp_ratio_re": 1.0097582456705714
+  },
+  {
+   "profile": "manabe",
+   "tau": 20,
+   "mu": 0.9,
+   "R0_frac": 0.5017045701912661,
+   "dR_dre_frac_per_um": -0.0014817302062173764,
+   "dR_dre_naive_frac_per_um": -0.0031415670719155864,
+   "dR_dWV7pct_frac": -0.00048329289626380793,
+   "lwp_ratio_re": 1.00974627584746
+  },
+  {
+   "profile": "dry0.6",
+   "tau": 2,
+   "mu": 0.3,
+   "R0_frac": 0.3511351849563188,
+   "dR_dre_frac_per_um": -0.0005481310421952022,
+   "dR_dre_naive_frac_per_um": -0.0015750394919419053,
+   "dR_dWV7pct_frac": -0.0004103443238839749,
+   "lwp_ratio_re": 1.0094514122541862
+  },
+  {
+   "profile": "dry0.6",
+   "tau": 2,
+   "mu": 0.5,
+   "R0_frac": 0.2658301923379464,
+   "dR_dre_frac_per_um": -0.00044850885035948007,
+   "dR_dre_naive_frac_per_um": -0.0014945605796725554,
+   "dR_dWV7pct_frac": -0.0002721937995565103,
+   "lwp_ratio_re": 1.009590431463016
+  },
+  {
+   "profile": "dry0.6",
+   "tau": 2,
+   "mu": 0.7,
+   "R0_frac": 0.20470529011065927,
+   "dR_dre_frac_per_um": -0.00035400595136160257,
+   "dR_dre_naive_frac_per_um": -0.0012439570412268368,
+   "dR_dWV7pct_frac": -0.0001848118459242259,
+   "lwp_ratio_re": 1.0096891553165595
+  },
+  {
+   "profile": "dry0.6",
+   "tau": 2,
+   "mu": 0.9,
+   "R0_frac": 0.16092727675401025,
+   "dR_dre_frac_per_um": -0.00026595296214216517,
+   "dR_dre_naive_frac_per_um": -0.000993436613262432,
+   "dR_dWV7pct_frac": -0.0001202648026287647,
+   "lwp_ratio_re": 1.0101199430520946
+  },
+  {
+   "profile": "dry0.6",
+   "tau": 5,
+   "mu": 0.3,
+   "R0_frac": 0.45189270548721716,
+   "dR_dre_frac_per_um": -0.0008180873898537231,
+   "dR_dre_naive_frac_per_um": -0.0018883780141189987,
+   "dR_dWV7pct_frac": -0.0005725997994053091,
+   "lwp_ratio_re": 1.0096632916743944
+  },
+  {
+   "profile": "dry0.6",
+   "tau": 5,
+   "mu": 0.5,
+   "R0_frac": 0.3835201888331876,
+   "dR_dre_frac_per_um": -0.0008043158999146029,
+   "dR_dre_naive_frac_per_um": -0.0021541153195401034,
+   "dR_dWV7pct_frac": -0.0004363893351836477,
+   "lwp_ratio_re": 1.0096445543169066
+  },
+  {
+   "profile": "dry0.6",
+   "tau": 5,
+   "mu": 0.7,
+   "R0_frac": 0.3176817788223266,
+   "dR_dre_frac_per_um": -0.0007418915174773203,
+   "dR_dre_naive_frac_per_um": -0.002191351647643267,
+   "dR_dWV7pct_frac": -0.0003356015010241755,
+   "lwp_ratio_re": 1.009690028307497
+  },
+  {
+   "profile": "dry0.6",
+   "tau": 5,
+   "mu": 0.9,
+   "R0_frac": 0.26098905655986787,
+   "dR_dre_frac_per_um": -0.0006639021994751808,
+   "dR_dre_naive_frac_per_um": -0.002085557154672815,
+   "dR_dWV7pct_frac": -0.0002528571155756952,
+   "lwp_ratio_re": 1.009784596286912
+  },
+  {
+   "profile": "dry0.6",
+   "tau": 10,
+   "mu": 0.3,
+   "R0_frac": 0.5327511229567427,
+   "dR_dre_frac_per_um": -0.0010862280278410115,
+   "dR_dre_naive_frac_per_um": -0.002291747716999751,
+   "dR_dWV7pct_frac": -0.0007152142829417974,
+   "lwp_ratio_re": 1.0097151430777493
+  },
+  {
+   "profile": "dry0.6",
+   "tau": 10,
+   "mu": 0.5,
+   "R0_frac": 0.484944886181494,
+   "dR_dre_frac_per_um": -0.001134164163258043,
+   "dR_dre_naive_frac_per_um": -0.0026235596510486335,
+   "dR_dWV7pct_frac": -0.0005891907728984886,
+   "lwp_ratio_re": 1.0096929955632628
+  },
+  {
+   "profile": "dry0.6",
+   "tau": 10,
+   "mu": 0.7,
+   "R0_frac": 0.4323664345974167,
+   "dR_dre_frac_per_um": -0.001127722817313681,
+   "dR_dre_naive_frac_per_um": -0.002867893596049732,
+   "dR_dWV7pct_frac": -0.0004814248589041755,
+   "lwp_ratio_re": 1.0096843492289005
+  },
+  {
+   "profile": "dry0.6",
+   "tau": 10,
+   "mu": 0.9,
+   "R0_frac": 0.38056607596687086,
+   "dR_dre_frac_per_um": -0.0010914740930945911,
+   "dR_dre_naive_frac_per_um": -0.003008752367156527,
+   "dR_dWV7pct_frac": -0.00039391821369997703,
+   "lwp_ratio_re": 1.0096927644249905
+  },
+  {
+   "profile": "dry0.6",
+   "tau": 20,
+   "mu": 0.3,
+   "R0_frac": 0.6109987821916015,
+   "dR_dre_frac_per_um": -0.0013690692207139097,
+   "dR_dre_naive_frac_per_um": -0.002366545504158442,
+   "dR_dWV7pct_frac": -0.0007667813229768268,
+   "lwp_ratio_re": 1.009911438228678
+  },
+  {
+   "profile": "dry0.6",
+   "tau": 20,
+   "mu": 0.5,
+   "R0_frac": 0.5813273979072995,
+   "dR_dre_frac_per_um": -0.0014849762932147453,
+   "dR_dre_naive_frac_per_um": -0.002709370825795632,
+   "dR_dWV7pct_frac": -0.0006529571297022272,
+   "lwp_ratio_re": 1.009893371192291
+  },
+  {
+   "profile": "dry0.6",
+   "tau": 20,
+   "mu": 0.7,
+   "R0_frac": 0.5459224843319469,
+   "dR_dre_frac_per_um": -0.0015411739798759888,
+   "dR_dre_naive_frac_per_um": -0.0029858601960825325,
+   "dR_dWV7pct_frac": -0.0005594482687292945,
+   "lwp_ratio_re": 1.0098756303343102
+  },
+  {
+   "profile": "dry0.6",
+   "tau": 20,
+   "mu": 0.9,
+   "R0_frac": 0.5088508379413257,
+   "dR_dre_frac_per_um": -0.001560716550898113,
+   "dR_dre_naive_frac_per_um": -0.003217677734719288,
+   "dR_dWV7pct_frac": -0.0005367075316263263,
+   "lwp_ratio_re": 1.009862014697098
+  }
+ ],
+ "notes": "P1-D (pre-specified 2026-10-29): radiative-transfer sensitivities of low-cloud reflected SW at FIXED RETRIEVED tau.\n\nRun with the RRTMG environment: .tools/rtenv/bin/python scripts/p1d_rt_sensitivities.py\n(conda-forge climlab 0.9.2 + climlab-rrtmg; environment in the setup notes).\n\nSatellite optical depth is retrieved from visible reflectance, so \"fixed tau\" is emulated as fixed reflected flux in\nRRTMG band 8 (12850-16000 cm-1, 0.625-0.778 um; isolated with isolvar=3/bndsolvar). For each perturbation, cloud\nLWP is re-solved (bisection) so band-8 reflected flux matches the reference, and the broadband change is recorded.\nGrid: tau_ref in {2, 5, 10, 20}; cos(SZA) in {0.3, 0.5, 0.7, 0.9}; liquid cloud 850-900 hPa; ocean albedo 0.06;\nManabe RH profile (climlab default) and a drier variant (q x 0.6). Reference r_e = 13.8 um (FBCT low-cloud mean).\nPerturbations: r_e + 1 um; water vapour above the cloud (p < 850 hPa) x 1.07 (~ +1 K Clausius-Clapeyron).\nOzone: analytic profile (climlab's default ozone file host is unreachable); sensitivity to ozone checked separately.\nOutput: outputs/p1d/rt_sensitivities.json (fractions of TOA insolation per unit perturbation).\n"
+}

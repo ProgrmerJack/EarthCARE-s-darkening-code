@@ -1,0 +1,24 @@
+{
+ "utc": "2026-11-12T06:08:22Z",
+ "command": "scripts/g31_dcc_absolute.py run",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "81a1594b60f49741a278682997905723d6cf22cc",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/extract/misr_tc",
+   "data/extract/ssf_terra",
+   "data/extract/ssf_terra_clr"
+  ]
+ },
+ "seed": 20261029,
+ "n_boot": 1000,
+ "stage": "run"
+}

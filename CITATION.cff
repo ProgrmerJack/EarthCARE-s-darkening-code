@@ -1,0 +1,40 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it as below, together with the data archive and, once published, the paper."
+type: software
+title: "Code for 'Hidden record drifts behind the darkening constraint on climate sensitivity'"
+authors:
+  - family-names: Ashuraliyev
+    given-names: Abduxoliq
+    affiliation: "Independent researcher, Tashkent, Uzbekistan"
+    orcid: "https://orcid.org/0009-0003-5482-5526"
+license: MIT
+repository-code: "https://github.com/ProgrmerJack/EarthCARE-s-darkening-code"
+keywords:
+  - Earth energy imbalance
+  - cloud feedback
+  - climate sensitivity
+  - CERES
+  - radiosondes
+references:
+  - type: data
+    title: "Hidden record drifts behind the darkening constraint on climate sensitivity: data archive"
+    authors:
+      - family-names: Ashuraliyev
+        given-names: Abduxoliq
+        affiliation: "Independent researcher, Tashkent, Uzbekistan"
+        orcid: "https://orcid.org/0009-0003-5482-5526"
+    doi: 10.5281/zenodo.24645643
+    license: CC-BY-4.0
+    publisher:
+      name: Zenodo
+  - type: data
+    title: "Hidden record drifts behind the darkening constraint on climate sensitivity: JRA-3Q reanalysis extracts"
+    authors:
+      - family-names: Ashuraliyev
+        given-names: Abduxoliq
+        affiliation: "Independent researcher, Tashkent, Uzbekistan"
+        orcid: "https://orcid.org/0009-0003-5482-5526"
+    doi: 10.5281/zenodo.24645074
+    license: CC-BY-NC-SA-4.0
+    publisher:
+      name: Zenodo

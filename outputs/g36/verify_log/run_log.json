@@ -1,0 +1,541 @@
+{
+ "utc": "2026-11-12T20:23:02Z",
+ "command": "scripts/g36_lidar_step.py verify",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "62608b09b8d7f2aa575ec4896a15df86c778eae6",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/extract/calipso_occ2_n",
+   "data/extract/calipso_occ2_d",
+   "data/extract/calipso_occ_n",
+   "data/extract/calipso_occ_d",
+   "data/raw/ceres_ebaf_ed4.2.1"
+  ]
+ },
+ "stage": "verify",
+ "granule_fields": {
+  "Altitude_Midpoint": {
+   "dims": [
+    "altitude"
+   ],
+   "shape": [
+    344
+   ],
+   "units": "km",
+   "fill": -9999.0,
+   "comment": "Altitude (AMSL) at the grid cell midpoint."
+  },
+  "Cloud_Accepted_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of cloud samples passed the quality control filters in the latitude/longitude/latitude grid cell."
+  },
+  "Cloud_Free_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of cloud free samples in the latitude/longitude/altitude grid cell. It includes clear sky or aerosol features."
+  },
+  "Cloud_Rejected_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of cloud samples failed to pass the quality control filters in the latitude/longitude/latitude grid cell."
+  },
+  "Cloud_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of cloud samples in the latitude/longitude/altitude grid cell."
+  },
+  "DEM_Surface_Elevation_Maximum": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "km",
+   "fill": -9999.0,
+   "comment": "Maximum surface elevation (AMSL) of all columns reported in the latitude/longitude grid cell; obtained from the CloudSat science team digitial elevation model (DEM)."
+  },
+  "DEM_Surface_Elevation_Median": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "km",
+   "fill": -9999.0,
+   "comment": "Median surface elevation (AMSL) of all columns reported in the latitude/longitude grid cell; obtained from the CloudSat science team digitial elevation model (DEM)."
+  },
+  "DEM_Surface_Elevation_Minimum": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "km",
+   "fill": -9999.0,
+   "comment": "Minimum surface elevation (AMSL) of all columns reported in the latitude/longitude grid cell; obtained from the CloudSat science team digitial elevation model (DEM)."
+  },
+  "Days_Of_Month_Observed": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "NoUnits",
+   "fill": 0,
+   "comment": "The days of month observed flags are bit-mapped 32-bit unsigned ints indicating which calendar days of the month CALIPSO made observations within a latitude/longitude grid cell. Bits are set to true w"
+  },
+  "Ice_Cloud_Opaque_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of opaque ice cloud samples in the latitude/longitude/altitude grid cell."
+  },
+  "Ice_Cloud_Optical_Depth_Histogram": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude",
+    "optical_depth_scale"
+   ],
+   "shape": [
+    85,
+    144,
+    344,
+    7
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Histogram of ice clouds samples binned by the layer optical depth (OD) in the latitude/longitude/latitude grid cell. It describes numbers of ice clouds at a specific OD range at a specific spatial gri"
+  },
+  "Ice_Cloud_Transparent_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of transparent ice cloud samples in the latitude/longitude/altitude grid cell."
+  },
+  "Land_Surface_Samples": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of 5 km horizontal resolution columns having surface type classified as land at the lidar footprint within the latitude/longitude grid cell; obtained by the International Geosphere/Biosphere Pr"
+  },
+  "Latitude_Midpoint": {
+   "dims": [
+    "latitude"
+   ],
+   "shape": [
+    85
+   ],
+   "units": "degrees_north",
+   "fill": -9999.0,
+   "comment": "Latitude at the grid cell midpoint."
+  },
+  "Lidar_Surface_Subsurface_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of lidar-detected surface or subsurface samples in the latitude/longitude/altitude grid cell. If a lidar surface is detected the subsurface goes down to the lower vertical range which is around"
+  },
+  "Longitude_Midpoint": {
+   "dims": [
+    "longitude"
+   ],
+   "shape": [
+    144
+   ],
+   "units": "degrees_east",
+   "fill": -9999.0,
+   "comment": "Longitude at the grid cell midpoint."
+  },
+  "Number_Of_333m_Profiles_Evaluated": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "NoUnits",
+   "fill": 0,
+   "comment": "Number of 333 m horizontal resolution columns evaluated."
+  },
+  "Number_Of_333m_Profiles_Excluded": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "NoUnits",
+   "fill": 0,
+   "comment": "Number of 333 m horizontal resolution columns excluded."
+  },
+  "Pressure_Mean": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "hPa",
+   "fill": -9999.0,
+   "comment": "Mean of all pressures reported within the latitude/longitude/altitude grid cell; derived from the MERRA-2 data product."
+  },
+  "Pressure_Standard_Deviation": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "hPa",
+   "fill": -9999.0,
+   "comment": "Standard deviation of all pressures reported within the latitude/longitude/altitude grid cell; derived from the MERRA-2 data product."
+  },
+  "Relative_Humidity_Mean": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999.0,
+   "comment": "Mean of all relative humidities reported within the latitude/longitude/altitude grid cell; derived from the MERRA-2 data product."
+  },
+  "Relative_Humidity_Standard_Deviation": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999.0,
+   "comment": "Standard deviation of all relative humidities reported within the latitude/longitude/altitude grid cell; derived from the MERRA-2 data product."
+  },
+  "Snow_Ice_Surface_Maximum": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "%",
+   "fill": -9999.0,
+   "comment": "Maximum of snow/sea ice coverage reported within the latitude/longitude grid cell; derived from U.S. Air Force Weather Agency (AFWA) and CERES. Snow and Permanent ice-covered regions are considered as"
+  },
+  "Snow_Ice_Surface_Mean": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "%",
+   "fill": -9999.0,
+   "comment": "Mean of snow/sea ice coverage reported within the latitude/longitude grid cell; derived from U.S. Air Force Weather Agency (AFWA) and CERES. Snow and Permanent ice-covered regions are considered as 10"
+  },
+  "Snow_Ice_Surface_Median": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "%",
+   "fill": -9999.0,
+   "comment": "Median of snow/sea ice coverage reported within the latitude/longitude grid cell; derived from U.S. Air Force Weather Agency (AFWA) and CERES. Snow and Permanent ice-covered regions are considered as "
+  },
+  "Snow_Ice_Surface_Minimum": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "%",
+   "fill": -9999.0,
+   "comment": "Minimum of snow/sea ice coverage reported within the latitude/longitude grid cell; derived from U.S. Air Force Weather Agency (AFWA) and CERES. Snow and Permanent ice-covered regions are considered as"
+  },
+  "Snow_Ice_Surface_Standard_Deviation": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "%",
+   "fill": -9999.0,
+   "comment": "Standard deviation of snow/sea ice coverage reported within the latitude/longitude grid cell; derived from U.S. Air Force Weather Agency (AFWA) and CERES. Snow and Permanent ice-covered regions are co"
+  },
+  "Temperature_Mean": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "degC",
+   "fill": -9999.0,
+   "comment": "Mean of all temperatures reported within the latitude/longitude/altitude grid cell; derived from the MERRA-2 data product."
+  },
+  "Temperature_Standard_Deviation": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "degC",
+   "fill": -9999.0,
+   "comment": "Standard deviation of all temperatures reported within the latitude/longitude/altitude grid cell; derived from the MERRA-2 data product."
+  },
+  "Totally_Attenuated_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of totally attenuated samples in the latitude/longitude/altitude grid cell. If a lidar surface is not detected due to optically thick clouds the region between the base of the bottom cloud laye"
+  },
+  "Tropopause_Height_Mean": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "km",
+   "fill": -9999.0,
+   "comment": "Mean of all tropopause heights reported within the latitude/longitude/altitude grid cell; derived from the MERRA-2 data product."
+  },
+  "Tropopause_Height_Standard_Deviation": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "km",
+   "fill": -9999.0,
+   "comment": "Standard deviation of all tropopause heights reported within the latitude/longitude/altitude grid cell; derived from the MERRA-2 data product."
+  },
+  "Unknown_Cloud_Opaque_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of opaque unknown phase or not determined cloud samples in the latitude/longitude/altitude grid cell."
+  },
+  "Unknown_Cloud_Transparent_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of transparent unknown phase or not determined cloud samples in the latitude/longitude/altitude grid cell."
+  },
+  "Water_Cloud_Opaque_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of opaque water cloud samples in the latitude/longitude/altitude grid cell."
+  },
+  "Water_Cloud_Transparent_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of transparent water cloud samples in the latitude/longitude/altitude grid cell."
+  },
+  "Water_Surface_Samples": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of 5 km horizontal resolution columns having surface type classified as water at the lidar footprint within the latitude/longitude grid cell; obtained by the International Geosphere/Biosphere P"
+  }
+ }
+}

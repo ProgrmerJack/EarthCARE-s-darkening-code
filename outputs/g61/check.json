@@ -1,0 +1,41 @@
+{
+ "v1_amsr2_S_step_vs_g58": {
+  "here": -1.389840469222765,
+  "g58_w": -1.53,
+  "pass": true
+ },
+ "v2_synthetic_recovery_max_rel_err": {
+  "value": 0.03500869427708657,
+  "pass": false
+ },
+ "v3_segment_means_zero_max": {
+  "value": 1.2992781453898974e-13,
+  "pass": true
+ },
+ "power": {
+  "40-60S": {
+   "sd": 1.7849482880891847,
+   "lag1": 0.29754659823064583,
+   "median_halfwidth": 1.0375698165520548,
+   "testable": false
+  },
+  "20S-20N": {
+   "sd": 3.903545189159121,
+   "lag1": 0.5876001190570382,
+   "median_halfwidth": 3.0731353598139286,
+   "testable": false
+  },
+  "40-60N": {
+   "sd": 4.3977832831380415,
+   "lag1": 0.1519031768081846,
+   "median_halfwidth": 2.233422076049855,
+   "testable": false
+  }
+ },
+ "n_boxes": {
+  "40-60S": 268,
+  "20S-20N": 386,
+  "40-60N": 102
+ },
+ "pass": false
+}

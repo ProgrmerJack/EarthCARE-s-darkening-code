@@ -1,0 +1,27 @@
+{
+ "utc": "2026-11-13T05:09:07Z",
+ "command": "scripts/g41_three_way_closure.py run",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "0baf9bc8135ba0610e98bdf4e7c821b376dd2a1c",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/extract/calipso_occ2_n",
+   "data/extract/calipso_occ2_d",
+   "data/raw/ceres_ebaf_ed4.2.1",
+   "data/extract/myd08_m3",
+   "data/extract/cldprop_snpp",
+   "outputs/g40/lidar_closure.json",
+   "outputs/g37/droplets_and_ice.json"
+  ]
+ },
+ "stage": "run",
+ "wall_seconds": 49.4533965587616
+}

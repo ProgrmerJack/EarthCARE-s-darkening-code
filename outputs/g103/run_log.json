@@ -1,0 +1,23 @@
+{
+ "utc": "2026-11-28T10:14:38Z",
+ "command": "scripts/g103_config_lock.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "25f67fec5316209b476ae56a588c44bcfa64a8b4",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g101e/posthoc_contrast.json (series)",
+   "SSF1deg-Hour granule configuration codes"
+  ]
+ },
+ "ndraw": 2000,
+ "seed": 103,
+ "minseg": 12
+}

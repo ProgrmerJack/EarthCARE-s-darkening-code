@@ -1,0 +1,37 @@
+{
+ "eis_sources_used": [
+  "merra2"
+ ],
+ "n_members": 8,
+ "label": "interim (JRA-3Q missing)",
+ "aer_cams_aod": {
+  "all": {
+   "r": 0.0072360400433336735,
+   "p_rotation": 0.923,
+   "null_sd": 0.08921142362165144
+  },
+  "ocean": {
+   "r": 0.06573378045116475,
+   "p_rotation": 0.396,
+   "null_sd": 0.06863220663320553
+  }
+ },
+ "aer_m2_aod": {
+  "all": {
+   "r": 0.013756980198112992,
+   "p_rotation": 0.962,
+   "null_sd": 0.07089009763622965
+  },
+  "ocean": {
+   "r": 0.04142072818042875,
+   "p_rotation": 0.527,
+   "null_sd": 0.05585399373564625
+  }
+ },
+ "residual_mean_by_hemisphere": {
+  "NH": 0.1699732645794596,
+  "SH": 0.303067641404695
+ },
+ "residual_mean_60S60N_unscaled": 0.2365204529920773,
+ "verdict": "not aerosol-patterned"
+}

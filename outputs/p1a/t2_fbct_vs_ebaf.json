@@ -1,0 +1,22 @@
+{
+ "fbct_albedo": {
+  "albedo_per_dec": -0.002194186171496129,
+  "ci95": 0.0004646803792179127,
+  "W_m2_per_dec_global_scaled": -0.6872527960015113,
+  "ci95_W": 0.14554502895567833
+ },
+ "ebaf_albedo": {
+  "albedo_per_dec": -0.0022491935924194117,
+  "ci95": 0.0004731138982396574,
+  "W_m2_per_dec_global_scaled": -0.7044819647573153,
+  "ci95_W": 0.1481865365921402
+ },
+ "fbct_minus_ebaf": {
+  "albedo_per_dec": 5.500741147864689e-05,
+  "ci95": 7.228652789893245e-05,
+  "W_m2_per_dec_global_scaled": 0.017229165797598957,
+  "ci95_W": 0.02264125034472729
+ },
+ "artefact_flag": 0.0,
+ "note": "sign: positive albedo drift = FBCT brightening relative to EBAF; the brightness term is FBCT low-cloud darkening"
+}

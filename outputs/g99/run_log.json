@@ -1,0 +1,24 @@
+{
+ "utc": "2026-11-27T18:29:50Z",
+ "command": "scripts/g99_step_fingerprint.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "4a3e9f12c1c10f60cc98bf36338bb8f9b6e94838",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "ERA5 monthly T 850-50",
+   "MERRA-2 M2IMNPASM T (OPeNDAP)",
+   "JRA-3Q tmp-pres",
+   "IGRA2 monthly",
+   "ERA5 LSM"
+  ]
+ },
+ "seed": 99
+}

@@ -1,0 +1,15 @@
+{
+ "i_g13_allcloud_residual": {
+  "r": 0.04787872469318371,
+  "p_rotation": 0.8169014084507042,
+  "n_rotations": 71,
+  "verdict": "not N_d-patterned"
+ },
+ "ii_g9_sh_lowcloud_residual": {
+  "r": -0.04859993636252909,
+  "p_rotation": 0.7183098591549296,
+  "n_rotations": 71,
+  "verdict": "not N_d-patterned"
+ },
+ "mean_minus_dlnNd_ocean_60S60N_per_dec": 0.06766662347636397
+}

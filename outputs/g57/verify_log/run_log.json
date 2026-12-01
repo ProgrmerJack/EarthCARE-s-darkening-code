@@ -1,0 +1,25 @@
+{
+ "utc": "2026-11-18T11:23:17Z",
+ "command": "scripts/g57_step_ratio.py verify --workers 8",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "d15e40b52d06a95fb47952a1fc0177c198c4290b",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/extract/ssf_allfp_terra",
+   "data/extract/ssf_allfp_aqua",
+   "outputs/g55/model_terra.npz",
+   "outputs/g55/model_aqua.npz",
+   "outputs/g55/monthly_q_terra.json",
+   "outputs/g55/monthly_q_aqua.json"
+  ]
+ },
+ "stage": "verify"
+}

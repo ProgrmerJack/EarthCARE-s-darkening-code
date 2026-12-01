@@ -1,0 +1,182 @@
+{
+ "experiments": {
+  "E1_IMO2020": {
+   "SE_Atlantic": {
+    "n_corridor_cells": 99,
+    "n_control_cells": 495,
+    "Y1": {
+     "se": 0.028049665846497714,
+     "n_placebo": 115,
+     "mde": 0.07853906437019359
+    },
+    "Y2": {
+     "se": 0.00015353172734365735,
+     "n_placebo": 115,
+     "mde": 0.00042988883656224056
+    },
+    "Y3": {
+     "se": 0.001381508841976836,
+     "n_placebo": 115,
+     "mde": 0.0038682247575351405
+    },
+    "baseline_lnNd_corridor_minus_control": 0.4364044153461534,
+    "dlnNd_pred": -0.3491235322769227,
+    "low_albedo_share_corridor": 0.15086251310950222
+   },
+   "NE_Pacific": {
+    "n_corridor_cells": 126,
+    "n_control_cells": 628,
+    "Y1": {
+     "se": 0.03237791979342164,
+     "n_placebo": 115,
+     "mde": 0.09065817542158058
+    },
+    "Y2": {
+     "se": 0.0002729698519997028,
+     "n_placebo": 115,
+     "mde": 0.0007643155855991678
+    },
+    "Y3": {
+     "se": 0.003475544908903291,
+     "n_placebo": 115,
+     "mde": 0.009731525744929213
+    },
+    "baseline_lnNd_corridor_minus_control": 0.4791626845605205,
+    "dlnNd_pred": -0.38333014764841644,
+    "low_albedo_share_corridor": 0.15651459088092576
+   },
+   "N_Atlantic": {
+    "n_corridor_cells": 163,
+    "n_control_cells": 812,
+    "Y1": {
+     "se": 0.02819530191535466,
+     "n_placebo": 115,
+     "mde": 0.07894684536299304
+    },
+    "Y2": {
+     "se": 0.0007133680368715805,
+     "n_placebo": 115,
+     "mde": 0.001997430503240425
+    },
+    "Y3": {
+     "se": 0.0045981259127723505,
+     "n_placebo": 115,
+     "mde": 0.012874752555762582
+    },
+    "baseline_lnNd_corridor_minus_control": 0.1929716197246212,
+    "dlnNd_pred": -0.15437729577969697,
+    "low_albedo_share_corridor": 0.12043212297430962
+   }
+  },
+  "E2_RedSea": {
+   "SE_Atlantic": {
+    "n_corridor_cells": 99,
+    "n_control_cells": 495,
+    "Y1": {
+     "se": 0.03978359664071537,
+     "n_placebo": 153,
+     "mde": 0.11139407059400303
+    },
+    "Y2": {
+     "se": 0.0002546785364418697,
+     "n_placebo": 153,
+     "mde": 0.0007130999020372351
+    },
+    "Y3": {
+     "se": 0.0030855786894201575,
+     "n_placebo": 153,
+     "mde": 0.00863962033037644
+    }
+   }
+  },
+  "E3_Holuhraun": {
+   "n_treat_cells": 617,
+   "n_control_cells": 406,
+   "Y1": {
+    "se": 0.05845159876829495,
+    "n_placebo": 81,
+    "mde": 0.16366447655122585
+   },
+   "Y1_spatial_DiD": {
+    "se": 0.07694103090152879,
+    "n_placebo": 81,
+    "mde": 0.2154348865242806
+   },
+   "Y2": {
+    "se": 0.0009569389663283573,
+    "n_placebo": 81,
+    "mde": 0.0026794291057194003
+   },
+   "Y2_spatial_DiD": {
+    "se": 0.0008988426918128378,
+    "n_placebo": 81,
+    "mde": 0.0025167595370759457
+   },
+   "Y3": {
+    "se": 0.00807918032795487,
+    "n_placebo": 81,
+    "mde": 0.022621704918273634
+   },
+   "Y3_spatial_DiD": {
+    "se": 0.010989180347986766,
+    "n_placebo": 81,
+    "mde": 0.030769704974362943
+   },
+   "low_albedo_share_treat": 0.17088194356435224
+  },
+  "E4_Kilauea": {
+   "n_treat_cells": 180,
+   "n_control_cells": 120,
+   "Y1": {
+    "se": 0.10952877553501926,
+    "n_placebo": 127,
+    "mde": 0.3066805714980539
+   },
+   "Y2": {
+    "se": 0.0011641362341564434,
+    "n_placebo": 127,
+    "mde": 0.0032595814556380413
+   },
+   "Y3": {
+    "se": 0.017151311207661463,
+    "n_placebo": 127,
+    "mde": 0.048023671381452096
+   },
+   "low_albedo_share_treat": 0.05957764581009376
+  }
+ },
+ "predictions": {
+  "dlnA_dre_per_um": -0.005461215077879385,
+  "S_std": 0.03567993850881198,
+  "g1i_nh_minus_sh_pct_dec": -0.8937708266077584,
+  "dlnA_nh_minus_sh_per_dec": -0.0055574817904094015,
+  "dlnNd_trend_nh_minus_sh_per_dec": -0.05923256634537089,
+  "S_NH": 0.09382476791576204
+ },
+ "decision": {
+  "SE_Atlantic": {
+   "first_stage_powered": true,
+   "fixed_type_effect_difference_albedo": 0.003062468015643448,
+   "fixed_type_powered": true
+  },
+  "NE_Pacific": {
+   "first_stage_powered": true,
+   "fixed_type_effect_difference_albedo": 0.003488501446776057,
+   "fixed_type_powered": true
+  },
+  "N_Atlantic": {
+   "first_stage_powered": true,
+   "fixed_type_effect_difference_albedo": 0.0010810278234769592,
+   "fixed_type_powered": false
+  },
+  "E2_RedSea": {
+   "min_abs_dlnNd_for_fixed_type_power": 0.08129389609747766
+  },
+  "E3_Holuhraun": {
+   "min_abs_dlnNd_for_fixed_type_power": 0.2696714653663269
+  },
+  "E4_Kilauea": {
+   "min_abs_dlnNd_for_fixed_type_power": 0.9409518478564314
+  }
+ }
+}

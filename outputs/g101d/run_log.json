@@ -1,0 +1,22 @@
+{
+ "utc": "2026-11-27T19:42:51Z",
+ "command": "scripts/g101d_ebaf_transfer.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "e1a9dbd3477021bcb81543bcf7f3c72a30915aed",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "SSF1deg-Hour Aqua/Terra Ed4A LW+WN day/night",
+   "EBAF Ed4.2.1 toa_lw_all_mon",
+   "ERA5 LSM"
+  ]
+ },
+ "w": 0.5
+}

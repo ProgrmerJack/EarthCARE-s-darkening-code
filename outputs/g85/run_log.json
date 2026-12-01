@@ -1,0 +1,21 @@
+{
+ "utc": "2026-11-24T18:41:55Z",
+ "command": "scripts/g85_ohc_drift_bound.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "cb7eef7e22470546e27cf6c7745542818036a957",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g1d/stakes.json",
+   "outputs/g1d/iap_posthoc.json",
+   "data/raw/ceres_ebaf_ed4.2.1/CERES_EBAF_Edition4.2.1_200003-202605.nc"
+  ]
+ }
+}

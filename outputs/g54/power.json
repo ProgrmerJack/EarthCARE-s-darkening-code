@@ -1,0 +1,108 @@
+{
+ "design": {
+  "model": "month-level approximation of the footprint FE model: monthly bin-adjusted means with within-month noise Sw/n_t and a between-month AR(1) component (Sb, lag-1 r over calendar gaps) for c and q jointly; WLS on [1, t, H] with weights n_t; month-block bootstrap 1000 draws per simulation; month counts n_t from the real low-class 40-60S design Mar 2003-Dec 2019",
+  "n_sim": 1000,
+  "n_boot_per_sim": 1000,
+  "seed": 20261117,
+  "s_c_true_pct": -1.02,
+  "n_months_simulated": 198,
+  "ci_definition": "half of the 2.5-97.5 % range of the bootstrap f"
+ },
+ "residual_parameters_pre2016": {
+  "residual_period": [
+   "2003-03",
+   "2015-12"
+  ],
+  "n_footprints": 824687,
+  "n_months": 150,
+  "median_n_per_month": 6275.5,
+  "within_month_cov_footprint": [
+   [
+    0.004465036999984909,
+    0.0004619049195220582
+   ],
+   [
+    0.0004619049195220582,
+    0.005756883631924251
+   ]
+  ],
+  "between_month_cov_raw": [
+   [
+    0.0010331169998259045,
+    0.00025675316489074974
+   ],
+   [
+    0.00025675316489074974,
+    0.00013175960981452698
+   ]
+  ],
+  "between_month_cov_used": [
+   [
+    0.0010331169998259045,
+    0.00025675316489074974
+   ],
+   [
+    0.00025675316489074974,
+    0.00013175960981452698
+   ]
+  ],
+  "between_month_var_negative_floored": false,
+  "between_month_corr_c_q": 0.6959049116098439,
+  "lag1_autocorr_between_c_q": [
+   0.4807407666277724,
+   0.2662978517095555
+  ],
+  "lag1_used": 0.37351930916866394,
+  "sd_between_c_pct": 3.2142137449552175,
+  "sd_between_q_pct": 1.147865888571165,
+  "sd_within_footprint_c_pct": 6.682093234896463,
+  "sd_within_footprint_q_pct": 7.587413018891387
+ },
+ "approximation_check_trend_se": {
+  "se_trend_c_pct_per_dec_full_FE_bootstrap": 0.3253519495521951,
+  "se_trend_c_pct_per_dec_month_mean_approximation": 0.31014936656992564,
+  "ratio_approx_over_full": 0.953273422817371
+ },
+ "scenarios": {
+  "f=1": {
+   "median_ci_f": 2.2791623646763646,
+   "mean_s_c_pct": -1.017202323124506,
+   "true_s_c_pct": -1.02,
+   "median_f": 0.8693134421379681,
+   "true_f": 1.0,
+   "verdict_frequency": {
+    "the step is in MISR (real)": 0.134,
+    "CERES artefact": 0.0,
+    "undetermined": 0.153,
+    "no verdict (s_c not negative with its interval)": 0.713
+   },
+   "ci_f_quartiles": [
+    0.5775002694045298,
+    4.578112405892055
+   ]
+  },
+  "f=0": {
+   "median_ci_f": 4.362919492845805,
+   "mean_s_c_pct": -1.1293772268830362,
+   "true_s_c_pct": -1.02,
+   "median_f": 0.34651319702006766,
+   "true_f": 0.0,
+   "verdict_frequency": {
+    "the step is in MISR (real)": 0.01,
+    "CERES artefact": 0.0,
+    "undetermined": 0.295,
+    "no verdict (s_c not negative with its interval)": 0.695
+   },
+   "ci_f_quartiles": [
+    0.8276875039495657,
+    9.516704939161388
+   ]
+  }
+ },
+ "median_ci_f_f1": 2.2791623646763646,
+ "median_ci_f_f0": 4.362919492845805,
+ "gate_median_ci_f_max": 0.5,
+ "run_allowed": false,
+ "note": "registered rule: run only if the median ci of f is <= 0.5; applied to both scenarios (f=1 and f=0)",
+ "wall_seconds": 51.75610017776489
+}

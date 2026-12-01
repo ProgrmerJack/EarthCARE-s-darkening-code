@@ -1,0 +1,186 @@
+{
+ "registration": "G73b",
+ "norm_verify_passed": true,
+ "norm_verify": {
+  "tolerance": 0.005,
+  "bands": {
+   "40-60S": {
+    "R_total_reproduced": -0.3627776827827145,
+    "R_total_committed_g17_part_g": -0.36277768303380215,
+    "diff_R": 2.510876506711668e-10,
+    "O_reproduced": 0.7176828389310567,
+    "O_committed_g17_part_f": 0.7176828389310567,
+    "diff_O": 0.0,
+    "trend_of_member_mean_band_mean_yhat": -0.3627776827827145,
+    "diff_yhat_trend_vs_R": 0.0,
+    "cv_r2_reproduced": 0.35996824608948175,
+    "cv_r2_committed_g18": 0.35996824608948175,
+    "lowfreq_r_reproduced": 0.5841692656301144,
+    "lowfreq_r_committed_g18": 0.5841692656301144,
+    "n_boxes_fitted": 288,
+    "pass_R": true,
+    "pass_O": true,
+    "pass_yhat_equivalence": true
+   },
+   "40-60N": {
+    "R_total_reproduced": -0.3316875051336705,
+    "R_total_committed_g17_part_g": -0.33168750563923377,
+    "diff_R": 5.055632579242797e-10,
+    "O_reproduced": 0.619046792004969,
+    "O_committed_g17_part_f": 0.619046792004969,
+    "diff_O": 0.0,
+    "trend_of_member_mean_band_mean_yhat": -0.3317115634782565,
+    "diff_yhat_trend_vs_R": -2.4058344585964342e-05,
+    "cv_r2_reproduced": 0.4816103192036422,
+    "cv_r2_committed_g18": 0.4816103192036422,
+    "lowfreq_r_reproduced": 0.6841798403238641,
+    "lowfreq_r_committed_g18": 0.6841798403238641,
+    "n_boxes_fitted": 288,
+    "pass_R": true,
+    "pass_O": true,
+    "pass_yhat_equivalence": true
+   }
+  },
+  "box_level_max_abs_diff_vs_g13_allcloud_boxes": 3.8117586775854306e-07,
+  "box_level_fitted_but_not_finite_in_g13": 0,
+  "passed": true
+ },
+ "bands": {
+  "T": {
+   "r": 0.005835828380128449,
+   "O_minus_R": 0.005839808244536893,
+   "lag1": {
+    "slope": 0.005835828380128449,
+    "ci95": 0.07744035143219521,
+    "n": 252,
+    "r1": 0.06569199515128021,
+    "n_eff": 220.93214389628096
+   },
+   "annual": {
+    "slope": 0.007072208162674357,
+    "ci95": 0.07613062634057524,
+    "n_years": 21
+   },
+   "bootstrap": {
+    "slope": 0.005835828380128449,
+    "boot_ci95": [
+     -0.04369344523364378,
+     0.05325576273913384
+    ],
+    "boot_se": 0.02513705928092694,
+    "null_p_abs": 0.8215,
+    "n": 252,
+    "block": 24,
+    "n_resamples": 2000,
+    "seed": 20261110
+   },
+   "recon_sd": 0.07312729901797718,
+   "h_res": 0.11616052714829282,
+   "h": 0.18677172032732325,
+   "Cbar": -42.073221698039596,
+   "gamma_pct_per_dec": 0.013870647753129801,
+   "gamma_lo_pct_per_dec": -0.4300500048362722,
+   "n_boxes_fitted": 576,
+   "share_carried_by_gamma_T_max": 33.00432023726036
+  },
+  "S": {
+   "r": 1.0804605211836629,
+   "O_minus_R": 1.0804605217137713,
+   "lag1": {
+    "slope": 1.0804605211836629,
+    "ci95": 0.23153958826516455,
+    "n": 252,
+    "r1": 0.3912212074229051,
+    "n_eff": 110.27164832658669
+   },
+   "annual": {
+    "slope": 1.0801533172546833,
+    "ci95": 0.2146873922633762,
+    "n_years": 21
+   },
+   "bootstrap": {
+    "slope": 1.080460521183663,
+    "boot_ci95": [
+     0.8801398437773554,
+     1.294971628680407
+    ],
+    "boot_se": 0.10694543286346793,
+    "null_p_abs": 0.0,
+    "n": 252,
+    "block": 24,
+    "n_resamples": 2000,
+    "seed": 20261110
+   },
+   "recon_sd": 0.13582560734428276,
+   "h_res": 0.34730938239774684,
+   "h": 0.44092878057944623,
+   "Cbar": -67.93188785557936,
+   "gamma_pct_per_dec": 1.5905056598466414,
+   "gamma_lo_pct_per_dec": 0.9414308372583978,
+   "n_boxes_fitted": 288,
+   "share_carried_by_gamma_T_max": 0.28782752045451543
+  },
+  "N": {
+   "r": 0.9507583547174502,
+   "O_minus_R": 0.9507342971386396,
+   "lag1": {
+    "slope": 0.9507583547174502,
+    "ci95": 0.20370045400728795,
+    "n": 252,
+    "r1": 0.1822043986460609,
+    "n_eff": 174.3222168494842
+   },
+   "annual": {
+    "slope": 0.9533968779921211,
+    "ci95": 0.23598268832091152,
+    "n_years": 21
+   },
+   "bootstrap": {
+    "slope": 0.9507583547174507,
+    "boot_ci95": [
+     0.7427285492573068,
+     1.1648498815607553
+    ],
+    "boot_se": 0.10945468039027458,
+    "null_p_abs": 0.0,
+    "n": 252,
+    "block": 24,
+    "n_resamples": 2000,
+    "seed": 20261110
+   },
+   "recon_sd": 0.13409930805246872,
+   "h_res": 0.3539740324813673,
+   "h": 0.44410371913745966,
+   "Cbar": -49.84558316073999,
+   "gamma_pct_per_dec": 1.9074074259528346,
+   "gamma_lo_pct_per_dec": 1.0164484061629924,
+   "n_boxes_fitted": 288,
+   "share_carried_by_gamma_T_max": 0.24000708716641633
+  }
+ },
+ "verification": {
+  "v_t21e": {
+   "diff": {
+    "S": [
+     0.0,
+     0.0
+    ],
+    "N": [
+     0.0,
+     0.0
+    ]
+   },
+   "pass": true
+  },
+  "v_rT_vs_g73": {
+   "diff": -3.979624464378953e-06,
+   "pass": true
+  },
+  "v_r_equals_O_minus_R": {
+   "max": 2.4057578810632307e-05,
+   "pass": true
+  }
+ },
+ "gamma_T_max_pct_per_dec": 0.45779130034253174,
+ "decision": "a latitude-uniform CERES gain change cannot carry the mid-latitude residuals"
+}

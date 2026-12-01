@@ -1,0 +1,62 @@
+{
+ "registration": "G92",
+ "verification": {
+  "v2_frac60": {
+   "frac60": 0.8650532439377459,
+   "pass": true
+  },
+  "v1_g13_values": {
+   "target": 0.5405044746644517,
+   "recon_mean": 0.14816785878444466,
+   "recon_max": 0.2346498478912187,
+   "pass": true
+  },
+  "v3_zero": {
+   "A0": 0.0,
+   "pass": true
+  }
+ },
+ "Cbar_all_EBAF": 47.671721841465704,
+ "Cbar_low_target": 18.517848043171522,
+ "frac60": 0.8650532439377459,
+ "g": {
+  "primary_IAP": 0.4428280523654328,
+  "largest_variant": 0.7890493619858273
+ },
+ "all_cloud": {
+  "primary_IAP": {
+   "drift_artefact": 0.18261599011139404,
+   "residual_member_mean": 0.20972062576861303,
+   "residual_member_max_recon": 0.12323863666183901,
+   "share_of_target_mean": 0.3880090463613808
+  },
+  "largest_variant": {
+   "drift_artefact": 0.3253927336267677,
+   "residual_member_mean": 0.06694388225323938,
+   "residual_member_max_recon": -0.01953810685353463,
+   "share_of_target_mean": 0.12385444596883037
+  },
+  "no_drift": {
+   "residual_member_mean": 0.39233661588000707,
+   "residual_member_max_recon": 0.30585462677323305
+  }
+ },
+ "low_cloud": {
+  "primary_IAP": {
+   "drift_artefact": 0.07093629146398242,
+   "residual_mean": 0.08603892843405639,
+   "residual_member_max_total": 0.07029771668398996,
+   "share_of_target_mean": 0.3329295771323648
+  },
+  "largest_variant": {
+   "drift_artefact": 0.1263972217259315,
+   "residual_mean": 0.030577998172107296,
+   "residual_member_max_total": 0.014836786422040865,
+   "share_of_target_mean": 0.11832225466169657
+  },
+  "no_drift": {
+   "residual_mean": 0.1569752198980388
+  }
+ },
+ "decision": "a global unexplained darkening survives OHC-bounded calibration"
+}

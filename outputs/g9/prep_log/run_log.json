@@ -1,0 +1,36 @@
+{
+ "utc": "2026-11-05T11:21:13Z",
+ "command": "scripts/g9_sh_candidates.py prep",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "e1a57a0fe62a6296750eee9ae3bb62c4589f4e32",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/raw/era5_eddy",
+   "data/raw/era5_monthly",
+   "data/extract/m2tmnxslv",
+   "data/extract/m2imnpasm",
+   "data/raw/cams_eac4",
+   "data/extract/m2tmnxaer",
+   "data/raw/oisst_icec"
+  ],
+  "months_with_data": {
+   "STORM_era5": 259,
+   "STORMMSL_era5": 259,
+   "MCAO_era5": 259,
+   "MCAO_merra2": 259,
+   "SS_cams": 259,
+   "DU_cams": 259,
+   "SS_m2": 259,
+   "DU_m2": 259,
+   "ICE_sector": 259
+  }
+ }
+}

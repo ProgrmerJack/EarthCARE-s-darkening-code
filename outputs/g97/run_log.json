@@ -1,0 +1,9 @@
+{
+ "script": "scripts/g97_myhre_stress.py",
+ "argv": [],
+ "utc": "2026-11-27T12:03:04Z",
+ "inputs": {
+  "ebaf": "CERES_EBAF_Edition4.2.1_200003-202605.nc",
+  "zenodo_sha256": "81df8fa572d5ad5e0a64a32351ef65ef873235c90189fd94c9b54f11c04b073b"
+ }
+}

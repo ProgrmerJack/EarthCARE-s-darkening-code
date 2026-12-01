@@ -1,0 +1,13 @@
+{
+ "verification": {
+  "v1_g88": {
+   "max_abs_diff": 0.0,
+   "pass": true
+  },
+  "v1_g13": {
+   "abs_diff": 0.0,
+   "value": 0.14816785878444466,
+   "pass": true
+  }
+ }
+}

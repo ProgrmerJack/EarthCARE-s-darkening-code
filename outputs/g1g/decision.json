@@ -1,0 +1,8 @@
+{
+ "discriminating_on_both": true,
+ "consistent": {
+  "aqua": [],
+  "terra": []
+ },
+ "favoured": null
+}

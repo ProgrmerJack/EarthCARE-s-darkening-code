@@ -1,0 +1,23 @@
+{
+ "utc": "2026-11-11T15:06:20Z",
+ "command": "scripts/g25_type_budget.py run",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "1057a015f901640693d5d3d4b83db208163c6a79",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/extract/fbct42_ta_4a",
+   "data/extract/fbct42_n20_1b",
+   "data/raw/era5_invariant/era5_lsm.nc"
+  ]
+ },
+ "stage": "run",
+ "wall_seconds": 224.85150027275085
+}

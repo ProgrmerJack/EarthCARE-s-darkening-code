@@ -1,0 +1,1397 @@
+{
+ "label": "POST-HOC, not registered; interval gate failed in verify (see docs/analysis_plan.md G46 result)",
+ "bands": {
+  "40-60S": {
+   "lag1": {
+    "P1": {
+     "sensors": [
+      "f17",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 271,
+     "g45_n_boxes": 271,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": -3.2729877461237242,
+     "ci95": 2.556321967658184,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P2": {
+     "sensors": [
+      "amsr2",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 272,
+     "g45_n_boxes": 271,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": 0.15282806816838326,
+     "ci95": 2.440064793541429,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P3": {
+     "sensors": [
+      "f17",
+      "windsat"
+     ],
+     "first": "2007-01",
+     "last": "2019-12",
+     "n_boxes": 268,
+     "g45_n_boxes": 271,
+     "anomaly_base_years": [
+      2007,
+      2019
+     ],
+     "pct": 0.39034702810750593,
+     "ci95": 0.8601772489450932,
+     "n_months": 154,
+     "result": true,
+     "subperiods": {
+      "2007-2012": {
+       "pct": 3.301269923369865,
+       "ci95": 1.4741581734126774,
+       "n_months": 70
+      },
+      "2013-2019": {
+       "pct": -2.702607966144703,
+       "ci95": 1.7940940123251554,
+       "n_months": 84
+      }
+     },
+     "halves_enough_months": true
+    },
+    "P4": {
+     "sensors": [
+      "amsr2",
+      "windsat"
+     ],
+     "first": "2013-01",
+     "last": "2019-12",
+     "n_boxes": 268,
+     "g45_n_boxes": 271,
+     "anomaly_base_years": [
+      2013,
+      2019
+     ],
+     "pct": -0.30403332969593483,
+     "ci95": 1.1961067013039692,
+     "n_months": 84,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P5": {
+     "sensors": [
+      "gmi",
+      "windsat"
+     ],
+     "first": "2014-03",
+     "last": "2019-12",
+     "n_boxes": 268,
+     "g45_n_boxes": 271,
+     "anomaly_base_years": [
+      2015,
+      2019
+     ],
+     "pct": 1.0730488494297707,
+     "ci95": 4.7982438405434165,
+     "n_months": 70,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    }
+   },
+   "annual": {
+    "P1": {
+     "sensors": [
+      "f17",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 271,
+     "g45_n_boxes": 271,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": -3.241921392309251,
+     "ci95": 3.151338332234801,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P2": {
+     "sensors": [
+      "amsr2",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 272,
+     "g45_n_boxes": 271,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": 0.12624354501696833,
+     "ci95": 1.9611084103963974,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P3": {
+     "sensors": [
+      "f17",
+      "windsat"
+     ],
+     "first": "2007-01",
+     "last": "2019-12",
+     "n_boxes": 268,
+     "g45_n_boxes": 271,
+     "anomaly_base_years": [
+      2007,
+      2019
+     ],
+     "pct": 0.4311673002611791,
+     "ci95": 1.261429585693282,
+     "n_months": 154,
+     "result": true,
+     "subperiods": {
+      "2007-2012": {
+       "pct": 3.3352666601844487,
+       "ci95": 2.5004060718112715,
+       "n_months": 70
+      },
+      "2013-2019": {
+       "pct": -2.7427593706683338,
+       "ci95": 2.7528248712870464,
+       "n_months": 84
+      }
+     },
+     "halves_enough_months": true
+    },
+    "P4": {
+     "sensors": [
+      "amsr2",
+      "windsat"
+     ],
+     "first": "2013-01",
+     "last": "2019-12",
+     "n_boxes": 268,
+     "g45_n_boxes": 271,
+     "anomaly_base_years": [
+      2013,
+      2019
+     ],
+     "pct": -0.31113902441985464,
+     "ci95": 1.7524429508796988,
+     "n_months": 84,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P5": {
+     "sensors": [
+      "gmi",
+      "windsat"
+     ],
+     "first": "2014-03",
+     "last": "2019-12",
+     "n_boxes": 268,
+     "g45_n_boxes": 271,
+     "anomaly_base_years": [
+      2015,
+      2019
+     ],
+     "pct": 0.8078853602660876,
+     "ci95": 4.808711773835078,
+     "n_months": 70,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    }
+   },
+   "P6": {
+    "pct": -2.7741561484849058,
+    "ci95": 1.2895381397093537
+   }
+  },
+  "20-40S": {
+   "lag1": {
+    "P1": {
+     "sensors": [
+      "f17",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 249,
+     "g45_n_boxes": 248,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": -1.085491563878434,
+     "ci95": 1.9467432186307667,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P2": {
+     "sensors": [
+      "amsr2",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 255,
+     "g45_n_boxes": 248,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": 0.2969593935733128,
+     "ci95": 1.7602311113356737,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P3": {
+     "sensors": [
+      "f17",
+      "windsat"
+     ],
+     "first": "2007-01",
+     "last": "2019-12",
+     "n_boxes": 248,
+     "g45_n_boxes": 248,
+     "anomaly_base_years": [
+      2007,
+      2019
+     ],
+     "pct": 0.5566439986263154,
+     "ci95": 1.0058544750541165,
+     "n_months": 154,
+     "result": true,
+     "subperiods": {
+      "2007-2012": {
+       "pct": 2.5306462028026386,
+       "ci95": 3.6269646033268566,
+       "n_months": 70
+      },
+      "2013-2019": {
+       "pct": -0.07123078565409023,
+       "ci95": 2.2493670789964137,
+       "n_months": 84
+      }
+     },
+     "halves_enough_months": true
+    },
+    "P4": {
+     "sensors": [
+      "amsr2",
+      "windsat"
+     ],
+     "first": "2013-01",
+     "last": "2019-12",
+     "n_boxes": 253,
+     "g45_n_boxes": 248,
+     "anomaly_base_years": [
+      2013,
+      2019
+     ],
+     "pct": 0.004915538923561463,
+     "ci95": 2.271877829069136,
+     "n_months": 84,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P5": {
+     "sensors": [
+      "gmi",
+      "windsat"
+     ],
+     "first": "2014-03",
+     "last": "2019-12",
+     "n_boxes": 253,
+     "g45_n_boxes": 248,
+     "anomaly_base_years": [
+      2015,
+      2019
+     ],
+     "pct": 2.391752102057892,
+     "ci95": 3.8292251239073316,
+     "n_months": 70,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    }
+   },
+   "annual": {
+    "P1": {
+     "sensors": [
+      "f17",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 249,
+     "g45_n_boxes": 248,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": -1.0348491513180131,
+     "ci95": 2.6211738339294923,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P2": {
+     "sensors": [
+      "amsr2",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 255,
+     "g45_n_boxes": 248,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": 0.25822515133106994,
+     "ci95": 1.6226966616472667,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P3": {
+     "sensors": [
+      "f17",
+      "windsat"
+     ],
+     "first": "2007-01",
+     "last": "2019-12",
+     "n_boxes": 248,
+     "g45_n_boxes": 248,
+     "anomaly_base_years": [
+      2007,
+      2019
+     ],
+     "pct": 0.5992361308383795,
+     "ci95": 1.0945301595677055,
+     "n_months": 154,
+     "result": true,
+     "subperiods": {
+      "2007-2012": {
+       "pct": 2.5133884061460576,
+       "ci95": 4.915279796071871,
+       "n_months": 70
+      },
+      "2013-2019": {
+       "pct": 0.01622744503819291,
+       "ci95": 3.071696409921023,
+       "n_months": 84
+      }
+     },
+     "halves_enough_months": true
+    },
+    "P4": {
+     "sensors": [
+      "amsr2",
+      "windsat"
+     ],
+     "first": "2013-01",
+     "last": "2019-12",
+     "n_boxes": 253,
+     "g45_n_boxes": 248,
+     "anomaly_base_years": [
+      2013,
+      2019
+     ],
+     "pct": 0.00501723482432371,
+     "ci95": 3.864702384505621,
+     "n_months": 84,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P5": {
+     "sensors": [
+      "gmi",
+      "windsat"
+     ],
+     "first": "2014-03",
+     "last": "2019-12",
+     "n_boxes": 253,
+     "g45_n_boxes": 248,
+     "anomaly_base_years": [
+      2015,
+      2019
+     ],
+     "pct": 2.1879663226738204,
+     "ci95": 5.079023511436351,
+     "n_months": 70,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    }
+   },
+   "P6": {
+    "pct": -1.1871783550335606,
+    "ci95": 1.2515495027875478
+   }
+  },
+  "20S-20N": {
+   "lag1": {
+    "P1": {
+     "sensors": [
+      "f17",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 458,
+     "g45_n_boxes": 451,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": -1.2640842709118287,
+     "ci95": 1.8473785277656827,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P2": {
+     "sensors": [
+      "amsr2",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 482,
+     "g45_n_boxes": 451,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": 0.7587756278643187,
+     "ci95": 0.8649628295878946,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P3": {
+     "sensors": [
+      "f17",
+      "windsat"
+     ],
+     "first": "2007-01",
+     "last": "2019-12",
+     "n_boxes": 451,
+     "g45_n_boxes": 451,
+     "anomaly_base_years": [
+      2007,
+      2019
+     ],
+     "pct": 2.3024894623764993,
+     "ci95": 0.9909161442360567,
+     "n_months": 154,
+     "result": true,
+     "subperiods": {
+      "2007-2012": {
+       "pct": 3.7042598573274077,
+       "ci95": 2.093551276802609,
+       "n_months": 70
+      },
+      "2013-2019": {
+       "pct": -1.3767382462422193,
+       "ci95": 2.4738239746732393,
+       "n_months": 84
+      }
+     },
+     "halves_enough_months": true
+    },
+    "P4": {
+     "sensors": [
+      "amsr2",
+      "windsat"
+     ],
+     "first": "2013-01",
+     "last": "2019-12",
+     "n_boxes": 480,
+     "g45_n_boxes": 451,
+     "anomaly_base_years": [
+      2013,
+      2019
+     ],
+     "pct": -1.4585414763025646,
+     "ci95": 1.8258000616422039,
+     "n_months": 84,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P5": {
+     "sensors": [
+      "gmi",
+      "windsat"
+     ],
+     "first": "2014-03",
+     "last": "2019-12",
+     "n_boxes": 480,
+     "g45_n_boxes": 451,
+     "anomaly_base_years": [
+      2015,
+      2019
+     ],
+     "pct": -2.1333663115211206,
+     "ci95": 2.4672190589886234,
+     "n_months": 70,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    }
+   },
+   "annual": {
+    "P1": {
+     "sensors": [
+      "f17",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 458,
+     "g45_n_boxes": 451,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": -1.2026801977590449,
+     "ci95": 3.0473840186479593,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P2": {
+     "sensors": [
+      "amsr2",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 482,
+     "g45_n_boxes": 451,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": 0.67396229862488,
+     "ci95": 1.2071274325384882,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P3": {
+     "sensors": [
+      "f17",
+      "windsat"
+     ],
+     "first": "2007-01",
+     "last": "2019-12",
+     "n_boxes": 451,
+     "g45_n_boxes": 451,
+     "anomaly_base_years": [
+      2007,
+      2019
+     ],
+     "pct": 2.3014132355359105,
+     "ci95": 1.4834991838168083,
+     "n_months": 154,
+     "result": true,
+     "subperiods": {
+      "2007-2012": {
+       "pct": 3.5485222434626587,
+       "ci95": 5.164555741775035,
+       "n_months": 70
+      },
+      "2013-2019": {
+       "pct": -1.3690094124690422,
+       "ci95": 3.184530079586111,
+       "n_months": 84
+      }
+     },
+     "halves_enough_months": true
+    },
+    "P4": {
+     "sensors": [
+      "amsr2",
+      "windsat"
+     ],
+     "first": "2013-01",
+     "last": "2019-12",
+     "n_boxes": 480,
+     "g45_n_boxes": 451,
+     "anomaly_base_years": [
+      2013,
+      2019
+     ],
+     "pct": -1.4887167412202826,
+     "ci95": 3.8355800367269257,
+     "n_months": 84,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P5": {
+     "sensors": [
+      "gmi",
+      "windsat"
+     ],
+     "first": "2014-03",
+     "last": "2019-12",
+     "n_boxes": 480,
+     "g45_n_boxes": 451,
+     "anomaly_base_years": [
+      2015,
+      2019
+     ],
+     "pct": -2.269465952174613,
+     "ci95": 5.150459714368485,
+     "n_months": 70,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    }
+   },
+   "P6": {
+    "pct": -1.6127977275385654,
+    "ci95": 2.1659671670912863
+   }
+  },
+  "20-40N": {
+   "lag1": {
+    "P1": {
+     "sensors": [
+      "f17",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 179,
+     "g45_n_boxes": 177,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": -1.1683170667229374,
+     "ci95": 2.121727980164897,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P2": {
+     "sensors": [
+      "amsr2",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 201,
+     "g45_n_boxes": 177,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": 1.329984974675401,
+     "ci95": 1.8583556581386016,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P3": {
+     "sensors": [
+      "f17",
+      "windsat"
+     ],
+     "first": "2007-01",
+     "last": "2019-12",
+     "n_boxes": 177,
+     "g45_n_boxes": 177,
+     "anomaly_base_years": [
+      2007,
+      2019
+     ],
+     "pct": 1.805090114080844,
+     "ci95": 1.021578148952047,
+     "n_months": 154,
+     "result": true,
+     "subperiods": {
+      "2007-2012": {
+       "pct": 5.519593230126256,
+       "ci95": 3.6039077417609517,
+       "n_months": 70
+      },
+      "2013-2019": {
+       "pct": -0.539332425143503,
+       "ci95": 2.072596510084726,
+       "n_months": 84
+      }
+     },
+     "halves_enough_months": true
+    },
+    "P4": {
+     "sensors": [
+      "amsr2",
+      "windsat"
+     ],
+     "first": "2013-01",
+     "last": "2019-12",
+     "n_boxes": 199,
+     "g45_n_boxes": 177,
+     "anomaly_base_years": [
+      2013,
+      2019
+     ],
+     "pct": 0.5350072353531713,
+     "ci95": 2.292626416714976,
+     "n_months": 84,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P5": {
+     "sensors": [
+      "gmi",
+      "windsat"
+     ],
+     "first": "2014-03",
+     "last": "2019-12",
+     "n_boxes": 199,
+     "g45_n_boxes": 177,
+     "anomaly_base_years": [
+      2015,
+      2019
+     ],
+     "pct": 2.4596784734210324,
+     "ci95": 4.529513391412458,
+     "n_months": 70,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    }
+   },
+   "annual": {
+    "P1": {
+     "sensors": [
+      "f17",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 179,
+     "g45_n_boxes": 177,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": -1.2233986143521869,
+     "ci95": 1.6745598504580768,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P2": {
+     "sensors": [
+      "amsr2",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 201,
+     "g45_n_boxes": 177,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": 1.244409896467875,
+     "ci95": 1.858327802760994,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P3": {
+     "sensors": [
+      "f17",
+      "windsat"
+     ],
+     "first": "2007-01",
+     "last": "2019-12",
+     "n_boxes": 177,
+     "g45_n_boxes": 177,
+     "anomaly_base_years": [
+      2007,
+      2019
+     ],
+     "pct": 1.8835035490034795,
+     "ci95": 1.3542629305237206,
+     "n_months": 154,
+     "result": true,
+     "subperiods": {
+      "2007-2012": {
+       "pct": 5.68697259394348,
+       "ci95": 5.729277769287816,
+       "n_months": 70
+      },
+      "2013-2019": {
+       "pct": -0.5150394750506287,
+       "ci95": 1.4674262588598779,
+       "n_months": 84
+      }
+     },
+     "halves_enough_months": true
+    },
+    "P4": {
+     "sensors": [
+      "amsr2",
+      "windsat"
+     ],
+     "first": "2013-01",
+     "last": "2019-12",
+     "n_boxes": 199,
+     "g45_n_boxes": 177,
+     "anomaly_base_years": [
+      2013,
+      2019
+     ],
+     "pct": 0.5460758167558772,
+     "ci95": 2.3388387472527734,
+     "n_months": 84,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P5": {
+     "sensors": [
+      "gmi",
+      "windsat"
+     ],
+     "first": "2014-03",
+     "last": "2019-12",
+     "n_boxes": 199,
+     "g45_n_boxes": 177,
+     "anomaly_base_years": [
+      2015,
+      2019
+     ],
+     "pct": 2.344707612982456,
+     "ci95": 4.431540604335071,
+     "n_months": 70,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    }
+   },
+   "P6": {
+    "pct": -1.7579321199970859,
+    "ci95": 1.376502674242073
+   }
+  },
+  "40-60N": {
+   "lag1": {
+    "P1": {
+     "sensors": [
+      "f17",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 124,
+     "g45_n_boxes": 122,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": -3.408913310512287,
+     "ci95": 2.924949131125332,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P2": {
+     "sensors": [
+      "amsr2",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 138,
+     "g45_n_boxes": 122,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": -0.23796737771785048,
+     "ci95": 2.899485123253916,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P3": {
+     "sensors": [
+      "f17",
+      "windsat"
+     ],
+     "first": "2007-01",
+     "last": "2019-12",
+     "n_boxes": 120,
+     "g45_n_boxes": 122,
+     "anomaly_base_years": [
+      2007,
+      2019
+     ],
+     "pct": -1.9313370192435602,
+     "ci95": 0.8327656006574887,
+     "n_months": 154,
+     "result": true,
+     "subperiods": {
+      "2007-2012": {
+       "pct": 1.1211943683090912,
+       "ci95": 2.0343804600247086,
+       "n_months": 70
+      },
+      "2013-2019": {
+       "pct": -5.538705903290224,
+       "ci95": 1.655223252056067,
+       "n_months": 84
+      }
+     },
+     "halves_enough_months": true
+    },
+    "P4": {
+     "sensors": [
+      "amsr2",
+      "windsat"
+     ],
+     "first": "2013-01",
+     "last": "2019-12",
+     "n_boxes": 133,
+     "g45_n_boxes": 122,
+     "anomaly_base_years": [
+      2013,
+      2019
+     ],
+     "pct": 0.9001656841229869,
+     "ci95": 1.2183467843415448,
+     "n_months": 84,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P5": {
+     "sensors": [
+      "gmi",
+      "windsat"
+     ],
+     "first": "2014-03",
+     "last": "2019-12",
+     "n_boxes": 133,
+     "g45_n_boxes": 122,
+     "anomaly_base_years": [
+      2015,
+      2019
+     ],
+     "pct": 2.672972097013068,
+     "ci95": 4.8608079113274565,
+     "n_months": 70,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    }
+   },
+   "annual": {
+    "P1": {
+     "sensors": [
+      "f17",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 124,
+     "g45_n_boxes": 122,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": -3.5624930167944004,
+     "ci95": 3.3312392399934234,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P2": {
+     "sensors": [
+      "amsr2",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 138,
+     "g45_n_boxes": 122,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": -0.3439132807314809,
+     "ci95": 1.7655010285060047,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P3": {
+     "sensors": [
+      "f17",
+      "windsat"
+     ],
+     "first": "2007-01",
+     "last": "2019-12",
+     "n_boxes": 120,
+     "g45_n_boxes": 122,
+     "anomaly_base_years": [
+      2007,
+      2019
+     ],
+     "pct": -1.8736512587858756,
+     "ci95": 1.3778391587785175,
+     "n_months": 154,
+     "result": true,
+     "subperiods": {
+      "2007-2012": {
+       "pct": 1.5618601303822663,
+       "ci95": 1.4215193892463154,
+       "n_months": 70
+      },
+      "2013-2019": {
+       "pct": -5.854293044330365,
+       "ci95": 2.1361955855712536,
+       "n_months": 84
+      }
+     },
+     "halves_enough_months": true
+    },
+    "P4": {
+     "sensors": [
+      "amsr2",
+      "windsat"
+     ],
+     "first": "2013-01",
+     "last": "2019-12",
+     "n_boxes": 133,
+     "g45_n_boxes": 122,
+     "anomaly_base_years": [
+      2013,
+      2019
+     ],
+     "pct": 0.9195738150713473,
+     "ci95": 1.166912422958456,
+     "n_months": 84,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P5": {
+     "sensors": [
+      "gmi",
+      "windsat"
+     ],
+     "first": "2014-03",
+     "last": "2019-12",
+     "n_boxes": 133,
+     "g45_n_boxes": 122,
+     "anomaly_base_years": [
+      2015,
+      2019
+     ],
+     "pct": 2.769811311535233,
+     "ci95": 2.2542112254305144,
+     "n_months": 70,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    }
+   },
+   "P6": {
+    "pct": -2.7538624136055683,
+    "ci95": 1.737246673459426
+   }
+  },
+  "60S-60N": {
+   "lag1": {
+    "P1": {
+     "sensors": [
+      "f17",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 1281,
+     "g45_n_boxes": 1269,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": -1.7805741550291105,
+     "ci95": 1.0585676773897377,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P2": {
+     "sensors": [
+      "amsr2",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 1348,
+     "g45_n_boxes": 1269,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": 0.533868859243228,
+     "ci95": 0.7341203804147881,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P3": {
+     "sensors": [
+      "f17",
+      "windsat"
+     ],
+     "first": "2007-01",
+     "last": "2019-12",
+     "n_boxes": 1264,
+     "g45_n_boxes": 1269,
+     "anomaly_base_years": [
+      2007,
+      2019
+     ],
+     "pct": 1.2824567759314782,
+     "ci95": 0.6936825586683929,
+     "n_months": 154,
+     "result": true,
+     "subperiods": {
+      "2007-2012": {
+       "pct": 3.3957819383456913,
+       "ci95": 1.3985374865635365,
+       "n_months": 70
+      },
+      "2013-2019": {
+       "pct": -1.5717322935546543,
+       "ci95": 1.406757013478002,
+       "n_months": 84
+      }
+     },
+     "halves_enough_months": true
+    },
+    "P4": {
+     "sensors": [
+      "amsr2",
+      "windsat"
+     ],
+     "first": "2013-01",
+     "last": "2019-12",
+     "n_boxes": 1333,
+     "g45_n_boxes": 1269,
+     "anomaly_base_years": [
+      2013,
+      2019
+     ],
+     "pct": -0.530697839372255,
+     "ci95": 1.5484680091167355,
+     "n_months": 84,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P5": {
+     "sensors": [
+      "gmi",
+      "windsat"
+     ],
+     "first": "2014-03",
+     "last": "2019-12",
+     "n_boxes": 1333,
+     "g45_n_boxes": 1269,
+     "anomaly_base_years": [
+      2015,
+      2019
+     ],
+     "pct": 0.23957656650467146,
+     "ci95": 1.6430665816495413,
+     "n_months": 70,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    }
+   },
+   "annual": {
+    "P1": {
+     "sensors": [
+      "f17",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 1281,
+     "g45_n_boxes": 1269,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": -1.7546012306219625,
+     "ci95": 2.2548077100252293,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P2": {
+     "sensors": [
+      "amsr2",
+      "gmi"
+     ],
+     "first": "2014-03",
+     "last": "2022-12",
+     "n_boxes": 1348,
+     "g45_n_boxes": 1269,
+     "anomaly_base_years": [
+      2015,
+      2022
+     ],
+     "pct": 0.46688487831035863,
+     "ci95": 1.1430433234672213,
+     "n_months": 106,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P3": {
+     "sensors": [
+      "f17",
+      "windsat"
+     ],
+     "first": "2007-01",
+     "last": "2019-12",
+     "n_boxes": 1264,
+     "g45_n_boxes": 1269,
+     "anomaly_base_years": [
+      2007,
+      2019
+     ],
+     "pct": 1.3101060688526314,
+     "ci95": 1.178108810113755,
+     "n_months": 154,
+     "result": true,
+     "subperiods": {
+      "2007-2012": {
+       "pct": 3.389191683726509,
+       "ci95": 3.7181742603226304,
+       "n_months": 70
+      },
+      "2013-2019": {
+       "pct": -1.584847289878905,
+       "ci95": 2.4106516439798824,
+       "n_months": 84
+      }
+     },
+     "halves_enough_months": true
+    },
+    "P4": {
+     "sensors": [
+      "amsr2",
+      "windsat"
+     ],
+     "first": "2013-01",
+     "last": "2019-12",
+     "n_boxes": 1333,
+     "g45_n_boxes": 1269,
+     "anomaly_base_years": [
+      2013,
+      2019
+     ],
+     "pct": -0.5417493298555756,
+     "ci95": 2.766886169479737,
+     "n_months": 84,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    },
+    "P5": {
+     "sensors": [
+      "gmi",
+      "windsat"
+     ],
+     "first": "2014-03",
+     "last": "2019-12",
+     "n_boxes": 1333,
+     "g45_n_boxes": 1269,
+     "anomaly_base_years": [
+      2015,
+      2019
+     ],
+     "pct": 0.08934108826912344,
+     "ci95": 3.9225994383097382,
+     "n_months": 70,
+     "result": true,
+     "subperiods": {},
+     "halves_enough_months": null
+    }
+   },
+   "P6": {
+    "pct": -1.793626159673105,
+    "ci95": 1.356170487480027
+   }
+  }
+ }
+}

@@ -1,0 +1,68 @@
+{
+ "n_granule_files": 2204,
+ "n_footprints": 3507382,
+ "n_bin_days": 76398,
+ "n_low_footprints": 3261173,
+ "n_dcc_footprints": 246209,
+ "years": [
+  2018,
+  2025
+ ],
+ "low_Q645": {
+  "pct_per_decade": -1.8019651108531245,
+  "ci95_pct_per_decade": [
+   -2.6298132120669644,
+   -1.323438427338004
+  ]
+ },
+ "low_Q858": {
+  "pct_per_decade": 0.7884971713503091,
+  "ci95_pct_per_decade": [
+   -0.7002540855515059,
+   1.9640188039757334
+  ]
+ },
+ "low_A": {
+  "pct_per_decade": -1.805325823632368,
+  "ci95_pct_per_decade": [
+   -2.449486492808143,
+   -1.3867318250957508
+  ]
+ },
+ "dcc_Q645": {
+  "pct_per_decade": -1.9931874433611603,
+  "ci95_pct_per_decade": [
+   -2.835579430339393,
+   -1.400254451287638
+  ]
+ },
+ "dcc_Q858": {
+  "pct_per_decade": 0.3882166728086263,
+  "ci95_pct_per_decade": [
+   -0.7321527633826935,
+   1.2847986736999775
+  ]
+ },
+ "dcc_A": {
+  "pct_per_decade": -1.907596520651146,
+  "ci95_pct_per_decade": [
+   -2.6421564482003883,
+   -1.2565668508512255
+  ]
+ },
+ "diff_Q645": {
+  "pct_per_decade": 0.19122233250803586,
+  "ci95_pct_per_decade": [
+   -0.39546018928007487,
+   0.6614109433718219
+  ]
+ },
+ "diff_Q858": {
+  "pct_per_decade": 0.4002804985416827,
+  "ci95_pct_per_decade": [
+   -0.21249291624630673,
+   0.9323886431745365
+  ]
+ },
+ "decision_hint": "no low-cloud-specific darkening detected relative to DCC"
+}

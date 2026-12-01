@@ -1,0 +1,700 @@
+{
+ "stage": "run",
+ "command": "python scripts/g48_scarab_ceres.py run",
+ "exit_code": 1,
+ "stopped_by_registered_hour_check": "hour check failed in 2021-10: argmax k = 1, corr = {'-2': 0.21488870598033977, '-1': 0.35100756772811387, '0': 0.4720202905495003, '1': 0.48347759497928655, '2': 0.42872624150449046}. Run stopped (registered).",
+ "months_processed_before_stop": [
+  {
+   "month": "2012-01",
+   "days": 31,
+   "n_valid": 1222831,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2012-02",
+   "days": 29,
+   "n_valid": 1160320,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2012-03",
+   "days": 31,
+   "n_valid": 1221298,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2012-04",
+   "days": 21,
+   "n_valid": 826824,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2012-05",
+   "days": 29,
+   "n_valid": 1035635,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2012-06",
+   "days": 30,
+   "n_valid": 1280240,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2012-07",
+   "days": 31,
+   "n_valid": 1288844,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2012-08",
+   "days": 31,
+   "n_valid": 1272396,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2012-09",
+   "days": 30,
+   "n_valid": 1246421,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2012-10",
+   "days": 28,
+   "n_valid": 1126074,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2012-11",
+   "days": 26,
+   "n_valid": 1033142,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2012-12",
+   "days": 31,
+   "n_valid": 1308008,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2013-01",
+   "days": 31,
+   "n_valid": 1286196,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2013-02",
+   "days": 28,
+   "n_valid": 1175258,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2013-03",
+   "days": 31,
+   "n_valid": 1278085,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2013-04",
+   "days": 30,
+   "n_valid": 1243468,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2013-05",
+   "days": 31,
+   "n_valid": 1207444,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2013-06",
+   "days": 30,
+   "n_valid": 1215117,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2013-07",
+   "days": 31,
+   "n_valid": 1241369,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2013-08",
+   "days": 31,
+   "n_valid": 1254667,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2013-09",
+   "days": 24,
+   "n_valid": 883152,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2013-10",
+   "days": 31,
+   "n_valid": 1054999,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2013-11",
+   "days": 30,
+   "n_valid": 947755,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2013-12",
+   "days": 31,
+   "n_valid": 1199759,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2014-01",
+   "days": 31,
+   "n_valid": 1246481,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2014-02",
+   "days": 28,
+   "n_valid": 1138819,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2014-03",
+   "days": 31,
+   "n_valid": 1286480,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2014-04",
+   "days": 30,
+   "n_valid": 1225944,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2014-05",
+   "days": 31,
+   "n_valid": 1264353,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2014-06",
+   "days": 30,
+   "n_valid": 1187994,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2014-07",
+   "days": 31,
+   "n_valid": 1284025,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2014-08",
+   "days": 31,
+   "n_valid": 1230093,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2014-09",
+   "days": 30,
+   "n_valid": 1286091,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2014-10",
+   "days": 31,
+   "n_valid": 1293141,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2014-11",
+   "days": 30,
+   "n_valid": 1241208,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2014-12",
+   "days": 31,
+   "n_valid": 1256124,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2015-01",
+   "days": 31,
+   "n_valid": 1297471,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2015-02",
+   "days": 28,
+   "n_valid": 1154572,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2015-03",
+   "days": 31,
+   "n_valid": 1276426,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2015-04",
+   "days": 30,
+   "n_valid": 1219394,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2015-05",
+   "days": 31,
+   "n_valid": 1244629,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2015-06",
+   "days": 30,
+   "n_valid": 1161592,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2015-07",
+   "days": 31,
+   "n_valid": 1186858,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2015-08",
+   "days": 31,
+   "n_valid": 1244356,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2015-09",
+   "days": 30,
+   "n_valid": 821942,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2015-10",
+   "days": 31,
+   "n_valid": 919353,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2015-11",
+   "days": 29,
+   "n_valid": 921214,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2015-12",
+   "days": 31,
+   "n_valid": 1196507,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2016-01",
+   "days": 31,
+   "n_valid": 1057342,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2016-02",
+   "days": 29,
+   "n_valid": 1100934,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2016-03",
+   "days": 31,
+   "n_valid": 1130949,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2016-04",
+   "days": 30,
+   "n_valid": 1114369,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2016-05",
+   "days": 29,
+   "n_valid": 1028660,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2016-06",
+   "days": 30,
+   "n_valid": 1120005,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2016-07",
+   "days": 31,
+   "n_valid": 1220909,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2016-08",
+   "days": 31,
+   "n_valid": 1205305,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2016-09",
+   "days": 30,
+   "n_valid": 1107467,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2016-10",
+   "days": 31,
+   "n_valid": 1245459,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2016-11",
+   "days": 30,
+   "n_valid": 1144704,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2016-12",
+   "days": 31,
+   "n_valid": 1092832,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2017-01",
+   "days": 28,
+   "n_valid": 1081564,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2017-02",
+   "days": 28,
+   "n_valid": 1045373,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2017-03",
+   "days": 29,
+   "n_valid": 1123744,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2017-04",
+   "days": 29,
+   "n_valid": 1054007,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2017-05",
+   "days": 31,
+   "n_valid": 1081651,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2017-06",
+   "days": 30,
+   "n_valid": 1131751,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2017-07",
+   "days": 30,
+   "n_valid": 1154345,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2017-08",
+   "days": 31,
+   "n_valid": 1203065,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2017-09",
+   "days": 30,
+   "n_valid": 1186748,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2017-10",
+   "days": 30,
+   "n_valid": 1166419,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2017-11",
+   "days": 30,
+   "n_valid": 1162444,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2017-12",
+   "days": 31,
+   "n_valid": 1119259,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2018-01",
+   "days": 31,
+   "n_valid": 1213611,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2018-02",
+   "days": 28,
+   "n_valid": 1052772,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2018-03",
+   "days": 26,
+   "n_valid": 784644,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2018-04",
+   "days": 30,
+   "n_valid": 1137956,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2018-05",
+   "days": 31,
+   "n_valid": 1225351,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2018-06",
+   "days": 30,
+   "n_valid": 1112476,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2018-07",
+   "days": 31,
+   "n_valid": 1158636,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2018-08",
+   "days": 31,
+   "n_valid": 890005,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2018-09",
+   "days": 30,
+   "n_valid": 1189745,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2018-10",
+   "days": 31,
+   "n_valid": 1211923,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2018-11",
+   "days": 13,
+   "n_valid": 324491,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2018-12",
+   "days": 12,
+   "n_valid": 170237,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2019-01",
+   "days": 2,
+   "n_valid": 702,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2019-03",
+   "days": 12,
+   "n_valid": 120374,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2019-04",
+   "days": 27,
+   "n_valid": 338785,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2019-05",
+   "days": 31,
+   "n_valid": 356376,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2019-06",
+   "days": 22,
+   "n_valid": 137747,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2019-07",
+   "days": 11,
+   "n_valid": 108612,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2019-09",
+   "days": 26,
+   "n_valid": 330877,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2019-10",
+   "days": 31,
+   "n_valid": 334036,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2019-11",
+   "days": 30,
+   "n_valid": 354919,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2019-12",
+   "days": 31,
+   "n_valid": 251751,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2020-01",
+   "days": 31,
+   "n_valid": 342476,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2020-02",
+   "days": 29,
+   "n_valid": 271031,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2020-03",
+   "days": 31,
+   "n_valid": 249021,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2020-04",
+   "days": 30,
+   "n_valid": 265905,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2020-05",
+   "days": 31,
+   "n_valid": 269747,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2020-06",
+   "days": 29,
+   "n_valid": 186614,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2020-07",
+   "days": 27,
+   "n_valid": 220675,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2020-08",
+   "days": 28,
+   "n_valid": 158631,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2020-09",
+   "days": 29,
+   "n_valid": 202805,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2020-10",
+   "days": 27,
+   "n_valid": 103067,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2020-11",
+   "days": 30,
+   "n_valid": 139098,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2020-12",
+   "days": 29,
+   "n_valid": 140209,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2021-01",
+   "days": 31,
+   "n_valid": 124504,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2021-02",
+   "days": 28,
+   "n_valid": 113355,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2021-03",
+   "days": 30,
+   "n_valid": 96728,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2021-04",
+   "days": 23,
+   "n_valid": 67332,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2021-05",
+   "days": 27,
+   "n_valid": 124602,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2021-06",
+   "days": 29,
+   "n_valid": 36389,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2021-07",
+   "days": 26,
+   "n_valid": 72923,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2021-08",
+   "days": 25,
+   "n_valid": 47952,
+   "hour_argmax_k": 0
+  },
+  {
+   "month": "2021-09",
+   "days": 24,
+   "n_valid": 46932,
+   "hour_argmax_k": 0
+  }
+ ],
+ "computed": "no trend, step, T, C1/C2 or verdict (the run stops before the statistics)",
+ "peak_rss_kb": 588044
+}

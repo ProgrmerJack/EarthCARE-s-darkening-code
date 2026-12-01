@@ -1,0 +1,27 @@
+{
+ "utc": "2026-10-30T13:49:33Z",
+ "command": "scripts/g1c_gerb_test.py",
+ "python": "3.13.17",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "04782429de2476c4b318cf75549385a6ad3ca88d",
+ "git_dirty": true,
+ "inputs": {
+  "gerb": "data/extract/gerb_{g2,g1,g4}",
+  "ssf": "data/extract/ssf_*"
+ },
+ "seed": 20261029,
+ "n_boot": 1000,
+ "filters": {
+  "max_dt_s": 600.0,
+  "max_dist_km": 25.0,
+  "max_gerb_vza": 70.0,
+  "cloud_cover_min": 0.95,
+  "clear_cover_max": 0.05
+ }
+}

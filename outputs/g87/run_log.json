@@ -1,0 +1,27 @@
+{
+ "utc": "2026-11-24T15:29:34Z",
+ "command": "scripts/g87_nd_regimes.py run",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "7dd45ad3e53a7ef1c0f0f094ed661aac0120bb93",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/extract/myd08_m3",
+   "data/extract/mod08_m3",
+   "data/extract/cldprop_aqua",
+   "data/extract/cldprop_snpp",
+   "data/extract/cldprop_n20",
+   "outputs/g87/regimes.nc",
+   "data/raw/edgar_htap_v32_so2"
+  ]
+ },
+ "seed": 87,
+ "inflation": 1.5
+}

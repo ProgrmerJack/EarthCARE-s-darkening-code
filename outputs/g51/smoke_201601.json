@@ -1,0 +1,493 @@
+{
+ "month": "201601",
+ "dates": [
+  "20160101",
+  "20160108",
+  "20160115",
+  "20160122"
+ ],
+ "pos_used_for_trend": "toa",
+ "pairs": {
+  "same_toa": {
+   "aqua_20160101": {
+    "ocean": 450,
+    "land": 43,
+    "n_scarab_ok": 293578,
+    "n_ceres_ok": 33593
+   },
+   "aqua_20160108": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 229940,
+    "n_ceres_ok": 0
+   },
+   "aqua_20160115": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 169073,
+    "n_ceres_ok": 0
+   },
+   "aqua_20160122": {
+    "ocean": 3,
+    "land": 1,
+    "n_scarab_ok": 263653,
+    "n_ceres_ok": 18755
+   },
+   "terra_20160101": {
+    "ocean": 1135,
+    "land": 116,
+    "n_scarab_ok": 293578,
+    "n_ceres_ok": 37963
+   },
+   "terra_20160108": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 229940,
+    "n_ceres_ok": 37013
+   },
+   "terra_20160115": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 169073,
+    "n_ceres_ok": 33091
+   },
+   "terra_20160122": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 263653,
+    "n_ceres_ok": 5422
+   }
+  },
+  "same_sfc": {
+   "aqua_20160101": {
+    "ocean": 453,
+    "land": 44,
+    "n_scarab_ok": 293578,
+    "n_ceres_ok": 33593
+   },
+   "aqua_20160108": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 229940,
+    "n_ceres_ok": 0
+   },
+   "aqua_20160115": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 169073,
+    "n_ceres_ok": 0
+   },
+   "aqua_20160122": {
+    "ocean": 3,
+    "land": 1,
+    "n_scarab_ok": 263653,
+    "n_ceres_ok": 18755
+   },
+   "terra_20160101": {
+    "ocean": 1151,
+    "land": 113,
+    "n_scarab_ok": 293578,
+    "n_ceres_ok": 37963
+   },
+   "terra_20160108": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 229940,
+    "n_ceres_ok": 37013
+   },
+   "terra_20160115": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 169073,
+    "n_ceres_ok": 33091
+   },
+   "terra_20160122": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 263653,
+    "n_ceres_ok": 5422
+   }
+  },
+  "flip_toa": {
+   "aqua_20160101": {
+    "ocean": 202,
+    "land": 33,
+    "n_scarab_ok": 293578,
+    "n_ceres_ok": 33593
+   },
+   "aqua_20160108": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 229940,
+    "n_ceres_ok": 0
+   },
+   "aqua_20160115": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 169073,
+    "n_ceres_ok": 0
+   },
+   "aqua_20160122": {
+    "ocean": 17,
+    "land": 0,
+    "n_scarab_ok": 263653,
+    "n_ceres_ok": 18755
+   },
+   "terra_20160101": {
+    "ocean": 534,
+    "land": 13,
+    "n_scarab_ok": 293578,
+    "n_ceres_ok": 37963
+   },
+   "terra_20160108": {
+    "ocean": 156,
+    "land": 43,
+    "n_scarab_ok": 229940,
+    "n_ceres_ok": 37013
+   },
+   "terra_20160115": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 169073,
+    "n_ceres_ok": 33091
+   },
+   "terra_20160122": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 263653,
+    "n_ceres_ok": 5422
+   }
+  },
+  "flip_sfc": {
+   "aqua_20160101": {
+    "ocean": 197,
+    "land": 33,
+    "n_scarab_ok": 293578,
+    "n_ceres_ok": 33593
+   },
+   "aqua_20160108": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 229940,
+    "n_ceres_ok": 0
+   },
+   "aqua_20160115": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 169073,
+    "n_ceres_ok": 0
+   },
+   "aqua_20160122": {
+    "ocean": 21,
+    "land": 0,
+    "n_scarab_ok": 263653,
+    "n_ceres_ok": 18755
+   },
+   "terra_20160101": {
+    "ocean": 535,
+    "land": 17,
+    "n_scarab_ok": 293578,
+    "n_ceres_ok": 37963
+   },
+   "terra_20160108": {
+    "ocean": 141,
+    "land": 40,
+    "n_scarab_ok": 229940,
+    "n_ceres_ok": 37013
+   },
+   "terra_20160115": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 169073,
+    "n_ceres_ok": 33091
+   },
+   "terra_20160122": {
+    "ocean": 0,
+    "land": 0,
+    "n_scarab_ok": 263653,
+    "n_ceres_ok": 5422
+   }
+  }
+ },
+ "geometry": {
+  "same_toa": {
+   "aqua_ocean": {
+    "n": 453,
+    "corr_r": 0.9803348512045335,
+    "sum_rS_over_sum_rC": 1.0445841714209432,
+    "mean_rS_over_rC": 1.1238223278866584
+   },
+   "aqua_land": {
+    "n": 44,
+    "corr_r": 0.8909596746789458,
+    "sum_rS_over_sum_rC": 0.9839494490835028,
+    "mean_rS_over_rC": 0.9980167178420978
+   },
+   "terra_ocean": {
+    "n": 1135,
+    "corr_r": 0.9699147536669681,
+    "sum_rS_over_sum_rC": 1.0344750417777528,
+    "mean_rS_over_rC": 1.096111402634277
+   },
+   "terra_land": {
+    "n": 116,
+    "corr_r": 0.9853007140252702,
+    "sum_rS_over_sum_rC": 1.0196484024521693,
+    "mean_rS_over_rC": 1.027094919069806
+   },
+   "both_ocean": {
+    "n": 1588,
+    "corr_r": 0.9745016836186902,
+    "sum_rS_over_sum_rC": 1.037595883701331,
+    "mean_rS_over_rC": 1.1040163454172298
+   },
+   "both_land": {
+    "n": 160,
+    "corr_r": 0.9782033354399501,
+    "sum_rS_over_sum_rC": 1.010736646482227,
+    "mean_rS_over_rC": 1.0190984137321863
+   }
+  },
+  "same_sfc": {
+   "aqua_ocean": {
+    "n": 456,
+    "corr_r": 0.9848724916248012,
+    "sum_rS_over_sum_rC": 1.0439324151628937,
+    "mean_rS_over_rC": 1.1198978816915355
+   },
+   "aqua_land": {
+    "n": 45,
+    "corr_r": 0.8377860506260683,
+    "sum_rS_over_sum_rC": 0.9780728942178445,
+    "mean_rS_over_rC": 0.9905989741926841
+   },
+   "terra_ocean": {
+    "n": 1151,
+    "corr_r": 0.9715386822981235,
+    "sum_rS_over_sum_rC": 1.029043980245139,
+    "mean_rS_over_rC": 1.0844921475434501
+   },
+   "terra_land": {
+    "n": 113,
+    "corr_r": 0.992291252161871,
+    "sum_rS_over_sum_rC": 1.0152473873598626,
+    "mean_rS_over_rC": 1.0292139165524041
+   },
+   "both_ocean": {
+    "n": 1607,
+    "corr_r": 0.9772009449048163,
+    "sum_rS_over_sum_rC": 1.033527680129366,
+    "mean_rS_over_rC": 1.0945388275506232
+   },
+   "both_land": {
+    "n": 158,
+    "corr_r": 0.9816735963332008,
+    "sum_rS_over_sum_rC": 1.0053410677122914,
+    "mean_rS_over_rC": 1.0182159899309648
+   }
+  },
+  "flip_toa": {
+   "aqua_ocean": {
+    "n": 219,
+    "corr_r": 0.9916310171307294,
+    "sum_rS_over_sum_rC": 1.0785873648794126,
+    "mean_rS_over_rC": 1.1937977548719518
+   },
+   "aqua_land": {
+    "n": 33,
+    "corr_r": 0.9174305700976823,
+    "sum_rS_over_sum_rC": 0.8923251461005586,
+    "mean_rS_over_rC": 0.900235881184731
+   },
+   "terra_ocean": {
+    "n": 690,
+    "corr_r": 0.9434643769971681,
+    "sum_rS_over_sum_rC": 1.0198165244095243,
+    "mean_rS_over_rC": 1.0611030554773122
+   },
+   "terra_land": {
+    "n": 56,
+    "corr_r": 0.7823346511702916,
+    "sum_rS_over_sum_rC": 1.1544174536521372,
+    "mean_rS_over_rC": 1.1965565082485174
+   },
+   "both_ocean": {
+    "n": 909,
+    "corr_r": 0.9794666868672036,
+    "sum_rS_over_sum_rC": 1.041493841590416,
+    "mean_rS_over_rC": 1.0930724054964827
+   },
+   "both_land": {
+    "n": 89,
+    "corr_r": 0.7535677283384596,
+    "sum_rS_over_sum_rC": 1.047619025802901,
+    "mean_rS_over_rC": 1.0866848150675628
+   }
+  },
+  "flip_sfc": {
+   "aqua_ocean": {
+    "n": 218,
+    "corr_r": 0.9919449896810426,
+    "sum_rS_over_sum_rC": 1.0603047103330039,
+    "mean_rS_over_rC": 1.1676617434757686
+   },
+   "aqua_land": {
+    "n": 33,
+    "corr_r": 0.9081854185540188,
+    "sum_rS_over_sum_rC": 0.8833100060435309,
+    "mean_rS_over_rC": 0.8964269978263594
+   },
+   "terra_ocean": {
+    "n": 676,
+    "corr_r": 0.9435586716457162,
+    "sum_rS_over_sum_rC": 1.029311061728172,
+    "mean_rS_over_rC": 1.0622139397507204
+   },
+   "terra_land": {
+    "n": 57,
+    "corr_r": 0.7513556806586144,
+    "sum_rS_over_sum_rC": 1.081067731336442,
+    "mean_rS_over_rC": 1.1359273518714565
+   },
+   "both_ocean": {
+    "n": 894,
+    "corr_r": 0.9822924159048438,
+    "sum_rS_over_sum_rC": 1.0414628067541558,
+    "mean_rS_over_rC": 1.0879271625830027
+   },
+   "both_land": {
+    "n": 90,
+    "corr_r": 0.7570885914383766,
+    "sum_rS_over_sum_rC": 1.0025146191123302,
+    "mean_rS_over_rC": 1.0481105553882542
+   }
+  }
+ },
+ "time_check": {
+  "same": {
+   "n": 1748,
+   "dt_mean_s": -76.68582620064235,
+   "dt_abs_mean_s": 424.5921293952645,
+   "dt_pctl_abs_s_50_95_100": [
+    460.435586810112,
+    741.6807019233703,
+    899.9523015022278
+   ],
+   "km_mean": 8.673612862222518,
+   "dvza_mean": -0.02964078262448311,
+   "dsza_mean": -0.6228168606758118,
+   "draa_mean": 5.699656963348389,
+   "dt_mean_by_pixel_index_quintile_s": [
+    -105.86886474055213,
+    -72.9404738592723,
+    -37.926960786797366,
+    -68.66963720931422,
+    -85.29342369594528
+   ],
+   "dt_mean_by_sat_s": {
+    "aqua": -584.834146833036,
+    "terra": 125.1924434670632
+   }
+  },
+  "flip": {
+   "n": 998,
+   "dt_mean_s": 37.89260136101671,
+   "dt_abs_mean_s": 363.16856859442225,
+   "dt_pctl_abs_s_50_95_100": [
+    349.2881681919098,
+    818.8893315076828,
+    899.161527633667
+   ],
+   "km_mean": 8.550956645297955,
+   "dvza_mean": -0.0020799427293241024,
+   "dsza_mean": -0.46349650621414185,
+   "draa_mean": 4.929689407348633,
+   "dt_mean_by_pixel_index_quintile_s": [
+    83.30157858022937,
+    403.99536999293736,
+    27.849733570618415,
+    -30.395216586123937,
+    260.04608757387507
+   ],
+   "dt_mean_by_sat_s": {
+    "aqua": -303.7916147491289,
+    "terra": 153.31407918910878
+   }
+  }
+ },
+ "levels": {},
+ "ceres_rad_flags_top8_among_valid_footprints": {
+  "aqua": {
+   "0": 52348
+  },
+  "terra": {
+   "0": 112797,
+   "12582944": 510,
+   "12583040": 182
+  }
+ },
+ "scarab_orbits_dropped_by_P2": {
+  "20160101": 0,
+  "20160108": 0,
+  "20160115": 0,
+  "20160122": 0
+ },
+ "pixel_time_rule": {
+  "available": true,
+  "l1a2_first_pixel_minus_posix_s": {
+   "mean": 0.7952732614331984,
+   "min": 0.7824380397796631,
+   "max": 0.8080379962921143
+  },
+  "scan_period_s": [
+   5.999300003051758,
+   6.000499963760376
+  ],
+  "n_scans": 1143,
+  "pixel_interval_assumed_s": 0.0625,
+  "span_of_51_pixels_s": 3.125,
+  "note": "L1A2 has no per-pixel times; the per-pixel interval is assumed, its error (< 3.2 s) is negligible against the 15 min window"
+ },
+ "raa_physical_check": {
+  "scarab": {
+   "n": 20000,
+   "median_abs_RAA_minus_phys": 33.92883400105828,
+   "median_abs_180minusRAA_minus_phys": 0.12006612187579435,
+   "n_nan": 34
+  },
+  "aqua": {
+   "n": 10000,
+   "median_abs_RAA_minus_phys": 120.62092503712827,
+   "median_abs_180minusRAA_minus_phys": 0.004832910656929812,
+   "n_nan": 0
+  },
+  "terra": {
+   "n": 20000,
+   "median_abs_RAA_minus_phys": 135.19525605286913,
+   "median_abs_180minusRAA_minus_phys": 0.003037767910647915,
+   "n_nan": 0
+  }
+ },
+ "ceres_insol_over_S0_cos_f": {
+  "mean": 1.0002211427953855,
+  "p1_p99": [
+   0.9999629718725603,
+   1.000357101239279
+  ]
+ },
+ "convention": {
+  "convention": "same",
+  "position": "toa",
+  "corr_ocean_both_reported": {
+   "same": 0.9745016836186902,
+   "flip": 0.9794666868672036
+  },
+  "definitional_test_median_fold_mismatch_deg": {
+   "scarab": 0.12006612187579435,
+   "aqua": 0.004832910656929812,
+   "terra": 0.003037767910647915
+  },
+  "definitional_test_passed": true,
+  "rule": "G51 correction item 1: convention fixed to 'same'; supported by the definitional test fold(RAA) = 180 - fold(VAA - solar azimuth) (median mismatch < 1 deg for each instrument); the correlations of both conventions are reported only"
+ }
+}

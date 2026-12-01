@@ -1,0 +1,51 @@
+{
+ "utc": "2026-11-24T11:02:13Z",
+ "command": "scripts/g75_scarab_sun_angle_transfer.py --workers 4",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "b5e8c3d10401b6d9509fa15ad671f5a2a06b6b0f",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/extract/scarab_l2b",
+   "data/extract/ssf1deg_hour_terra",
+   "data/extract/ssf1deg_hour_aqua",
+   "data/extract/ssf1deg_hour_aqua_sh",
+   "outputs/g50p/scene.json",
+   "outputs/g50/orbit_median_lw.csv"
+  ]
+ },
+ "workers": 4,
+ "bins": [
+  [
+   0,
+   30
+  ],
+  [
+   30,
+   40
+  ],
+  [
+   40,
+   50
+  ],
+  [
+   50,
+   60
+  ],
+  [
+   60,
+   70
+  ],
+  [
+   70,
+   80
+  ]
+ ]
+}

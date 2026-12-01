@@ -1,0 +1,18 @@
+{
+ "utc": "2026-10-29T13:58:53Z",
+ "command": "scripts/p1c_cover_independent.py",
+ "python": "3.13.17",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "c7a48d364b4efdad8e72fbad2b2ffd6f3f17cbb7",
+ "git_dirty": true,
+ "inputs": {
+  "modis": "data/extract/myd08_m3x",
+  "ebaf": "data/raw/ceres_ebaf_ed4.2.1"
+ }
+}

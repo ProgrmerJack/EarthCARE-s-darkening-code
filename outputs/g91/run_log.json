@@ -1,0 +1,24 @@
+{
+ "utc": "2026-11-25T05:44:10Z",
+ "command": "scripts/g91_stabilisation.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "ed0c2b000fea98eea874a520b15b30c29fa273ff",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g5/ccf5.nc",
+   "outputs/g23/ccf_*.nc",
+   "outputs/g6/sonde_t700.json",
+   "outputs/g6b/cuon.json",
+   "data/extract/cmip6_ccf2d/*__ta.nc",
+   "EBAF Ed4.2.1"
+  ]
+ }
+}

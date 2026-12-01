@@ -1,0 +1,9 @@
+{
+ "observed_swcre_trend_absorbed_sign": 0.483772326838416,
+ "ci95": 0.18675190698946711,
+ "cover_driven_trend": -0.08754529408250905,
+ "cover_share": -0.18096383200469818,
+ "cloud_fraction_trend_per_dec": 0.0008204978591700501,
+ "cf_ci95": 0.0015273079366752143,
+ "note": "cover-driven estimate is an upper bound (interannual k absorbs co-varying brightness)"
+}

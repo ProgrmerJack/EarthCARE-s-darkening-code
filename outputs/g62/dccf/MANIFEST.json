@@ -1,0 +1,122 @@
+{
+ "ACCESS-CM2": {
+  "status": "ok",
+  "dgmst": 6.721925564304399,
+  "pi_window": "branch_time_in_parent",
+  "seconds": 870
+ },
+ "AWI-CM-1-1-MR": {
+  "status": "ok",
+  "dgmst": 5.470535410444938,
+  "pi_window": "branch_time_in_parent",
+  "seconds": 1274
+ },
+ "BCC-CSM2-MR": {
+  "status": "ok",
+  "dgmst": 4.980427010808171,
+  "pi_window": "branch_time_in_parent",
+  "seconds": 1057
+ },
+ "CAMS-CSM1-0": {
+  "status": "ok",
+  "dgmst": 4.175719959455023,
+  "pi_window": "branch_time_in_parent",
+  "seconds": 2213
+ },
+ "CESM2-WACCM": {
+  "status": "skipped",
+  "reason": "no abrupt-4xCO2 member with all variables"
+ },
+ "CNRM-CM6-1": {
+  "status": "ok",
+  "dgmst": 6.607062565816591,
+  "pi_window": "branch_time_in_parent",
+  "seconds": 706
+ },
+ "CNRM-ESM2-1": {
+  "status": "ok",
+  "dgmst": 6.172523064562597,
+  "pi_window": "branch_time_in_parent",
+  "seconds": 1057
+ },
+ "CanESM5": {
+  "status": "ok",
+  "dgmst": 7.949142053516766,
+  "pi_window": "branch_time_in_parent",
+  "seconds": 325
+ },
+ "CanESM5-CanOE": {
+  "status": "skipped",
+  "reason": "no abrupt-4xCO2 member with all variables"
+ },
+ "FGOALS-g3": {
+  "status": "skipped",
+  "reason": "no abrupt-4xCO2 member with all variables"
+ },
+ "GFDL-CM4": {
+  "status": "ok",
+  "dgmst": 5.856723824142819,
+  "pi_window": "branch_time_in_parent",
+  "seconds": 1093
+ },
+ "GFDL-ESM4": {
+  "status": "ok",
+  "dgmst": 4.154161511199732,
+  "pi_window": "branch_time_in_parent",
+  "seconds": 1150
+ },
+ "HadGEM3-GC31-LL": {
+  "status": "skipped",
+  "reason": "no piControl member with all variables"
+ },
+ "INM-CM4-8": {
+  "status": "ok",
+  "dgmst": 3.568103270748452,
+  "pi_window": "branch_time_in_parent",
+  "seconds": 976
+ },
+ "IPSL-CM6A-LR": {
+  "status": "failed",
+  "error": "ValueError: DEFECT piControl: 360 months of the window missing (first 1990-01)",
+  "trace": "in one\n    ep, gp, npn = epoch(cat, model, mem_p, \"piControl\", p0, p1, land)\n                  ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"scripts/fetch_cmip6_dccf.py\", line 106, in epoch\n    r = read_cached(cat, model, mem, exp, v, lo, hi)\n  File \"scripts/fetch_cmip6_dccf.py\", line 93, in read_cached\n    r = f2.read_one(store(cat, model, mem, v, exp), v, exp, lo, hi, latmax=90.0 if v == \"tas\" else f2.LATMAX)\n  File \"scripts/fetch_cmip6_ccf2d.py\", line 80, in read_one\n    raise ValueError(f\"DEFECT {exp}: {len(absent)} months of the window missing (first {absent[0] // 12}-{absent[0] % 12 + 1:02d})\")\nValueError: DEFECT piControl: 360 months of the window missing (first 1990-01)\n"
+ },
+ "KACE-1-0-G": {
+  "status": "failed",
+  "error": "ValueError: DEFECT piControl: 360 months of the window missing (first 2120-01)",
+  "trace": "in one\n    ep, gp, npn = epoch(cat, model, mem_p, \"piControl\", p0, p1, land)\n                  ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"scripts/fetch_cmip6_dccf.py\", line 106, in epoch\n    r = read_cached(cat, model, mem, exp, v, lo, hi)\n  File \"scripts/fetch_cmip6_dccf.py\", line 93, in read_cached\n    r = f2.read_one(store(cat, model, mem, v, exp), v, exp, lo, hi, latmax=90.0 if v == \"tas\" else f2.LATMAX)\n  File \"scripts/fetch_cmip6_ccf2d.py\", line 80, in read_one\n    raise ValueError(f\"DEFECT {exp}: {len(absent)} months of the window missing (first {absent[0] // 12}-{absent[0] % 12 + 1:02d})\")\nValueError: DEFECT piControl: 360 months of the window missing (first 2120-01)\n"
+ },
+ "MIROC-ES2L": {
+  "status": "ok",
+  "dgmst": 4.122036603111212,
+  "pi_window": "branch_time_in_parent",
+  "seconds": 393
+ },
+ "MIROC6": {
+  "status": "ok",
+  "dgmst": 4.027837559294653,
+  "pi_window": "branch_time_in_parent",
+  "seconds": 671
+ },
+ "MPI-ESM1-2-HR": {
+  "status": "ok",
+  "dgmst": 4.8771081837979295,
+  "pi_window": "branch_time_in_parent",
+  "seconds": 965
+ },
+ "MPI-ESM1-2-LR": {
+  "status": "ok",
+  "dgmst": 4.934224579678698,
+  "pi_window": "branch_time_in_parent",
+  "seconds": 598
+ },
+ "MRI-ESM2-0": {
+  "status": "ok",
+  "dgmst": 4.848719747487678,
+  "pi_window": "branch_time_in_parent",
+  "seconds": 760
+ },
+ "UKESM1-0-LL": {
+  "status": "skipped",
+  "reason": "no piControl member with all variables"
+ }
+}

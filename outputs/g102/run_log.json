@@ -1,0 +1,29 @@
+{
+ "utc": "2026-11-28T10:31:09Z",
+ "command": "scripts/g102_ro_step.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "4dd677dc001c08239861a062158f17a3cd701551",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "UCAR CDAAC gridded RO CDR 2026-08 (Temp, counts)",
+   "ERA5/MERRA-2/JRA-3Q T 300/200/100 hPa (G99 loaders)",
+   "ERA5 LSM"
+  ]
+ },
+ "pairs": {
+  "300": 9.2,
+  "200": 11.8,
+  "100": 16.2
+ },
+ "mincount": 10,
+ "minfrac": 0.8,
+ "seed": 102
+}

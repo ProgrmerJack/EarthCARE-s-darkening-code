@@ -1,0 +1,27 @@
+{
+ "utc": "2026-11-12T20:29:48Z",
+ "command": "scripts/g38_ice_pattern_controls.py run --workers 6",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "a2b0857c0d22f165f0791d4fadb02626d60e2e31",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g5/ccf5.nc",
+   "outputs/g5/target5.nc",
+   "outputs/g34/ice_and_evenness.json",
+   "data/raw/oisst_icec",
+   "data/raw/ceres_ebaf_ed4.2.1",
+   "data/raw/era5_monthly"
+  ]
+ },
+ "stage": "run",
+ "wall_seconds": 49.07944869995117,
+ "workers": 6
+}

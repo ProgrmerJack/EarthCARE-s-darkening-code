@@ -1,0 +1,73 @@
+{
+ "item1_g42_reproduced": {
+  "40-60S": {
+   "delta_alpha": -0.0029852105268479145,
+   "committed": -0.0029852105268479145,
+   "delta_F_op": 0.011636880334158987,
+   "committed_F": 0.011636880334158987,
+   "passed": true
+  },
+  "20-40S": {
+   "delta_alpha": -0.001677094977699438,
+   "committed": -0.001677094977699438,
+   "delta_F_op": 0.010200290636456662,
+   "committed_F": 0.010200290636456662,
+   "passed": true
+  },
+  "20S-20N": {
+   "delta_alpha": -0.0022838182025326148,
+   "committed": -0.0022838182025326148,
+   "delta_F_op": 0.0026069814934601985,
+   "committed_F": 0.0026069814934601985,
+   "passed": true
+  },
+  "20-40N": {
+   "delta_alpha": -0.00694455274775937,
+   "committed": -0.00694455274775937,
+   "delta_F_op": -0.004780576636111588,
+   "committed_F": -0.004780576636111588,
+   "passed": true
+  },
+  "40-60N": {
+   "delta_alpha": -0.006224141953247787,
+   "committed": -0.006224141953247787,
+   "delta_F_op": 0.0022845135349800283,
+   "committed_F": 0.0022845135349800283,
+   "passed": true
+  },
+  "60S-60N": {
+   "delta_alpha": -0.0030454783166015366,
+   "committed": -0.0030454783166015366,
+   "delta_F_op": 0.006125218109449807,
+   "committed_F": 0.006125218109449807,
+   "passed": true
+  },
+  "proxy_60S_60N": {
+   "step": 0.004233051529896403,
+   "ci95": 0.00543609925661321,
+   "review_value": 0.0042,
+   "passed": true
+  }
+ },
+ "imager_means_60S_60N": {
+  "myd08_m3": {
+   "day": 0.6780391372331486,
+   "daynight": 0.688296546904001,
+   "missing_months": []
+  },
+  "mod08_m3": {
+   "day": 0.6802999100817229,
+   "daynight": 0.6803910320613844,
+   "missing_months": []
+  },
+  "ebaf_cldarea": 0.6773425032888172
+ },
+ "imager_scale_plausible": true,
+ "item2_synthetic": {
+  "trials": 500,
+  "share_both": 1.0,
+  "share_imager_only": 0.974,
+  "passed": true
+ },
+ "passed": true
+}

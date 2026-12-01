@@ -1,0 +1,53 @@
+{
+ "ceppi2026_global": {
+  "slope": 0.452646069157566,
+  "se": 0.09109993503455775,
+  "ci95": 0.18015332183999552,
+  "n": 252,
+  "r1": 0.2916559798866038,
+  "n_eff": 138.19677673326518,
+  "period": [
+   "2003-07",
+   "2024-06"
+  ],
+  "domain": "global",
+  "published": 0.44,
+  "source": "Ceppi et al. 2026 ACP 26:4153, Sect. 2",
+  "within_tolerance": 1.0,
+  "n_months": 252
+ },
+ "yuan2026_global": {
+  "slope": 0.517372154574754,
+  "se": 0.08786175219039179,
+  "ci95": 0.17369571062597727,
+  "n": 252,
+  "r1": 0.2756602548296248,
+  "n_eff": 143.0895217530419,
+  "period": [
+   "2003-01",
+   "2023-12"
+  ],
+  "domain": "global",
+  "published": 0.51,
+  "source": "Yuan et al. 2026 NatComm 17:6322, Introduction",
+  "within_tolerance": 1.0,
+  "n_months": 252
+ },
+ "yuan2026_ocean60": {
+  "slope": 0.6440950149469885,
+  "se": 0.10219542323146795,
+  "ci95": 0.2019482080306801,
+  "n": 252,
+  "r1": 0.25304677083295296,
+  "n_eff": 150.21962318690626,
+  "period": [
+   "2003-01",
+   "2023-12"
+  ],
+  "domain": "ocean60",
+  "published": 0.63,
+  "source": "Yuan et al. 2026 NatComm 17:6322, Results (0.63 +- 0.25, 95%)",
+  "within_tolerance": 1.0,
+  "n_months": 252
+ }
+}

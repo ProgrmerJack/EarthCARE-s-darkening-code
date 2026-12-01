@@ -1,0 +1,208 @@
+{
+ "SH_42.5-57.5S": {
+  "base_residual_mean": 1.0804605217137722,
+  "g13_residual_same_boxes": 1.0804605219648613,
+  "MCAO": {
+   "residual_mean": 1.0590754856802915,
+   "reduction_fraction_mean": 0.020938115674642696,
+   "reduction_abs_p10_p90": [
+    0.0004855013131325192,
+    0.040124879336919994
+   ],
+   "cv_skill_change": 0.007427196311199112,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "sea_salt": {
+   "residual_mean": 1.1547172644023096,
+   "reduction_fraction_mean": -0.07052591156953522,
+   "reduction_abs_p10_p90": [
+    -0.2453969181424694,
+    0.06093816795696805
+   ],
+   "cv_skill_change": 0.009290697799107149,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "dust": {
+   "residual_mean": 0.996202805852836,
+   "reduction_fraction_mean": 0.07956020641588851,
+   "reduction_abs_p10_p90": [
+    0.04050559944622956,
+    0.14277087079064454
+   ],
+   "cv_skill_change": -0.0021119541549972642,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "chl": {
+   "residual_mean": 1.050531667797563,
+   "reduction_fraction_mean": 0.027321368955643195,
+   "reduction_abs_p10_p90": [
+    -0.0005818750095065717,
+    0.04988843695623446
+   ],
+   "cv_skill_change": -0.005023935320181375,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "OM": {
+   "residual_mean": 0.9924346215454256,
+   "reduction_fraction_mean": 0.08211223658270227,
+   "reduction_abs_p10_p90": [
+    0.06479102429672523,
+    0.11837536687652828
+   ],
+   "cv_skill_change": -0.0008812755133490238,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "BC": {
+   "residual_mean": 0.9985827382926081,
+   "reduction_fraction_mean": 0.07950665625480452,
+   "reduction_abs_p10_p90": [
+    -0.06868735137343757,
+    0.2433308462876303
+   ],
+   "cv_skill_change": -0.0007343056900275466,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "storm": {
+   "residual_mean": 1.1100779700476615,
+   "reduction_fraction_mean": -0.02802679822028246,
+   "reduction_abs_p10_p90": [
+    -0.06024032891277398,
+    -0.0022678946458979388
+   ],
+   "cv_skill_change": -0.005578517791193165,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "sea_ice": {
+   "residual_mean": 1.0933569423619718,
+   "reduction_fraction_mean": -0.011674293322944514,
+   "reduction_abs_p10_p90": [
+    -0.020743725007401514,
+    -0.0019223439618751836
+   ],
+   "cv_skill_change": -0.00015529840473636758,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "joint": {
+   "residual_mean": 0.9796905607631585,
+   "reduction_fraction_mean": 0.09619075919271505,
+   "reduction_abs_p10_p90": [
+    -0.08464829463427448,
+    0.3289524148757594
+   ],
+   "cv_skill_change": 0.0014812593956746653,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "joint_T6": {
+   "residual_mean": 1.0669975319916227,
+   "reduction_fraction_mean": 0.012791177077682774,
+   "reduction_abs_p10_p90": [
+    -0.09201855505445122,
+    0.140713927176931
+   ],
+   "cv_skill_change": 0.005367363466435501,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "joint_G15": {
+   "residual_mean": 0.9341224674806905,
+   "reduction_fraction_mean": 0.13941216920757382,
+   "reduction_abs_p10_p90": [
+    -0.014213534037358144,
+    0.33625771481389904
+   ],
+   "cv_skill_change": -0.005544919108760274,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  }
+ },
+ "NH_42.5-57.5N": {
+  "base_residual_mean": 0.9507342971386392,
+  "g13_residual_same_boxes": 0.9507342976442021,
+  "MCAO": {
+   "residual_mean": 0.9790125727192271,
+   "reduction_fraction_mean": -0.031383717444939466,
+   "reduction_abs_p10_p90": [
+    -0.07249093464104683,
+    0.02199482277193965
+   ],
+   "cv_skill_change": 0.01616935692697795,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "sea_salt": {
+   "residual_mean": 1.1146998276284834,
+   "reduction_fraction_mean": -0.17130711520449815,
+   "reduction_abs_p10_p90": [
+    -0.36989593243854435,
+    -0.019646270775050434
+   ],
+   "cv_skill_change": 0.007351136233510275,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "dust": {
+   "residual_mean": 0.9711212620436942,
+   "reduction_fraction_mean": -0.02246420297128597,
+   "reduction_abs_p10_p90": [
+    -0.09463932565821731,
+    0.05746489658274179
+   ],
+   "cv_skill_change": -0.001030447298118936,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "chl": {
+   "residual_mean": 0.967096610113483,
+   "reduction_fraction_mean": -0.01670849795777861,
+   "reduction_abs_p10_p90": [
+    -0.03758881457298824,
+    0.005582130589813272
+   ],
+   "cv_skill_change": -0.003406435938538184,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "OM": {
+   "residual_mean": 0.8403988427461926,
+   "reduction_fraction_mean": 0.12434610104724023,
+   "reduction_abs_p10_p90": [
+    0.025046422954940417,
+    0.15784904285013435
+   ],
+   "cv_skill_change": 0.0029619542885509498,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "BC": {
+   "residual_mean": 0.9392414500509371,
+   "reduction_fraction_mean": 0.016853720584685622,
+   "reduction_abs_p10_p90": [
+    -0.052364025828950944,
+    0.051131545942397216
+   ],
+   "cv_skill_change": 0.006694151622097223,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "joint": {
+   "residual_mean": 1.2595321640557975,
+   "reduction_fraction_mean": -0.32119239584830356,
+   "reduction_abs_p10_p90": [
+    -0.45992345927153977,
+    -0.1991855790954728
+   ],
+   "cv_skill_change": 0.025402020773011805,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  }
+ }
+}

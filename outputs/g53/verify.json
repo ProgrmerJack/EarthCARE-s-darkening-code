@@ -1,0 +1,109 @@
+{
+ "tolerance": 0.001,
+ "40-60S": {
+  "stored_all_boxes_O": 0.7176828389310567,
+  "stored_all_boxes_R_member_mean": -0.3627776827827145,
+  "stored_residual_O_minus_R": 1.0804605217137713,
+  "stored_residual_trend_slope": 1.0804605211836629,
+  "stored_residual_ci95": 0.23153958826516455,
+  "stored_ocean_O": 0.6995661312740206,
+  "stored_ocean_O_ci95": 0.35467203497343713,
+  "stored_ocean_R_mean_min_max": [
+   -0.3843224944084682,
+   -0.5846837053055308,
+   -0.19558421916124302
+  ],
+  "recomputed_ocean_O": 0.6995661317961533,
+  "recomputed_ocean_R_mean_min_max": [
+   -0.38432249476704033,
+   -0.5846837051771585,
+   -0.19558421735588596
+  ],
+  "n_members": 16,
+  "n_ocean_boxes": 277,
+  "stored_n_ocean_boxes": 277,
+  "diff_residual_vs_O_minus_R": 5.301082905972976e-10,
+  "diffs": {
+   "ocean_O": 5.221327814552978e-10,
+   "ocean_R_mean": 3.585721164434119e-10,
+   "ocean_R_min": 1.283723127798453e-10,
+   "ocean_R_max": 1.805357058293211e-09
+  },
+  "pass": true
+ },
+ "40-60N": {
+  "stored_all_boxes_O": 0.619046792004969,
+  "stored_all_boxes_R_member_mean": -0.3316875051336705,
+  "stored_residual_O_minus_R": 0.9507342971386396,
+  "stored_residual_trend_slope": 0.9507583547174502,
+  "stored_residual_ci95": 0.20370045400728795,
+  "stored_ocean_O": 1.098797429423299,
+  "stored_ocean_O_ci95": 0.4886107506207974,
+  "stored_ocean_R_mean_min_max": [
+   -0.24169693709602919,
+   -0.4527870890100646,
+   -0.0749347027504857
+  ],
+  "recomputed_ocean_O": 1.0987974292581932,
+  "recomputed_ocean_R_mean_min_max": [
+   -0.2416969375470367,
+   -0.4527870876675381,
+   -0.07493469995713621
+  ],
+  "n_members": 16,
+  "n_ocean_boxes": 103,
+  "stored_n_ocean_boxes": 103,
+  "diff_residual_vs_O_minus_R": 2.4057578810632307e-05,
+  "diffs": {
+   "ocean_O": 1.6510570688410553e-10,
+   "ocean_R_mean": 4.5100750911686305e-10,
+   "ocean_R_min": 1.342526478875783e-09,
+   "ocean_R_max": 2.7933494822773852e-09
+  },
+  "pass": true
+ },
+ "units": {
+  "d": -0.67,
+  "A_flux_W_m2_per_decade": 0.46087474340961343,
+  "S_mean_W_m2_ebaf": 286.26169138179716,
+  "A_albedo_1e-3_over_0.9_decades": 1.448979313531114,
+  "g45_calibration_term_1e-3_for_d": 2.3975356493200484,
+  "ratio_A_over_g45": 0.6043619472111086,
+  "g45_alpha_40_60S": 0.39760126854395494,
+  "ebaf_alpha_all_ocean_40_60S_G21_window": 0.3762663727465003,
+  "ebaf_alpha_clr": 0.13597129587566884,
+  "expected_ratio_if_only_clear_share_differs": 0.6386302212361774,
+  "within_10pct": false,
+  "all_sky_albedo_drift_1e-3_over_0.9_decades_EBAF_alpha": 2.268886227661397,
+  "ratio_all_sky_albedo_drift_over_g45": 0.946340976537664,
+  "note": "G45 applies d to the all-sky albedo (a*SEP*d/100); G53 applies it to the cloud effect (R_clr - R_all), so the two differ by (alpha_all - alpha_clr)/alpha_all unless the all-sky albedo drift is compared"
+ },
+ "ebaf": {
+  "n_months": 252,
+  "window": [
+   "2003-07",
+   "2024-06"
+  ],
+  "file": "CERES_EBAF_Edition4.2.1_200003-202605.nc",
+  "40-60S": {
+   "all": 107.71064827250693,
+   "clr": 38.92337313674374,
+   "sol": 286.26169138179716,
+   "n_boxes": 277,
+   "R_clr_minus_R_all": -68.7872751357632,
+   "alpha_all": 0.3762663727465003,
+   "alpha_clr": 0.13597129587566884
+  },
+  "40-60N": {
+   "all": 108.61278178021044,
+   "clr": 40.93160825399102,
+   "sol": 289.31704656385256,
+   "n_boxes": 103,
+   "R_clr_minus_R_all": -67.68117352621942,
+   "alpha_all": 0.37541093091533234,
+   "alpha_clr": 0.14147665593896272
+  }
+ },
+ "passed_stored_reproduction": true,
+ "passed": true
+}

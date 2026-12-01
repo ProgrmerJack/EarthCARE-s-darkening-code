@@ -1,0 +1,3326 @@
+{
+ "decision_rules": {
+  "trend_agree_within_pct": 0.3,
+  "trend_drift_if_abs_gt_pct": 0.35,
+  "step_real_within_pct": 0.5,
+  "step_ceres_only_if_abs_gt_pct": 0.5
+ },
+ "results": {
+  "S4060": {
+   "full": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.5950645958297283,
+      "n_eff": 59.91278073254005,
+      "slope_per_dec": -2.609088211154983,
+      "slope_ci95": 0.9750910664002308,
+      "resid_sd": 2.1359805203454054
+     },
+     "trend_W_m2_per_dec": -6.796038872646929,
+     "trend_W_m2_ci95": 2.5398745674042216,
+     "mean_flux_W_m2": 260.475626833578,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.5899170513569324,
+      "n_eff": 60.870833353957906,
+      "slope_per_dec": -3.0131771152326348,
+      "slope_ci95": 1.3465375501849801,
+      "resid_sd": 2.1268429472856574,
+      "step": 0.829728484786724,
+      "step_ci95": 1.9193954695682314
+     },
+     "step_pct": 0.829728484786724,
+     "step_ci95_pct": 1.9193954695682314,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.7574821226797527,
+      "n_eff": 32.152057017489355,
+      "slope_per_dec": -3.1572436835326174,
+      "slope_ci95": 1.8986027061170139,
+      "resid_sd": 2.8898187110942013
+     },
+     "trend_W_m2_per_dec": -7.930702218695691,
+     "trend_W_m2_ci95": 4.769113252916984,
+     "mean_flux_W_m2": 251.19069079337217,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.7346978461325112,
+      "n_eff": 35.634679543150185,
+      "slope_per_dec": -5.027917024162498,
+      "slope_ci95": 2.9128094007327414,
+      "resid_sd": 2.7843476511482503,
+      "step": 2.8640968003910707,
+      "step_ci95": 3.566228897119035
+     },
+     "step_pct": 2.8640968003910707,
+     "step_ci95_pct": 3.566228897119035,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.7459360544005271,
+      "n_eff": 30.12208643411529,
+      "slope_per_dec": -2.4898094128414567,
+      "slope_ci95": 1.1400357768672669,
+      "resid_sd": 1.4984117777083603
+     },
+     "trend_W_m2_per_dec": -6.369758069307536,
+     "trend_W_m2_ci95": 2.9165895395632697,
+     "mean_flux_W_m2": 255.8331588134751,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.7341853465287113,
+      "n_eff": 31.728807637947483,
+      "slope_per_dec": -3.1028923654033758,
+      "slope_ci95": 1.60576467292548,
+      "resid_sd": 1.472672310928188,
+      "step": 1.0186915544760273,
+      "step_ci95": 1.936222927494395
+     },
+     "step_pct": 1.0186915544760273,
+     "step_ci95_pct": 1.936222927494395,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_0469": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.5361540187467388,
+      "n_eff": 71.26085681504651,
+      "slope_per_dec": -3.499544681450853,
+      "slope_ci95": 0.9836472604828851,
+      "resid_sd": 2.364629421596903
+     },
+     "trend_W_m2_per_dec": -9.11546094533025,
+     "trend_W_m2_ci95": 2.5621613675741126,
+     "mean_flux_W_m2": 260.475626833578,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.5244400702486961,
+      "n_eff": 73.6218796734976,
+      "slope_per_dec": -4.125455835542757,
+      "slope_ci95": 1.3358769670088368,
+      "resid_sd": 2.339879472316692,
+      "step": 1.2852031032161009,
+      "step_ci95": 1.9041995509334835
+     },
+     "step_pct": 1.2852031032161009,
+     "step_ci95_pct": 1.9041995509334835,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.7654842192313327,
+      "n_eff": 30.950249412532234,
+      "slope_per_dec": -3.4490592508725424,
+      "slope_ci95": 2.2827368580559493,
+      "resid_sd": 3.398657389970603
+     },
+     "trend_W_m2_per_dec": -8.663715758139446,
+     "trend_W_m2_ci95": 5.734022482745659,
+     "mean_flux_W_m2": 251.19069079337217,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.7458543274277064,
+      "n_eff": 33.918031292216426,
+      "slope_per_dec": -5.549776669618947,
+      "slope_ci95": 3.539761137401033,
+      "resid_sd": 3.286427309262726,
+      "step": 3.2163060791424085,
+      "step_ci95": 4.3338223413873
+     },
+     "step_pct": 3.2163060791424085,
+     "step_ci95_pct": 4.3338223413873,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.7652965735151295,
+      "n_eff": 27.521499792879883,
+      "slope_per_dec": -3.314179493399006,
+      "slope_ci95": 1.4531863018012428,
+      "resid_sd": 1.811233771840124
+     },
+     "trend_W_m2_per_dec": -8.478770086711103,
+     "trend_W_m2_ci95": 3.7177324193428394,
+     "mean_flux_W_m2": 255.8331588134751,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.7492035538161694,
+      "n_eff": 29.67914411492721,
+      "slope_per_dec": -4.224643704946347,
+      "slope_ci95": 2.0001182215849194,
+      "resid_sd": 1.7617378422876675,
+      "step": 1.5128168204322539,
+      "step_ci95": 2.411732443507155
+     },
+     "step_pct": 1.5128168204322539,
+     "step_ci95_pct": 2.411732443507155,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_0555": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.5372334737760555,
+      "n_eff": 71.0450963057555,
+      "slope_per_dec": -2.1569163884771223,
+      "slope_ci95": 0.8232325966347399,
+      "resid_sd": 1.975807506737168
+     },
+     "trend_W_m2_per_dec": -5.618241483161958,
+     "trend_W_m2_ci95": 2.1443202663826795,
+     "mean_flux_W_m2": 260.475626833578,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.5318529922875707,
+      "n_eff": 72.12356171015182,
+      "slope_per_dec": -2.5151607293566602,
+      "slope_ci95": 1.136331567715184,
+      "resid_sd": 1.968391421947242,
+      "step": 0.7355943980196081,
+      "step_ci95": 1.6197614858198845
+     },
+     "step_pct": 0.7355943980196081,
+     "step_ci95_pct": 1.6197614858198845,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.7593887423802563,
+      "n_eff": 31.86471623636405,
+      "slope_per_dec": -3.119365241422235,
+      "slope_ci95": 1.9033372137699145,
+      "resid_sd": 2.8820308818155946
+     },
+     "trend_W_m2_per_dec": -7.835555098296854,
+     "trend_W_m2_ci95": 4.781005895395971,
+     "mean_flux_W_m2": 251.19069079337217,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.736789312211533,
+      "n_eff": 35.31118588968109,
+      "slope_per_dec": -4.98904639355608,
+      "slope_ci95": 2.9200694110436283,
+      "resid_sd": 2.776350014139129,
+      "step": 2.862577708930776,
+      "step_ci95": 3.5751175180351695
+     },
+     "step_pct": 2.862577708930776,
+     "step_ci95_pct": 3.5751175180351695,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.7456420315779121,
+      "n_eff": 30.162025496017172,
+      "slope_per_dec": -2.319298919221095,
+      "slope_ci95": 1.150813593780938,
+      "resid_sd": 1.5137476311975357
+     },
+     "trend_W_m2_per_dec": -5.933535687370116,
+     "trend_W_m2_ci95": 2.9441627690246475,
+     "mean_flux_W_m2": 255.8331588134751,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.7335342181033656,
+      "n_eff": 31.818475964640218,
+      "slope_per_dec": -2.94602594415891,
+      "slope_ci95": 1.6186704916237258,
+      "resid_sd": 1.4870262832886358,
+      "step": 1.0413623875825713,
+      "step_ci95": 1.9517846984580716
+     },
+     "step_pct": 1.0413623875825713,
+     "step_ci95_pct": 1.9517846984580716,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_0645": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.595530358420521,
+      "n_eff": 59.82639873255159,
+      "slope_per_dec": -1.7988338878657808,
+      "slope_ci95": 0.8830395172050038,
+      "resid_sd": 1.932832765472297
+     },
+     "trend_W_m2_per_dec": -4.685523845113215,
+     "trend_W_m2_ci95": 2.3001027176279347,
+     "mean_flux_W_m2": 260.475626833578,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.5861921370831608,
+      "n_eff": 61.56798622640885,
+      "slope_per_dec": -2.2826295841227573,
+      "slope_ci95": 1.2049960209168287,
+      "resid_sd": 1.9151956503598364,
+      "step": 0.9933929537558225,
+      "step_ci95": 1.7176378802639245
+     },
+     "step_pct": 0.9933929537558225,
+     "step_ci95_pct": 1.7176378802639245,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.7569681429341202,
+      "n_eff": 32.22962403961657,
+      "slope_per_dec": -2.9891606886713267,
+      "slope_ci95": 1.7092206876320764,
+      "resid_sd": 2.605187745434314
+     },
+     "trend_W_m2_per_dec": -7.508493382797426,
+     "trend_W_m2_ci95": 4.293403252446239,
+     "mean_flux_W_m2": 251.19069079337217,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.7339485834250413,
+      "n_eff": 35.75076023276165,
+      "slope_per_dec": -4.685209309724669,
+      "slope_ci95": 2.6196705652070054,
+      "resid_sd": 2.508928240069796,
+      "step": 2.5967374011065445,
+      "step_ci95": 3.207331337307286
+     },
+     "step_pct": 2.5967374011065445,
+     "step_ci95_pct": 3.207331337307286,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.7482652357823191,
+      "n_eff": 29.806173071754767,
+      "slope_per_dec": -1.946761207395828,
+      "slope_ci95": 1.0504129161629805,
+      "resid_sd": 1.3721394612245497
+     },
+     "trend_W_m2_per_dec": -4.980460691436094,
+     "trend_W_m2_ci95": 2.6873045440044927,
+     "mean_flux_W_m2": 255.8331588134751,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.7350242204142575,
+      "n_eff": 31.613383680115202,
+      "slope_per_dec": -2.540682192157937,
+      "slope_ci95": 1.470123956345732,
+      "resid_sd": 1.3453247590944444,
+      "step": 0.9868522500503716,
+      "step_ci95": 1.7726680369356178
+     },
+     "step_pct": 0.9868522500503716,
+     "step_ci95_pct": 1.7726680369356178,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_0858": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.5787755630755392,
+      "n_eff": 62.96586382456969,
+      "slope_per_dec": -1.0532469255392827,
+      "slope_ci95": 0.8024037617081421,
+      "resid_sd": 1.8053639372153583
+     },
+     "trend_W_m2_per_dec": -2.743451531403835,
+     "trend_W_m2_ci95": 2.0900662280454925,
+     "mean_flux_W_m2": 260.475626833578,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.5787743757336068,
+      "n_eff": 62.96608866651794,
+      "slope_per_dec": -1.0668482360309492,
+      "slope_ci95": 1.1244151236581739,
+      "resid_sd": 1.8092156340351164,
+      "step": 0.02792799958495224,
+      "step_ci95": 1.602775424990577
+     },
+     "step_pct": 0.02792799958495224,
+     "step_ci95_pct": 1.602775424990577,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.7571271526215668,
+      "n_eff": 32.205622316373486,
+      "slope_per_dec": -2.8384287987072634,
+      "slope_ci95": 1.580310921360966,
+      "resid_sd": 2.4076679471043123
+     },
+     "trend_W_m2_per_dec": -7.12986890715079,
+     "trend_W_m2_ci95": 3.9695939200497152,
+     "mean_flux_W_m2": 251.19069079337217,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.7354796842770347,
+      "n_eff": 35.51365891622411,
+      "slope_per_dec": -4.354091934084412,
+      "slope_ci95": 2.4370816332924585,
+      "resid_sd": 2.3249445002589946,
+      "step": 2.320557973549072,
+      "step_ci95": 2.983782922116112
+     },
+     "step_pct": 2.320557973549072,
+     "step_ci95_pct": 2.983782922116112,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.7474134825528194,
+      "n_eff": 29.921601059860173,
+      "slope_per_dec": -1.6157916591106953,
+      "slope_ci95": 0.9732285041917514,
+      "resid_sd": 1.2741895351090795
+     },
+     "trend_W_m2_per_dec": -4.13373084134755,
+     "trend_W_m2_ci95": 2.4898412247468915,
+     "mean_flux_W_m2": 255.8331588134751,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.7444504118115719,
+      "n_eff": 30.324028930160562,
+      "slope_per_dec": -1.8703686899179695,
+      "slope_ci95": 1.424693859638587,
+      "resid_sd": 1.271390511261912,
+      "step": 0.42300225469205044,
+      "step_ci95": 1.7178886559180957
+     },
+     "step_pct": 0.42300225469205044,
+     "step_ci95_pct": 1.7178886559180957,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_1240": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.445073071657753,
+      "n_eff": 90.62708153473027,
+      "slope_per_dec": -1.739980071111713,
+      "slope_ci95": 0.590429001706452,
+      "resid_sd": 1.6118110320249888
+     },
+     "trend_W_m2_per_dec": -4.532223997007572,
+     "trend_W_m2_ci95": 1.537923643202118,
+     "mean_flux_W_m2": 260.475626833578,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.43865548605548976,
+      "n_eff": 92.08410670585987,
+      "slope_per_dec": -1.4402755242890652,
+      "slope_ci95": 0.8130637065837542,
+      "resid_sd": 1.6052683177135105,
+      "step": -0.615392793539985,
+      "step_ci95": 1.158965670636386
+     },
+     "step_pct": -0.615392793539985,
+     "step_ci95_pct": 1.158965670636386,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.7578384596817908,
+      "n_eff": 32.09830720415386,
+      "slope_per_dec": -2.594656823771099,
+      "slope_ci95": 1.5414988928479274,
+      "resid_sd": 2.3440125337396824
+     },
+     "trend_W_m2_per_dec": -6.517536399347993,
+     "trend_W_m2_ci95": 3.8721017175168924,
+     "mean_flux_W_m2": 251.19069079337217,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.7264933062114038,
+      "n_eff": 36.911269463641766,
+      "slope_per_dec": -4.325641546196284,
+      "slope_ci95": 2.285678307316985,
+      "resid_sd": 2.230420319317238,
+      "step": 2.650226363601569,
+      "step_ci95": 2.79841586168372
+     },
+     "step_pct": 2.650226363601569,
+     "step_ci95_pct": 2.79841586168372,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.7003448532540915,
+      "n_eff": 36.48002066033472,
+      "slope_per_dec": -2.247086424678824,
+      "slope_ci95": 0.8006868442164353,
+      "resid_sd": 1.1749338600091364
+     },
+     "trend_W_m2_per_dec": -5.748792181524616,
+     "trend_W_m2_ci95": 2.048422445762835,
+     "mean_flux_W_m2": 255.8331588134751,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.6914370379366671,
+      "n_eff": 37.76228834685214,
+      "slope_per_dec": -2.6174653987791663,
+      "slope_ci95": 1.1452616039248118,
+      "resid_sd": 1.1641774604212554,
+      "step": 0.6154174264589595,
+      "step_ci95": 1.3809506541567402
+     },
+     "step_pct": 0.6154174264589595,
+     "step_ci95_pct": 1.3809506541567402,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_swir": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.4718337238433576,
+      "n_eff": 84.68839866468053,
+      "slope_per_dec": -1.22931891686431,
+      "slope_ci95": 0.7238954220624143,
+      "resid_sd": 1.9069070548109255
+     },
+     "trend_W_m2_per_dec": -3.202076154486063,
+     "trend_W_m2_ci95": 1.8855711382366487,
+     "mean_flux_W_m2": 260.475626833578,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.4646309656299555,
+      "n_eff": 86.26547920689845,
+      "slope_per_dec": -1.550587879389811,
+      "slope_ci95": 0.9970359357427429,
+      "resid_sd": 1.901289662168473,
+      "step": 0.65967168807503,
+      "step_ci95": 1.4212052666473713
+     },
+     "step_pct": 0.65967168807503,
+     "step_ci95_pct": 1.4212052666473713,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.687313065880988,
+      "n_eff": 43.17874206212578,
+      "slope_per_dec": -2.6139579590002238,
+      "slope_ci95": 1.3660810522200788,
+      "resid_sd": 2.457069617188767
+     },
+     "trend_W_m2_per_dec": -6.566019054260994,
+     "trend_W_m2_ci95": 3.431468431868983,
+     "mean_flux_W_m2": 251.19069079337217,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.6493830355550888,
+      "n_eff": 49.52988539024885,
+      "slope_per_dec": -4.337529419358734,
+      "slope_ci95": 2.03588813019843,
+      "resid_sd": 2.3504417699616598,
+      "step": 2.638876279273865,
+      "step_ci95": 2.492591200573871
+     },
+     "step_pct": 2.638876279273865,
+     "step_ci95_pct": 2.492591200573871,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "the step is in CERES only"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.5386641284775149,
+      "n_eff": 62.06456863308225,
+      "slope_per_dec": -1.6463341949761177,
+      "slope_ci95": 0.7232534035870468,
+      "resid_sd": 1.4224430373983583
+     },
+     "trend_W_m2_per_dec": -4.211868775633798,
+     "trend_W_m2_ci95": 1.8503220286227136,
+     "mean_flux_W_m2": 255.8331588134751,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.5143590265525507,
+      "n_eff": 66.38299091627829,
+      "slope_per_dec": -2.218530774750933,
+      "slope_ci95": 1.002878669186022,
+      "resid_sd": 1.398950092184063,
+      "step": 0.9507552295833814,
+      "step_ci95": 1.2092660310152163
+     },
+     "step_pct": 0.9507552295833814,
+     "step_ci95_pct": 1.2092660310152163,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   }
+  },
+  "T2020": {
+   "full": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.6480801127650012,
+      "n_eff": 50.39384477986369,
+      "slope_per_dec": -0.4566037154748922,
+      "slope_ci95": 0.37284030711825167,
+      "resid_sd": 0.7434600631783005
+     },
+     "trend_W_m2_per_dec": -0.9633685911001293,
+     "trend_W_m2_ci95": 0.7866397692368327,
+     "mean_flux_W_m2": 210.98571002607252,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.6154445771291361,
+      "n_eff": 56.17963072357948,
+      "slope_per_dec": -0.1085421653926355,
+      "slope_ci95": 0.47332230256375574,
+      "resid_sd": 0.7153168288948133,
+      "step": -0.7146857526847091,
+      "step_ci95": 0.6746879677151764
+     },
+     "step_pct": -0.7146857526847091,
+     "step_ci95_pct": 0.6746879677151764,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "the step is in CERES only"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.5434347002433573,
+      "n_eff": 68.92401397125813,
+      "slope_per_dec": -0.8008523369998134,
+      "slope_ci95": 0.4317198455773531,
+      "resid_sd": 1.0014319961840357
+     },
+     "trend_W_m2_per_dec": -1.6803649789157729,
+     "trend_W_m2_ci95": 0.9058435315663924,
+     "mean_flux_W_m2": 209.8220734687279,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.5433740327994534,
+      "n_eff": 68.93588209770807,
+      "slope_per_dec": -0.7821305651366673,
+      "slope_ci95": 0.7245406023299203,
+      "resid_sd": 1.003574985289208,
+      "step": -0.02866399265241768,
+      "step_ci95": 0.8870740504047389
+     },
+     "step_pct": -0.02866399265241768,
+     "step_ci95_pct": 0.8870740504047389,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.5964134219752544,
+      "n_eff": 52.33132000841904,
+      "slope_per_dec": -0.8083058901917891,
+      "slope_ci95": 0.3221746695406386,
+      "resid_sd": 0.5777195164461101
+     },
+     "trend_W_m2_per_dec": -1.7007070501869916,
+     "trend_W_m2_ci95": 0.6778680429378297,
+     "mean_flux_W_m2": 210.40389174740022,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.5879518015032217,
+      "n_eff": 53.71320276099707,
+      "slope_per_dec": -0.6462935320588348,
+      "slope_ci95": 0.4621409450555664,
+      "resid_sd": 0.5738353022005571,
+      "step": -0.2691978634557008,
+      "step_ci95": 0.5572472160072494
+     },
+     "step_pct": -0.2691978634557008,
+     "step_ci95_pct": 0.5572472160072494,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_0469": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.6713359604184975,
+      "n_eff": 46.40881018428671,
+      "slope_per_dec": -0.36572071561461034,
+      "slope_ci95": 0.4846365282006213,
+      "resid_sd": 0.9236149676203388
+     },
+     "trend_W_m2_per_dec": -0.7716184485519192,
+     "trend_W_m2_ci95": 1.022513820069788,
+     "mean_flux_W_m2": 210.98571002607252,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.6599078789863176,
+      "n_eff": 48.35312945694538,
+      "slope_per_dec": -0.07985915311790048,
+      "slope_ci95": 0.6543961980027655,
+      "resid_sd": 0.9096335403752017,
+      "step": -0.5869685574528644,
+      "step_ci95": 0.932796190924371
+     },
+     "step_pct": -0.5869685574528644,
+     "step_ci95_pct": 0.932796190924371,
+     "decision_trend": "undetermined",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.6193211390744259,
+      "n_eff": 54.774913051747724,
+      "slope_per_dec": -1.0078079111603293,
+      "slope_ci95": 0.6090356571614439,
+      "resid_sd": 1.248352359605153
+     },
+     "trend_W_m2_per_dec": -2.1146034557784783,
+     "trend_W_m2_ci95": 1.2778912440200347,
+     "mean_flux_W_m2": 209.8220734687279,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.6192003282034834,
+      "n_eff": 54.79638435290524,
+      "slope_per_dec": -1.0419215842881537,
+      "slope_ci95": 1.0242227646458981,
+      "resid_sd": 1.2509788567953932,
+      "step": 0.05222978268460818,
+      "step_ci95": 1.2539827767132667
+     },
+     "step_pct": 0.05222978268460818,
+     "step_ci95_pct": 1.2539827767132667,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.6681505997143978,
+      "n_eff": 41.17903136016644,
+      "slope_per_dec": -0.8321309986889391,
+      "slope_ci95": 0.5097185084775268,
+      "resid_sd": 0.8007767388094221
+     },
+     "trend_W_m2_per_dec": -1.7508360056780359,
+     "trend_W_m2_ci95": 1.0724675787935185,
+     "mean_flux_W_m2": 210.40389174740022,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.6655243201662584,
+      "n_eff": 41.570372096801975,
+      "slope_per_dec": -0.6648669915145944,
+      "slope_ci95": 0.7432579997581895,
+      "resid_sd": 0.7986709633257433,
+      "step": -0.2779239428601126,
+      "step_ci95": 0.8962167398748199
+     },
+     "step_pct": -0.2779239428601126,
+     "step_ci95_pct": 0.8962167398748199,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_0555": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.49253804199395873,
+      "n_eff": 80.2398456319618,
+      "slope_per_dec": -0.723477671083895,
+      "slope_ci95": 0.22247568480539331,
+      "resid_sd": 0.5695885150569061
+     },
+     "trend_W_m2_per_dec": -1.5264345012164495,
+     "trend_W_m2_ci95": 0.4693919032220262,
+     "mean_flux_W_m2": 210.98571002607252,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.4247039008312892,
+      "n_eff": 95.29690999273356,
+      "slope_per_dec": -0.4018995187259877,
+      "slope_ci95": 0.2672632135779328,
+      "resid_sd": 0.537358060213176,
+      "step": -0.6603065573044803,
+      "step_ci95": 0.3809650917297182
+     },
+     "step_pct": -0.6603065573044803,
+     "step_ci95_pct": 0.3809650917297182,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "the step is in CERES only"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.5359250172692814,
+      "n_eff": 70.40022771977543,
+      "slope_per_dec": -0.687007312642513,
+      "slope_ci95": 0.4118216891964285,
+      "resid_sd": 0.9661374302703254
+     },
+     "trend_W_m2_per_dec": -1.441492988268307,
+     "trend_W_m2_ci95": 0.8640928072658863,
+     "mean_flux_W_m2": 209.8220734687279,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.5347929632002208,
+      "n_eff": 70.624013905,
+      "slope_per_dec": -0.5910500297352794,
+      "slope_ci95": 0.6893100083796503,
+      "resid_sd": 0.9673725550603792,
+      "step": -0.14691552019247262,
+      "step_ci95": 0.8439403108004535
+     },
+     "step_pct": -0.14691552019247262,
+     "step_ci95_pct": 0.8439403108004535,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.5953663224631721,
+      "n_eff": 52.50152900357272,
+      "slope_per_dec": -0.7753545864170763,
+      "slope_ci95": 0.31217464200579287,
+      "resid_sd": 0.5607798422951854
+     },
+     "trend_W_m2_per_dec": -1.631376224663488,
+     "trend_W_m2_ci95": 0.6568275958287026,
+     "mean_flux_W_m2": 210.40389174740022,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.5712800397289398,
+      "n_eff": 56.47944957756784,
+      "slope_per_dec": -0.5150624587584818,
+      "slope_ci95": 0.4291857505232426,
+      "resid_sd": 0.5479479584420591,
+      "step": -0.4324983936258179,
+      "step_ci95": 0.517510008987199
+     },
+     "step_pct": -0.4324983936258179,
+     "step_ci95_pct": 0.517510008987199,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_0645": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.4864989677162453,
+      "n_eff": 81.5246066434532,
+      "slope_per_dec": -0.5677216287194601,
+      "slope_ci95": 0.21701858284976777,
+      "resid_sd": 0.5603024523186801
+     },
+     "trend_W_m2_per_dec": -1.197811509325336,
+     "trend_W_m2_ci95": 0.457878197914103,
+     "mean_flux_W_m2": 210.98571002607252,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.47865016414441747,
+      "n_eff": 83.21005484966119,
+      "slope_per_dec": -0.4587141024486596,
+      "slope_ci95": 0.29814215174001507,
+      "resid_sd": 0.5576976781524873,
+      "step": -0.22382858992247695,
+      "step_ci95": 0.42498086685996705
+     },
+     "step_pct": -0.22382858992247695,
+     "step_ci95_pct": 0.42498086685996705,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.48169998573317996,
+      "n_eff": 81.50361374567487,
+      "slope_per_dec": -0.6624161341314903,
+      "slope_ci95": 0.35043031362775956,
+      "resid_sd": 0.8885593373269008
+     },
+     "trend_W_m2_per_dec": -1.3898952676260825,
+     "trend_W_m2_ci95": 0.7352801501167312,
+     "mean_flux_W_m2": 209.8220734687279,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.4791699110436296,
+      "n_eff": 82.04156251475754,
+      "slope_per_dec": -0.5467888325967896,
+      "slope_ci95": 0.5844750703429711,
+      "resid_sd": 0.8891261477068171,
+      "step": -0.1770313272609535,
+      "step_ci95": 0.7155881483280172
+     },
+     "step_pct": -0.1770313272609535,
+     "step_ci95_pct": 0.7155881483280172,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.5355550160119537,
+      "n_eff": 62.60935667105866,
+      "slope_per_dec": -0.5228931902563464,
+      "slope_ci95": 0.2578968946837454,
+      "resid_sd": 0.5096022791541197
+     },
+     "trend_W_m2_per_dec": -1.1001876219814906,
+     "trend_W_m2_ci95": 0.5426251031102943,
+     "mean_flux_W_m2": 210.40389174740022,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.5163324668307059,
+      "n_eff": 66.02719492995061,
+      "slope_per_dec": -0.3360219811954068,
+      "slope_ci95": 0.36152566772431066,
+      "resid_sd": 0.5028319928614066,
+      "step": -0.31050304310308285,
+      "step_ci95": 0.4359258230847976
+     },
+     "step_pct": -0.31050304310308285,
+     "step_ci95_pct": 0.4359258230847976,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_0858": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.6066311511473061,
+      "n_eff": 57.78242769844317,
+      "slope_per_dec": -0.07007102149678959,
+      "slope_ci95": 0.301288734187235,
+      "resid_sd": 0.6472062268231145
+     },
+     "trend_W_m2_per_dec": -0.14783984222752344,
+     "trend_W_m2_ci95": 0.6356761750535042,
+     "mean_flux_W_m2": 210.98571002607252,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.5304749900394906,
+      "n_eff": 72.40098862890993,
+      "slope_per_dec": 0.3448165534247849,
+      "slope_ci95": 0.34516141450389826,
+      "resid_sd": 0.5991413879219432,
+      "step": -0.851901736035709,
+      "step_ci95": 0.49200355027420806
+     },
+     "step_pct": -0.851901736035709,
+     "step_ci95_pct": 0.49200355027420806,
+     "decision_trend": "undetermined",
+     "decision_step": "the step is in CERES only"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.4508759925911856,
+      "n_eff": 88.18527178036032,
+      "slope_per_dec": -0.4097300394812869,
+      "slope_ci95": 0.32155784903272083,
+      "resid_sd": 0.8499371904881737
+     },
+     "trend_W_m2_per_dec": -0.8597040644638736,
+     "trend_W_m2_ci95": 0.6746993462418966,
+     "mean_flux_W_m2": 209.8220734687279,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.4461159453850575,
+      "n_eff": 89.24248787735903,
+      "slope_per_dec": -0.27167873650594254,
+      "slope_ci95": 0.534070169716657,
+      "resid_sd": 0.849751172424372,
+      "step": -0.2113636232226263,
+      "step_ci95": 0.6538761073256929
+     },
+     "step_pct": -0.2113636232226263,
+     "step_ci95_pct": 0.6538761073256929,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.5698826230874557,
+      "n_eff": 56.713983396920945,
+      "slope_per_dec": -0.1897686782588571,
+      "slope_ci95": 0.2881146417034515,
+      "resid_sd": 0.5397297022248461
+     },
+     "trend_W_m2_per_dec": -0.3992806843742379,
+     "trend_W_m2_ci95": 0.6062044188381401,
+     "mean_flux_W_m2": 210.40389174740022,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.5068229247898026,
+      "n_eff": 67.75026639759399,
+      "slope_per_dec": 0.16341780747272772,
+      "slope_ci95": 0.36407575373780016,
+      "resid_sd": 0.5135211488584193,
+      "step": -0.5868505863135941,
+      "step_ci95": 0.4390007039123884
+     },
+     "step_pct": -0.5868505863135941,
+     "step_ci95_pct": 0.4390007039123884,
+     "decision_trend": "undetermined",
+     "decision_step": "the step is in CERES only"
+    }
+   },
+   "img_1240": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.7770606857795392,
+      "n_eff": 29.607136423114788,
+      "slope_per_dec": 0.17039649146636837,
+      "slope_ci95": 0.7139313008313972,
+      "resid_sd": 1.054517816297096
+     },
+     "trend_W_m2_per_dec": 0.3595122473798334,
+     "trend_W_m2_ci95": 1.5062930241574992,
+     "mean_flux_W_m2": 210.98571002607252,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.7215434256335648,
+      "n_eff": 38.172578496702116,
+      "slope_per_dec": 0.885294024299883,
+      "slope_ci95": 0.7956192789203973,
+      "resid_sd": 0.9662176099063783,
+      "step": -1.4679216397927932,
+      "step_ci95": 1.1340998542901148
+     },
+     "step_pct": -1.4679216397927932,
+     "step_ci95_pct": 1.1340998542901148,
+     "decision_trend": "undetermined",
+     "decision_step": "the step is in CERES only"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.42482966816915013,
+      "n_eff": 94.05663730233213,
+      "slope_per_dec": -0.3996073205744083,
+      "slope_ci95": 0.3083007364258855,
+      "resid_sd": 0.8429609074562342
+     },
+     "trend_W_m2_per_dec": -0.83846436576205,
+     "trend_W_m2_ci95": 0.6468829976881507,
+     "mean_flux_W_m2": 209.8220734687279,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.42462609677710095,
+      "n_eff": 94.10337193332423,
+      "slope_per_dec": -0.5055426283207709,
+      "slope_ci95": 0.5154656024362628,
+      "resid_sd": 0.8435857638833805,
+      "step": 0.16219238782899648,
+      "step_ci95": 0.631098047959005
+     },
+     "step_pct": 0.16219238782899648,
+     "step_ci95_pct": 0.631098047959005,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.4200827004213502,
+      "n_eff": 84.5323170102437,
+      "slope_per_dec": -0.5492037516400523,
+      "slope_ci95": 0.20901794885362476,
+      "resid_sd": 0.48456660302475396
+     },
+     "trend_W_m2_per_dec": -1.1555460670733964,
+     "trend_W_m2_ci95": 0.439781898838617,
+     "mean_flux_W_m2": 210.40389174740022,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.3959138874901416,
+      "n_eff": 89.57989916868982,
+      "slope_per_dec": -0.38672555779153184,
+      "slope_ci95": 0.2925178603393374,
+      "resid_sd": 0.4793867463203531,
+      "step": -0.2699718907015145,
+      "step_ci95": 0.3527165576875989
+     },
+     "step_pct": -0.2699718907015145,
+     "step_ci95_pct": 0.3527165576875989,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_swir": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.31592470823092084,
+      "n_eff": 122.68313517308968,
+      "slope_per_dec": 0.40703725155305026,
+      "slope_ci95": 0.25578982322329846,
+      "resid_sd": 0.8178304488555754
+     },
+     "trend_W_m2_per_dec": 0.858790435259814,
+     "trend_W_m2_ci95": 0.539679974702112,
+     "mean_flux_W_m2": 210.98571002607252,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.29476474713455875,
+      "n_eff": 128.54498861247365,
+      "slope_per_dec": 0.6388069318823231,
+      "slope_ci95": 0.34325893103971333,
+      "resid_sd": 0.8077508778999565,
+      "step": -0.47589999066680516,
+      "step_ci95": 0.48929169263489947
+     },
+     "step_pct": -0.47589999066680516,
+     "step_ci95_pct": 0.48929169263489947,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.3617708869276634,
+      "n_eff": 109.20147050680316,
+      "slope_per_dec": -0.12246530875415447,
+      "slope_ci95": 0.36003194275964545,
+      "resid_sd": 1.0642973275131482
+     },
+     "trend_W_m2_per_dec": -0.2569592501078464,
+     "trend_W_m2_ci95": 0.7554264874480316,
+     "mean_flux_W_m2": 209.8220734687279,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.3613453628842594,
+      "n_eff": 109.30843451267481,
+      "slope_per_dec": -0.222380599736689,
+      "slope_ci95": 0.6016969627722263,
+      "resid_sd": 1.065759284873376,
+      "step": 0.15297543349650958,
+      "step_ci95": 0.7366733626330918
+     },
+     "step_pct": 0.15297543349650958,
+     "step_ci95_pct": 0.7366733626330918,
+     "decision_trend": "undetermined",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.31733934443672407,
+      "n_eff": 107.26982102096147,
+      "slope_per_dec": 0.0009036663961246625,
+      "slope_ci95": 0.2653591581120911,
+      "resid_sd": 0.6970068053507552
+     },
+     "trend_W_m2_per_dec": 0.0019013492658597677,
+     "trend_W_m2_ci95": 0.5583259957759767,
+     "mean_flux_W_m2": 210.40389174740022,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.31581868548761244,
+      "n_eff": 107.6330148416923,
+      "slope_per_dec": 0.04773037458654705,
+      "slope_ci95": 0.3866800673506048,
+      "resid_sd": 0.6983477723854741,
+      "step": -0.07780671760348473,
+      "step_ci95": 0.46625687103035623
+     },
+     "step_pct": -0.07780671760348473,
+     "step_ci95_pct": 0.46625687103035623,
+     "decision_trend": "CERES and MODIS agree at 40-60 S",
+     "decision_step": "undetermined"
+    }
+   }
+  },
+  "N4060": {
+   "full": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.6484601007466787,
+      "n_eff": 50.32782788385664,
+      "slope_per_dec": -2.243754122417678,
+      "slope_ci95": 0.8763327557763874,
+      "resid_sd": 1.7461928596928102
+     },
+     "trend_W_m2_per_dec": -6.19941595571169,
+     "trend_W_m2_ci95": 2.4212774538856614,
+     "mean_flux_W_m2": 276.2965823114223,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.6449714027845463,
+      "n_eff": 50.93507935822834,
+      "slope_per_dec": -2.533941038531533,
+      "slope_ci95": 1.2166963882233777,
+      "resid_sd": 1.74128985074554,
+      "step": 0.5958499423825088,
+      "step_ci95": 1.7343159387387062
+     },
+     "step_pct": 0.5958499423825088,
+     "step_ci95_pct": 1.7343159387387062,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.7951733282772137,
+      "n_eff": 26.584961886220444,
+      "slope_per_dec": -2.85041293512893,
+      "slope_ci95": 1.8989995271902673,
+      "resid_sd": 2.585340076539403
+     },
+     "trend_W_m2_per_dec": -7.689151293766779,
+     "trend_W_m2_ci95": 5.122659419413939,
+     "mean_flux_W_m2": 269.7556974641986,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.7720535316887898,
+      "n_eff": 29.971739660650105,
+      "slope_per_dec": -4.632833797292033,
+      "slope_ci95": 2.873824790915213,
+      "resid_sd": 2.477247443893716,
+      "step": 2.7289777308488614,
+      "step_ci95": 3.518499017491756
+     },
+     "step_pct": 2.7289777308488614,
+     "step_ci95_pct": 3.518499017491756,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.7838772818848367,
+      "n_eff": 25.07874454377795,
+      "slope_per_dec": -2.2628679656837165,
+      "slope_ci95": 1.1626701858007134,
+      "resid_sd": 1.370806876989383
+     },
+     "trend_W_m2_per_dec": -6.178221057464075,
+     "trend_W_m2_ci95": 3.1743935279181215,
+     "mean_flux_W_m2": 273.0261398878105,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.7714023320066311,
+      "n_eff": 26.71313931320387,
+      "slope_per_dec": -2.8619257660634467,
+      "slope_ci95": 1.627424219069049,
+      "resid_sd": 1.3434281987711598,
+      "step": 0.9953875235638279,
+      "step_ci95": 1.9623398987725689
+     },
+     "step_pct": 0.9953875235638279,
+     "step_ci95_pct": 1.9623398987725689,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_0469": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.605206169417906,
+      "n_eff": 58.04322571919894,
+      "slope_per_dec": -2.9031590553208204,
+      "slope_ci95": 0.9297479942806196,
+      "resid_sd": 2.0020857498265707
+     },
+     "trend_W_m2_per_dec": -8.021329248916,
+     "trend_W_m2_ci95": 2.56886193230635,
+     "mean_flux_W_m2": 276.2965823114223,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.5956556911555965,
+      "n_eff": 59.80316268490911,
+      "slope_per_dec": -3.417688333366282,
+      "slope_ci95": 1.2674565796804342,
+      "resid_sd": 1.982586771894914,
+      "step": 1.0564991860529638,
+      "step_ci95": 1.8066710553885956
+     },
+     "step_pct": 1.0564991860529638,
+     "step_ci95_pct": 1.8066710553885956,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.7891962848708449,
+      "n_eff": 27.452139287578902,
+      "slope_per_dec": -3.1728363351876037,
+      "slope_ci95": 2.199146626938613,
+      "resid_sd": 3.0516682330417826
+     },
+     "trend_W_m2_per_dec": -8.558906785382838,
+     "trend_W_m2_ci95": 5.932323321758653,
+     "mean_flux_W_m2": 269.7556974641986,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.7672376050326342,
+      "n_eff": 30.688368034356508,
+      "slope_per_dec": -5.206920561596231,
+      "slope_ci95": 3.3541830265410892,
+      "resid_sd": 2.9330285662440563,
+      "step": 3.1142872451591823,
+      "step_ci95": 4.106614196063748
+     },
+     "step_pct": 3.1142872451591823,
+     "step_ci95_pct": 4.106614196063748,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.7894850770562002,
+      "n_eff": 24.351468256473204,
+      "slope_per_dec": -2.9231076700255354,
+      "slope_ci95": 1.4999282938457876,
+      "resid_sd": 1.7372303856489428
+     },
+     "trend_W_m2_per_dec": -7.980848036235236,
+     "trend_W_m2_ci95": 4.0951963217722485,
+     "mean_flux_W_m2": 273.0261398878105,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.7730950378722853,
+      "n_eff": 26.49002233788898,
+      "slope_per_dec": -3.814604484733861,
+      "slope_ci95": 2.055011084328292,
+      "resid_sd": 1.6875394290644117,
+      "step": 1.4813008128682603,
+      "step_ci95": 2.4779219799887895
+     },
+     "step_pct": 1.4813008128682603,
+     "step_ci95_pct": 2.4779219799887895,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_0555": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.5787217613364087,
+      "n_eff": 62.97605237318435,
+      "slope_per_dec": -1.8605925352175807,
+      "slope_ci95": 0.7228565029590011,
+      "resid_sd": 1.6265284132092122
+     },
+     "trend_W_m2_per_dec": -5.140753585547621,
+     "trend_W_m2_ci95": 1.997227812691585,
+     "mean_flux_W_m2": 276.2965823114223,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.5769432677565224,
+      "n_eff": 63.31324078100956,
+      "slope_per_dec": -2.054733065704133,
+      "slope_ci95": 1.007432674559083,
+      "resid_sd": 1.6258654336743226,
+      "step": 0.39863487111575335,
+      "step_ci95": 1.4360250935282677
+     },
+     "step_pct": 0.39863487111575335,
+     "step_ci95_pct": 1.4360250935282677,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.7980316648779504,
+      "n_eff": 26.172298854721156,
+      "slope_per_dec": -2.8520676558370153,
+      "slope_ci95": 1.8604223983943102,
+      "resid_sd": 2.5092611149721025
+     },
+     "trend_W_m2_per_dec": -7.6936149971539605,
+     "trend_W_m2_ci95": 5.0185954165687425,
+     "mean_flux_W_m2": 269.7556974641986,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.7788187816914448,
+      "n_eff": 28.971598679034354,
+      "slope_per_dec": -4.486065491418287,
+      "slope_ci95": 2.86197823406741,
+      "resid_sd": 2.416496952969657,
+      "step": 2.501734466990623,
+      "step_ci95": 3.5039949674322597
+     },
+     "step_pct": 2.501734466990623,
+     "step_ci95_pct": 3.5039949674322597,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.7769591345382614,
+      "n_eff": 25.9822852721804,
+      "slope_per_dec": -2.1697076069231045,
+      "slope_ci95": 1.0978207551445902,
+      "resid_sd": 1.3221833109684502
+     },
+     "trend_W_m2_per_dec": -5.9238689260343405,
+     "trend_W_m2_ci95": 2.9973376306584862,
+     "mean_flux_W_m2": 273.0261398878105,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.7688821702980506,
+      "n_eff": 27.04611508421865,
+      "slope_per_dec": -2.664555671522315,
+      "slope_ci95": 1.567213713929199,
+      "resid_sd": 1.3037430806174823,
+      "step": 0.8222338299401765,
+      "step_ci95": 1.8897383759632504
+     },
+     "step_pct": 0.8222338299401765,
+     "step_ci95_pct": 1.8897383759632504,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_0645": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.6527183977327101,
+      "n_eff": 49.59009244860802,
+      "slope_per_dec": -1.53290450158522,
+      "slope_ci95": 0.8002731632619337,
+      "resid_sd": 1.5817880982144232
+     },
+     "trend_W_m2_per_dec": -4.235362747977906,
+     "trend_W_m2_ci95": 2.2111273992482317,
+     "mean_flux_W_m2": 276.2965823114223,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.6470747207520472,
+      "n_eff": 50.568662643602984,
+      "slope_per_dec": -1.8728168636547116,
+      "slope_ci95": 1.1028926981553158,
+      "resid_sd": 1.5720606799829253,
+      "step": 0.6979527680522613,
+      "step_ci95": 1.57209670682291
+     },
+     "step_pct": 0.6979527680522613,
+     "step_ci95_pct": 1.57209670682291,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.8005858464666339,
+      "n_eff": 25.804655670515015,
+      "slope_per_dec": -2.7125292926065447,
+      "slope_ci95": 1.699453770620785,
+      "resid_sd": 2.272810377234525
+     },
+     "trend_W_m2_per_dec": -7.317202312191476,
+     "trend_W_m2_ci95": 4.584373372019721,
+     "mean_flux_W_m2": 269.7556974641986,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.7808768041325111,
+      "n_eff": 28.668858238060334,
+      "slope_per_dec": -4.208308251479025,
+      "slope_ci95": 2.6067151469423777,
+      "resid_sd": 2.186843950831355,
+      "step": 2.290114279790009,
+      "step_ci95": 3.1914696791507455
+     },
+     "step_pct": 2.290114279790009,
+     "step_ci95_pct": 3.1914696791507455,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.7828190030387245,
+      "n_eff": 25.21650615926687,
+      "slope_per_dec": -1.797827657401841,
+      "slope_ci95": 1.016661262713281,
+      "resid_sd": 1.2026255349145674
+     },
+     "trend_W_m2_per_dec": -4.908539454839697,
+     "trend_W_m2_ci95": 2.7757510013207427,
+     "mean_flux_W_m2": 273.0261398878105,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.772726815276828,
+      "n_eff": 26.538521802836275,
+      "slope_per_dec": -2.2881031975939914,
+      "slope_ci95": 1.4379133567901856,
+      "resid_sd": 1.182139653090591,
+      "step": 0.8146361761860775,
+      "step_ci95": 1.7338286587755756
+     },
+     "step_pct": 0.8146361761860775,
+     "step_ci95_pct": 1.7338286587755756,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_0858": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.6320931202038647,
+      "n_eff": 53.19918487312936,
+      "slope_per_dec": -0.8312697676668925,
+      "slope_ci95": 0.6905307582625791,
+      "resid_sd": 1.4182849882562594
+     },
+     "trend_W_m2_per_dec": -2.2967699578517244,
+     "trend_W_m2_ci95": 1.9079128848886555,
+     "mean_flux_W_m2": 276.2965823114223,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.6319399541381678,
+      "n_eff": 53.22632772310826,
+      "slope_per_dec": -0.7827411406595258,
+      "slope_ci95": 0.9688635687284018,
+      "resid_sd": 1.4210282537673868,
+      "step": -0.09964535959608081,
+      "step_ci95": 1.3810475201315675
+     },
+     "step_pct": -0.09964535959608081,
+     "step_ci95_pct": 1.3810475201315675,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.7945374860671395,
+      "n_eff": 26.676938274091547,
+      "slope_per_dec": -2.539778114850361,
+      "slope_ci95": 1.5636898041925822,
+      "resid_sd": 2.133230647844839
+     },
+     "trend_W_m2_per_dec": -6.851196167757665,
+     "trend_W_m2_ci95": 4.218142337476261,
+     "mean_flux_W_m2": 269.7556974641986,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.7724294319750643,
+      "n_eff": 29.915968101886037,
+      "slope_per_dec": -3.9756874857651248,
+      "slope_ci95": 2.3791613109017926,
+      "resid_sd": 2.0485254299234485,
+      "step": 2.1984508709060844,
+      "step_ci95": 2.912869553260573
+     },
+     "step_pct": 2.1984508709060844,
+     "step_ci95_pct": 2.912869553260573,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.7559693483403187,
+      "n_eff": 28.76721335785185,
+      "slope_per_dec": -1.458943925592425,
+      "slope_ci95": 0.8784471697603112,
+      "resid_sd": 1.1238782355772505
+     },
+     "trend_W_m2_per_dec": -3.983298283172688,
+     "trend_W_m2_ci95": 2.3983903985502995,
+     "mean_flux_W_m2": 273.0261398878105,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.7516394954446505,
+      "n_eff": 29.350002998137956,
+      "slope_per_dec": -1.720644900964301,
+      "slope_ci95": 1.2796876868943554,
+      "resid_sd": 1.11953302829123,
+      "step": 0.43483931871770976,
+      "step_ci95": 1.5430409456467762
+     },
+     "step_pct": 0.43483931871770976,
+     "step_ci95_pct": 1.5430409456467762,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_1240": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.4079693244954118,
+      "n_eff": 99.23457634217662,
+      "slope_per_dec": -1.4771367554177186,
+      "slope_ci95": 0.44330238823130824,
+      "resid_sd": 1.2691277258362583
+     },
+     "trend_W_m2_per_dec": -4.08127837128499,
+     "trend_W_m2_ci95": 1.2248293479880175,
+     "mean_flux_W_m2": 276.2965823114223,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.3927384936807746,
+      "n_eff": 102.9006637940932,
+      "slope_per_dec": -1.1332173269058865,
+      "slope_ci95": 0.5993957714990006,
+      "resid_sd": 1.2550691258830518,
+      "step": -0.706180603892571,
+      "step_ci95": 0.8543969146166702
+     },
+     "step_pct": -0.706180603892571,
+     "step_ci95_pct": 0.8543969146166702,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.7656883934368237,
+      "n_eff": 30.919727700624698,
+      "slope_per_dec": -2.474491780111391,
+      "slope_ci95": 1.3860348582476016,
+      "resid_sd": 2.062417987851428
+     },
+     "trend_W_m2_per_dec": -6.675082560133746,
+     "trend_W_m2_ci95": 3.738907998962734,
+     "mean_flux_W_m2": 269.7556974641986,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.7281650974735081,
+      "n_eff": 36.65016287001106,
+      "slope_per_dec": -4.152971469643099,
+      "slope_ci95": 1.9956501927229453,
+      "resid_sd": 1.939336214510559,
+      "step": 2.5698384661271034,
+      "step_ci95": 2.4433268390439182
+     },
+     "step_pct": 2.5698384661271034,
+     "step_ci95_pct": 2.4433268390439182,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "the step is in CERES only"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.6077296964899613,
+      "n_eff": 50.505973114669665,
+      "slope_per_dec": -2.1865410475932916,
+      "slope_ci95": 0.5905945752892774,
+      "resid_sd": 1.0387024921952326
+     },
+     "trend_W_m2_per_dec": -5.9698286193064565,
+     "trend_W_m2_ci95": 1.6124775712991226,
+     "mean_flux_W_m2": 273.0261398878105,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.5907455896436359,
+      "n_eff": 53.25531844645608,
+      "slope_per_dec": -2.592880242793396,
+      "slope_ci95": 0.8275039519589924,
+      "resid_sd": 1.0226258011397347,
+      "step": 0.6751685145920431,
+      "step_ci95": 0.997800083281305
+     },
+     "step_pct": 0.6751685145920431,
+     "step_ci95_pct": 0.997800083281305,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    }
+   },
+   "img_swir": {
+    "terra": {
+     "trend": {
+      "n": 236,
+      "r1": 0.3111170489192945,
+      "n_eff": 123.99836962615369,
+      "slope_per_dec": -1.0035476579541232,
+      "slope_ci95": 0.5935334332663161,
+      "resid_sd": 1.9082107314045993
+     },
+     "trend_W_m2_per_dec": -2.7727678807935643,
+     "trend_W_m2_ci95": 1.639912590990478,
+     "mean_flux_W_m2": 276.2965823114223,
+     "trend_with_step": {
+      "n": 236,
+      "r1": 0.306157578137746,
+      "n_eff": 125.36528080551655,
+      "slope_per_dec": -1.2773295785789207,
+      "slope_ci95": 0.820313251712476,
+      "resid_sd": 1.9052628780494736,
+      "step": 0.5621650480121907,
+      "step_ci95": 1.169299392168762
+     },
+     "step_pct": 0.5621650480121907,
+     "step_ci95_pct": 1.169299392168762,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "undetermined"
+    },
+    "aqua": {
+     "trend": {
+      "n": 233,
+      "r1": 0.5659678152687623,
+      "n_eff": 64.57955141627342,
+      "slope_per_dec": -2.5493013983801855,
+      "slope_ci95": 1.1142163687651958,
+      "resid_sd": 2.4960830355949235
+     },
+     "trend_W_m2_per_dec": -6.876885767665037,
+     "trend_W_m2_ci95": 3.0056621368228207,
+     "mean_flux_W_m2": 269.7556974641986,
+     "trend_with_step": {
+      "n": 233,
+      "r1": 0.5148736187898733,
+      "n_eff": 74.61642041945048,
+      "slope_per_dec": -4.463216213871242,
+      "slope_ci95": 1.6358718223038444,
+      "resid_sd": 2.3649661617081725,
+      "step": 2.9303017155433935,
+      "step_ci95": 2.0028407499698333
+     },
+     "step_pct": 2.9303017155433935,
+     "step_ci95_pct": 2.0028407499698333,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "the step is in CERES only"
+    },
+    "combined": {
+     "trend": {
+      "n": 207,
+      "r1": 0.30398768438720397,
+      "n_eff": 110.48766108520049,
+      "slope_per_dec": -1.7168117128483824,
+      "slope_ci95": 0.6219549527581673,
+      "resid_sd": 1.659013168791262
+     },
+     "trend_W_m2_per_dec": -4.687344748731739,
+     "trend_W_m2_ci95": 1.6980995993566794,
+     "mean_flux_W_m2": 273.0261398878105,
+     "trend_with_step": {
+      "n": 207,
+      "r1": 0.2728127336867729,
+      "n_eff": 118.26387350071991,
+      "slope_per_dec": -2.458172371484082,
+      "slope_ci95": 0.8559109234897037,
+      "resid_sd": 1.6241609781212658,
+      "step": 1.2318363096170055,
+      "step_ci95": 1.032053065991553
+     },
+     "step_pct": 1.2318363096170055,
+     "step_ci95_pct": 1.032053065991553,
+     "decision_trend": "CERES drifts against MODIS by a signal-size amount",
+     "decision_step": "the step is in CERES only"
+    }
+   }
+  }
+ },
+ "placebo_T2020_terra_minus_aqua": {
+  "trend": {
+   "n": 207,
+   "r1": 0.6173585922744181,
+   "n_eff": 48.97291904067517,
+   "slope_per_dec": 0.14391558861547657,
+   "slope_ci95": 0.6781963437815172,
+   "resid_sd": 1.1727918077760198
+  },
+  "excludes_zero": false
+ },
+ "pooled_three_bands_combined": {
+  "trend": {
+   "n": 207,
+   "r1": 0.7695370834317293,
+   "n_eff": 26.95949363045523,
+   "slope_per_dec": -1.4275704063756969,
+   "slope_ci95": 0.5667516231967583,
+   "resid_sd": 0.6977908478581648
+  },
+  "trend_W_m2_per_dec": -3.308256367514664,
+  "ci95_W_m2": 1.3133920806050314,
+  "area_weights": [
+   0.19746542181734927,
+   0.6050691563653016,
+   0.19746542181734927
+  ],
+  "mean_flux_W_m2": 231.74032977565258,
+  "pi_value_W_m2_per_dec": -0.109,
+  "differs_from_pi_by_gt_0p3_literal": true,
+  "abs_trend_W_m2": 3.308256367514664
+ },
+ "production_code_steps": {
+  "codes": {
+   "terra": {
+    "events": [
+     {
+      "event": "2015-01",
+      "from": "400403",
+      "to": "401404",
+      "new_code": true,
+      "days_by_code": {
+       "401404": 4
+      }
+     },
+     {
+      "event": "2016-03",
+      "from": "401404",
+      "to": "403405",
+      "new_code": true,
+      "days_by_code": {
+       "403405": 4
+      }
+     },
+     {
+      "event": "2018-02",
+      "from": "403405",
+      "to": "404405",
+      "new_code": true,
+      "days_by_code": {
+       "404405": 4
+      }
+     },
+     {
+      "event": "2020-06",
+      "from": "404405",
+      "to": "405405",
+      "new_code": true,
+      "days_by_code": {
+       "405405": 4
+      }
+     },
+     {
+      "event": "2021-08",
+      "from": "405405",
+      "to": "406405",
+      "new_code": true,
+      "days_by_code": {
+       "406405": 4
+      }
+     }
+    ],
+    "month_majority_codes": {
+     "2000-03": "400403",
+     "2000-04": "400403",
+     "2000-05": "400403",
+     "2000-06": "400403",
+     "2000-07": "400403",
+     "2000-08": "400403",
+     "2000-09": "400403",
+     "2000-10": "400403",
+     "2000-11": "400403",
+     "2000-12": "400403",
+     "2001-01": "400403",
+     "2001-02": "400403",
+     "2001-03": "400403",
+     "2001-04": "400403",
+     "2001-05": "400403",
+     "2001-06": "400403",
+     "2001-07": "400403",
+     "2001-08": "400403",
+     "2001-09": "400403",
+     "2001-10": "400403",
+     "2001-11": "400403",
+     "2001-12": "400403",
+     "2002-01": "400403",
+     "2002-02": "400403",
+     "2002-03": "400403",
+     "2002-04": "400403",
+     "2002-05": "400403",
+     "2002-06": "400403",
+     "2002-07": "400403",
+     "2002-08": "400403",
+     "2002-09": "400403",
+     "2002-10": "400403",
+     "2002-11": "400403",
+     "2002-12": "400403",
+     "2003-01": "400403",
+     "2003-02": "400403",
+     "2003-03": "400403",
+     "2003-04": "400403",
+     "2003-05": "400403",
+     "2003-06": "400403",
+     "2003-07": "400403",
+     "2003-08": "400403",
+     "2003-09": "400403",
+     "2003-10": "400403",
+     "2003-11": "400403",
+     "2003-12": "400403",
+     "2004-01": "400403",
+     "2004-02": "400403",
+     "2004-03": "400403",
+     "2004-04": "400403",
+     "2004-05": "400403",
+     "2004-06": "400403",
+     "2004-07": "400403",
+     "2004-08": "400403",
+     "2004-09": "400403",
+     "2004-10": "400403",
+     "2004-11": "400403",
+     "2004-12": "400403",
+     "2005-01": "400403",
+     "2005-02": "400403",
+     "2005-03": "400403",
+     "2005-04": "400403",
+     "2005-05": "400403",
+     "2005-06": "400403",
+     "2005-07": "400403",
+     "2005-08": "400403",
+     "2005-09": "400403",
+     "2005-10": "400403",
+     "2005-11": "400403",
+     "2005-12": "400403",
+     "2006-03": "400403",
+     "2006-04": "400403",
+     "2006-05": "400403",
+     "2006-06": "400403",
+     "2006-07": "400403",
+     "2006-08": "400403",
+     "2006-09": "400403",
+     "2006-10": "400403",
+     "2006-11": "400403",
+     "2006-12": "400403",
+     "2007-01": "400403",
+     "2007-02": "400403",
+     "2007-03": "400403",
+     "2007-04": "400403",
+     "2007-05": "400403",
+     "2007-06": "400403",
+     "2007-07": "400403",
+     "2007-08": "400403",
+     "2007-09": "400403",
+     "2007-10": "400403",
+     "2007-11": "400403",
+     "2007-12": "400403",
+     "2008-01": "400403",
+     "2008-02": "400403",
+     "2008-03": "400403",
+     "2008-04": "400403",
+     "2008-05": "400403",
+     "2008-06": "400403",
+     "2008-07": "400403",
+     "2008-08": "400403",
+     "2008-09": "400403",
+     "2008-10": "400403",
+     "2008-11": "400403",
+     "2008-12": "400403",
+     "2009-01": "400403",
+     "2009-02": "400403",
+     "2009-03": "400403",
+     "2009-04": "400403",
+     "2009-05": "400403",
+     "2009-06": "400403",
+     "2009-07": "400403",
+     "2009-08": "400403",
+     "2009-09": "400403",
+     "2009-10": "400403",
+     "2009-11": "400403",
+     "2009-12": "400403",
+     "2010-01": "400403",
+     "2010-02": "400403",
+     "2010-03": "400403",
+     "2010-04": "400403",
+     "2010-05": "400403",
+     "2010-06": "400403",
+     "2010-07": "400403",
+     "2010-08": "400403",
+     "2010-09": "400403",
+     "2010-10": "400403",
+     "2010-11": "400403",
+     "2010-12": "400403",
+     "2011-01": "400403",
+     "2011-02": "400403",
+     "2011-03": "400403",
+     "2011-04": "400403",
+     "2011-05": "400403",
+     "2011-06": "400403",
+     "2011-07": "400403",
+     "2011-08": "400403",
+     "2011-09": "400403",
+     "2011-10": "400403",
+     "2011-11": "400403",
+     "2011-12": "400403",
+     "2012-01": "400403",
+     "2012-02": "400403",
+     "2012-03": "400403",
+     "2012-04": "400403",
+     "2012-05": "400403",
+     "2012-06": "400403",
+     "2012-07": "400403",
+     "2012-08": "400403",
+     "2012-09": "400403",
+     "2012-10": "400403",
+     "2012-11": "400403",
+     "2012-12": "400403",
+     "2013-01": "400403",
+     "2013-02": "400403",
+     "2013-03": "400403",
+     "2013-04": "400403",
+     "2013-05": "400403",
+     "2013-06": "400403",
+     "2013-07": "400403",
+     "2013-08": "400403",
+     "2013-09": "400403",
+     "2013-10": "400403",
+     "2013-11": "400403",
+     "2013-12": "400403",
+     "2014-01": "400403",
+     "2014-02": "400403",
+     "2014-03": "400403",
+     "2014-04": "400403",
+     "2014-05": "400403",
+     "2014-06": "400403",
+     "2014-07": "400403",
+     "2014-08": "400403",
+     "2014-09": "400403",
+     "2014-10": "400403",
+     "2014-11": "400403",
+     "2014-12": "400403",
+     "2015-01": "401404",
+     "2015-02": "401404",
+     "2015-03": "401404",
+     "2015-04": "401404",
+     "2015-05": "401404",
+     "2015-06": "401404",
+     "2015-07": "401404",
+     "2015-08": "401404",
+     "2015-09": "401404",
+     "2015-10": "401404",
+     "2015-11": "401404",
+     "2015-12": "401404",
+     "2016-01": "401404",
+     "2016-02": "401404",
+     "2016-03": "403405",
+     "2016-04": "403405",
+     "2016-05": "403405",
+     "2016-06": "403405",
+     "2016-07": "403405",
+     "2016-08": "403405",
+     "2016-09": "403405",
+     "2016-10": "403405",
+     "2016-11": "403405",
+     "2016-12": "403405",
+     "2017-01": "403405",
+     "2017-02": "403405",
+     "2017-03": "403405",
+     "2017-04": "403405",
+     "2017-05": "403405",
+     "2017-06": "403405",
+     "2017-07": "403405",
+     "2017-08": "403405",
+     "2017-09": "403405",
+     "2017-10": "403405",
+     "2017-11": "403405",
+     "2017-12": "403405",
+     "2018-01": "403405",
+     "2018-02": "404405",
+     "2018-03": "404405",
+     "2018-04": "404405",
+     "2018-05": "404405",
+     "2018-06": "404405",
+     "2018-07": "404405",
+     "2018-08": "404405",
+     "2018-09": "404405",
+     "2018-10": "404405",
+     "2018-11": "404405",
+     "2018-12": "404405",
+     "2019-01": "404405",
+     "2019-02": "404405",
+     "2019-03": "404405",
+     "2019-04": "404405",
+     "2019-05": "404405",
+     "2019-06": "404405",
+     "2019-07": "404405",
+     "2019-08": "404405",
+     "2019-09": "404405",
+     "2019-10": "404405",
+     "2019-11": "404405",
+     "2019-12": "404405",
+     "2020-01": "404405",
+     "2020-02": "404405",
+     "2020-03": "404405",
+     "2020-04": "404405",
+     "2020-05": "404405",
+     "2020-06": "405405",
+     "2020-07": "405405",
+     "2020-08": "405405",
+     "2020-09": "405405",
+     "2020-10": "405405",
+     "2020-11": "405405",
+     "2020-12": "405405",
+     "2021-01": "405405",
+     "2021-02": "405405",
+     "2021-03": "405405",
+     "2021-04": "405405",
+     "2021-05": "405405",
+     "2021-06": "405405",
+     "2021-07": "405405",
+     "2021-08": "406405",
+     "2021-09": "406405",
+     "2021-10": "406405",
+     "2021-11": "406405",
+     "2021-12": "406405",
+     "2022-01": "406405",
+     "2022-02": "406405",
+     "2022-03": "406405",
+     "2022-04": "406405",
+     "2022-05": "406405",
+     "2022-06": "406405",
+     "2022-07": "406405",
+     "2022-08": "406405",
+     "2022-09": "406405",
+     "2022-10": "406405",
+     "2022-11": "406405",
+     "2022-12": "406405"
+    },
+    "day_ties": []
+   },
+   "aqua": {
+    "events": [
+     {
+      "event": "2015-01",
+      "from": "400403",
+      "to": "401404",
+      "new_code": true,
+      "days_by_code": {
+       "401404": 4
+      }
+     },
+     {
+      "event": "2016-03",
+      "from": "401404",
+      "to": "403405",
+      "new_code": true,
+      "days_by_code": {
+       "403405": 4
+      }
+     },
+     {
+      "event": "2018-02",
+      "from": "403405",
+      "to": "404405",
+      "new_code": true,
+      "days_by_code": {
+       "404405": 4
+      }
+     },
+     {
+      "event": "2020-06",
+      "from": "404405",
+      "to": "405405",
+      "new_code": true,
+      "days_by_code": {
+       "405405": 4
+      }
+     },
+     {
+      "event": "2021-08",
+      "from": "405405",
+      "to": "406405",
+      "new_code": true,
+      "days_by_code": {
+       "406405": 4
+      }
+     },
+     {
+      "event": "2022-04",
+      "from": "406405",
+      "to": "408405",
+      "new_code": true,
+      "days_by_code": {
+       "408405": 1
+      }
+     },
+     {
+      "event": "2022-08",
+      "from": "408405",
+      "to": "406405",
+      "new_code": false,
+      "days_by_code": {
+       "408405": 1,
+       "406405": 3
+      }
+     }
+    ],
+    "month_majority_codes": {
+     "2002-07": "400403",
+     "2002-08": "400403",
+     "2002-09": "400403",
+     "2002-10": "400403",
+     "2002-11": "400403",
+     "2002-12": "400403",
+     "2003-01": "400403",
+     "2003-02": "400403",
+     "2003-03": "400403",
+     "2003-04": "400403",
+     "2003-05": "400403",
+     "2003-06": "400403",
+     "2003-07": "400403",
+     "2003-08": "400403",
+     "2003-09": "400403",
+     "2003-10": "400403",
+     "2003-11": "400403",
+     "2003-12": "400403",
+     "2004-01": "400403",
+     "2004-02": "400403",
+     "2004-03": "400403",
+     "2004-04": "400403",
+     "2004-05": "400403",
+     "2004-06": "400403",
+     "2004-07": "400403",
+     "2004-08": "400403",
+     "2004-09": "400403",
+     "2004-10": "400403",
+     "2004-11": "400403",
+     "2004-12": "400403",
+     "2005-01": "400403",
+     "2005-02": "400403",
+     "2005-03": "400403",
+     "2005-04": "400403",
+     "2005-05": "400403",
+     "2005-06": "400403",
+     "2005-07": "400403",
+     "2005-08": "400403",
+     "2005-09": "400403",
+     "2005-10": "400403",
+     "2005-11": "400403",
+     "2005-12": "400403",
+     "2006-01": "400403",
+     "2006-02": "400403",
+     "2006-03": "400403",
+     "2006-04": "400403",
+     "2006-05": "400403",
+     "2006-06": "400403",
+     "2006-07": "400403",
+     "2006-08": "400403",
+     "2006-09": "400403",
+     "2006-10": "400403",
+     "2006-11": "400403",
+     "2006-12": "400403",
+     "2007-01": "400403",
+     "2007-02": "400403",
+     "2007-03": "400403",
+     "2007-04": "400403",
+     "2007-05": "400403",
+     "2007-06": "400403",
+     "2007-07": "400403",
+     "2007-08": "400403",
+     "2007-09": "400403",
+     "2007-10": "400403",
+     "2007-11": "400403",
+     "2007-12": "400403",
+     "2008-01": "400403",
+     "2008-02": "400403",
+     "2008-03": "400403",
+     "2008-04": "400403",
+     "2008-05": "400403",
+     "2008-06": "400403",
+     "2008-07": "400403",
+     "2008-08": "400403",
+     "2008-09": "400403",
+     "2008-10": "400403",
+     "2008-11": "400403",
+     "2008-12": "400403",
+     "2009-01": "400403",
+     "2009-02": "400403",
+     "2009-03": "400403",
+     "2009-04": "400403",
+     "2009-05": "400403",
+     "2009-06": "400403",
+     "2009-07": "400403",
+     "2009-08": "400403",
+     "2009-09": "400403",
+     "2009-10": "400403",
+     "2009-11": "400403",
+     "2009-12": "400403",
+     "2010-01": "400403",
+     "2010-02": "400403",
+     "2010-03": "400403",
+     "2010-04": "400403",
+     "2010-05": "400403",
+     "2010-06": "400403",
+     "2010-07": "400403",
+     "2010-08": "400403",
+     "2010-09": "400403",
+     "2010-10": "400403",
+     "2010-11": "400403",
+     "2010-12": "400403",
+     "2011-01": "400403",
+     "2011-02": "400403",
+     "2011-03": "400403",
+     "2011-04": "400403",
+     "2011-05": "400403",
+     "2011-06": "400403",
+     "2011-07": "400403",
+     "2011-08": "400403",
+     "2011-09": "400403",
+     "2011-10": "400403",
+     "2011-11": "400403",
+     "2011-12": "400403",
+     "2012-01": "400403",
+     "2012-02": "400403",
+     "2012-03": "400403",
+     "2012-04": "400403",
+     "2012-05": "400403",
+     "2012-06": "400403",
+     "2012-07": "400403",
+     "2012-08": "400403",
+     "2012-09": "400403",
+     "2012-10": "400403",
+     "2012-11": "400403",
+     "2012-12": "400403",
+     "2013-01": "400403",
+     "2013-02": "400403",
+     "2013-03": "400403",
+     "2013-04": "400403",
+     "2013-05": "400403",
+     "2013-06": "400403",
+     "2013-07": "400403",
+     "2013-08": "400403",
+     "2013-09": "400403",
+     "2013-10": "400403",
+     "2013-11": "400403",
+     "2013-12": "400403",
+     "2014-01": "400403",
+     "2014-02": "400403",
+     "2014-03": "400403",
+     "2014-04": "400403",
+     "2014-05": "400403",
+     "2014-06": "400403",
+     "2014-07": "400403",
+     "2014-08": "400403",
+     "2014-09": "400403",
+     "2014-10": "400403",
+     "2014-11": "400403",
+     "2014-12": "400403",
+     "2015-01": "401404",
+     "2015-02": "401404",
+     "2015-03": "401404",
+     "2015-04": "401404",
+     "2015-05": "401404",
+     "2015-06": "401404",
+     "2015-07": "401404",
+     "2015-08": "401404",
+     "2015-09": "401404",
+     "2015-10": "401404",
+     "2015-11": "401404",
+     "2015-12": "401404",
+     "2016-01": "401404",
+     "2016-03": "403405",
+     "2016-04": "403405",
+     "2016-05": "403405",
+     "2016-06": "403405",
+     "2016-07": "403405",
+     "2016-08": "403405",
+     "2016-09": "403405",
+     "2016-10": "403405",
+     "2016-11": "403405",
+     "2016-12": "403405",
+     "2017-01": "403405",
+     "2017-02": "403405",
+     "2017-03": "403405",
+     "2017-04": "403405",
+     "2017-05": "403405",
+     "2017-06": "403405",
+     "2017-07": "403405",
+     "2017-08": "403405",
+     "2017-09": "403405",
+     "2017-10": "403405",
+     "2017-11": "403405",
+     "2017-12": "403405",
+     "2018-01": "403405",
+     "2018-02": "404405",
+     "2018-03": "404405",
+     "2018-04": "404405",
+     "2018-05": "404405",
+     "2018-06": "404405",
+     "2018-07": "404405",
+     "2018-08": "404405",
+     "2018-09": "404405",
+     "2018-10": "404405",
+     "2018-11": "404405",
+     "2018-12": "404405",
+     "2019-01": "404405",
+     "2019-02": "404405",
+     "2019-03": "404405",
+     "2019-04": "404405",
+     "2019-05": "404405",
+     "2019-06": "404405",
+     "2019-07": "404405",
+     "2019-08": "404405",
+     "2019-09": "404405",
+     "2019-10": "404405",
+     "2019-11": "404405",
+     "2019-12": "404405",
+     "2020-01": "404405",
+     "2020-02": "404405",
+     "2020-03": "404405",
+     "2020-04": "404405",
+     "2020-05": "404405",
+     "2020-06": "405405",
+     "2020-07": "405405",
+     "2020-08": "405405",
+     "2020-09": "405405",
+     "2020-10": "405405",
+     "2020-11": "405405",
+     "2020-12": "405405",
+     "2021-01": "405405",
+     "2021-02": "405405",
+     "2021-03": "405405",
+     "2021-04": "405405",
+     "2021-05": "405405",
+     "2021-06": "405405",
+     "2021-07": "405405",
+     "2021-08": "406405",
+     "2021-09": "406405",
+     "2021-10": "406405",
+     "2021-11": "406405",
+     "2021-12": "406405",
+     "2022-01": "406405",
+     "2022-02": "406405",
+     "2022-03": "406405",
+     "2022-04": "408405",
+     "2022-05": "408405",
+     "2022-06": "408405",
+     "2022-07": "408405",
+     "2022-08": "406405",
+     "2022-09": "406405",
+     "2022-10": "406405",
+     "2022-11": "406405",
+     "2022-12": "406405"
+    },
+    "day_ties": []
+   }
+  },
+  "steps": {
+   "S4060": {
+    "terra": {
+     "welch_steps_pct": [
+      {
+       "event": "2015-01",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": -1.0528586981176324,
+       "ci95_pct": 0.4717148752834775,
+       "df": 40.06071373985895,
+       "flag_ci_excludes0_and_abs_gt_0p5": true
+      },
+      {
+       "event": "2016-03",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": -0.7485381462434487,
+       "ci95_pct": 0.48072833303901985,
+       "df": 45.99950723297331,
+       "flag_ci_excludes0_and_abs_gt_0p5": true
+      },
+      {
+       "event": "2018-02",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": -0.3799876824281849,
+       "ci95_pct": 0.4273071392729092,
+       "df": 42.52993100753756,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2020-06",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": 0.28785597707595234,
+       "ci95_pct": 0.39244846477967776,
+       "df": 45.98384420464003,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2021-08",
+       "n_before": 24,
+       "n_after": 16,
+       "step_pct": 0.7041314944027159,
+       "ci95_pct": 0.4324741246539324,
+       "df": 36.914534311225566,
+       "flag_ci_excludes0_and_abs_gt_0p5": true
+      }
+     ],
+     "primary_trend_with_code_steps": {
+      "n": 236,
+      "r1": 0.5865327624055577,
+      "n_eff": 61.50409899152457,
+      "slope_per_dec": -3.232102638813812,
+      "slope_ci95": 1.505449460107083,
+      "step_terms_pct": {
+       "2015-01": {
+        "step": 0.9576616937254112,
+        "ci95": 2.677173171621405
+       },
+       "2016-03": {
+        "step": 0.010915874978247864,
+        "ci95": 2.9295009917547663
+       },
+       "2018-02": {
+        "step": 0.27196350436767713,
+        "ci95": 2.556748513091596
+       }
+      },
+      "events_dropped": []
+     },
+     "events_in_primary_period": [
+      "2015-01",
+      "2016-03",
+      "2018-02"
+     ]
+    },
+    "aqua": {
+     "welch_steps_pct": [
+      {
+       "event": "2015-01",
+       "n_before": 24,
+       "n_after": 23,
+       "step_pct": -0.1754277171876012,
+       "ci95_pct": 0.26319464377127494,
+       "df": 44.53459221791298,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2016-03",
+       "n_before": 23,
+       "n_after": 24,
+       "step_pct": -0.2221266760820242,
+       "ci95_pct": 0.2647885007041036,
+       "df": 44.94084368435336,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2018-02",
+       "n_before": 23,
+       "n_after": 24,
+       "step_pct": 0.015260457964642482,
+       "ci95_pct": 0.2825356287532048,
+       "df": 44.67977437522844,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2020-06",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": -0.2778212526237689,
+       "ci95_pct": 0.329696421361097,
+       "df": 44.9572904620105,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2021-08",
+       "n_before": 24,
+       "n_after": 16,
+       "step_pct": -0.23077597745619638,
+       "ci95_pct": 0.35731117934739215,
+       "df": 35.062261433763084,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2022-04",
+       "n_before": 24,
+       "n_after": 8,
+       "step_pct": null,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2022-08",
+       "n_before": 24,
+       "n_after": 4,
+       "step_pct": null,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      }
+     ],
+     "primary_trend_with_code_steps": {
+      "n": 233,
+      "r1": 0.7218473456939152,
+      "n_eff": 37.63955533886142,
+      "slope_per_dec": -6.00388538988101,
+      "slope_ci95": 3.4231715318592135,
+      "step_terms_pct": {
+       "2015-01": {
+        "step": 2.2009850912890228,
+        "ci95": 4.97565025333221
+       },
+       "2016-03": {
+        "step": 0.6989735769867449,
+        "ci95": 5.307349593604293
+       },
+       "2018-02": {
+        "step": 1.202403500106882,
+        "ci95": 4.343162955272396
+       },
+       "2020-06": {
+        "step": 0.9690569363956221,
+        "ci95": 5.016331394153948
+       },
+       "2021-08": {
+        "step": 0.3079527741396029,
+        "ci95": 7.931711651954881
+       }
+      },
+      "events_dropped": []
+     },
+     "events_in_primary_period": [
+      "2015-01",
+      "2016-03",
+      "2018-02",
+      "2020-06",
+      "2021-08"
+     ]
+    },
+    "combined": {
+     "welch_steps_pct": [
+      {
+       "event": "2015-01",
+       "n_before": 24,
+       "n_after": 23,
+       "step_pct": -0.6118366290214093,
+       "ci95_pct": 0.23498358492821134,
+       "df": 38.44450067239911,
+       "flag_ci_excludes0_and_abs_gt_0p5": true
+      },
+      {
+       "event": "2016-03",
+       "n_before": 23,
+       "n_after": 24,
+       "step_pct": -0.5006405058814126,
+       "ci95_pct": 0.231206680847148,
+       "df": 44.99999753420878,
+       "flag_ci_excludes0_and_abs_gt_0p5": true
+      },
+      {
+       "event": "2018-02",
+       "n_before": 23,
+       "n_after": 24,
+       "step_pct": -0.18058277375580833,
+       "ci95_pct": 0.2211757450651942,
+       "df": 41.92201886334313,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2020-06",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": 0.005017362226091837,
+       "ci95_pct": 0.23407011094257468,
+       "df": 45.94866078020496,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2021-08",
+       "n_before": 24,
+       "n_after": 16,
+       "step_pct": 0.23307113724022788,
+       "ci95_pct": 0.2609509619232379,
+       "df": 37.78866263170254,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2022-04",
+       "n_before": 24,
+       "n_after": 8,
+       "step_pct": null,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2022-08",
+       "n_before": 24,
+       "n_after": 4,
+       "step_pct": null,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      }
+     ],
+     "primary_trend_with_code_steps": {
+      "n": 207,
+      "r1": 0.7280467982063441,
+      "n_eff": 32.57684504245974,
+      "slope_per_dec": -3.417766684103367,
+      "slope_ci95": 1.83770076437335,
+      "step_terms_pct": {
+       "2015-01": {
+        "step": 0.9374512858192836,
+        "ci95": 2.6576476129037605
+       },
+       "2016-03": {
+        "step": 0.18852293432900452,
+        "ci95": 2.833660119710416
+       },
+       "2018-02": {
+        "step": 0.4792584876616556,
+        "ci95": 2.4211762712374028
+       }
+      },
+      "events_dropped": []
+     },
+     "events_in_primary_period": [
+      "2015-01",
+      "2016-03",
+      "2018-02"
+     ]
+    }
+   },
+   "T2020": {
+    "terra": {
+     "welch_steps_pct": [
+      {
+       "event": "2015-01",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": -0.9490320821820566,
+       "ci95_pct": 0.31126004673245034,
+       "df": 40.422567771427715,
+       "flag_ci_excludes0_and_abs_gt_0p5": true
+      },
+      {
+       "event": "2016-03",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": -0.4590611232632827,
+       "ci95_pct": 0.38374419600651827,
+       "df": 33.60496190308085,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2018-02",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": -0.32302788977610747,
+       "ci95_pct": 0.21906881440496506,
+       "df": 44.019306566652716,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2020-06",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": 0.053933832286007455,
+       "ci95_pct": 0.1456170830244111,
+       "df": 44.91638187987455,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2021-08",
+       "n_before": 24,
+       "n_after": 16,
+       "step_pct": 0.4090354693558381,
+       "ci95_pct": 0.301690693793795,
+       "df": 21.154477162682753,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      }
+     ],
+     "primary_trend_with_code_steps": {
+      "n": 236,
+      "r1": 0.6035917559066089,
+      "n_eff": 58.339253280302266,
+      "slope_per_dec": 0.02663425927051488,
+      "slope_ci95": 0.5166276291307267,
+      "step_terms_pct": {
+       "2015-01": {
+        "step": -0.6664642231316169,
+        "ci95": 0.9187300305177791
+       },
+       "2016-03": {
+        "step": -0.05542777394816428,
+        "ci95": 1.005321793930382
+       },
+       "2018-02": {
+        "step": -0.29185916006477924,
+        "ci95": 0.8774036974366892
+       }
+      },
+      "events_dropped": []
+     },
+     "events_in_primary_period": [
+      "2015-01",
+      "2016-03",
+      "2018-02"
+     ]
+    },
+    "aqua": {
+     "welch_steps_pct": [
+      {
+       "event": "2015-01",
+       "n_before": 24,
+       "n_after": 23,
+       "step_pct": -0.32291940282130704,
+       "ci95_pct": 0.19726643093874882,
+       "df": 40.94450423356189,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2016-03",
+       "n_before": 23,
+       "n_after": 24,
+       "step_pct": -0.4421867228810134,
+       "ci95_pct": 0.1964403644344844,
+       "df": 43.896207342879784,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2018-02",
+       "n_before": 23,
+       "n_after": 24,
+       "step_pct": 0.05749217744448937,
+       "ci95_pct": 0.1944942092192661,
+       "df": 44.1633949923632,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2020-06",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": -0.2371951368717216,
+       "ci95_pct": 0.2351090335536608,
+       "df": 41.03136744240424,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2021-08",
+       "n_before": 24,
+       "n_after": 16,
+       "step_pct": -0.650093923916055,
+       "ci95_pct": 0.2327948236373448,
+       "df": 27.257176621587757,
+       "flag_ci_excludes0_and_abs_gt_0p5": true
+      },
+      {
+       "event": "2022-04",
+       "n_before": 24,
+       "n_after": 8,
+       "step_pct": null,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2022-08",
+       "n_before": 24,
+       "n_after": 4,
+       "step_pct": null,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      }
+     ],
+     "primary_trend_with_code_steps": {
+      "n": 233,
+      "r1": 0.5396697202503516,
+      "n_eff": 69.66231378780897,
+      "slope_per_dec": -0.8817782405156296,
+      "slope_ci95": 0.8610772334477957,
+      "step_terms_pct": {
+       "2015-01": {
+        "step": 0.07383776813521056,
+        "ci95": 1.2515934754856248
+       },
+       "2016-03": {
+        "step": -0.19989492860393437,
+        "ci95": 1.335030354882322
+       },
+       "2018-02": {
+        "step": 0.2587557902263608,
+        "ci95": 1.0924952802197807
+       },
+       "2020-06": {
+        "step": 0.20300156475941825,
+        "ci95": 1.2618265601751486
+       },
+       "2021-08": {
+        "step": -0.2600167346853629,
+        "ci95": 1.9951720976311997
+       }
+      },
+      "events_dropped": []
+     },
+     "events_in_primary_period": [
+      "2015-01",
+      "2016-03",
+      "2018-02",
+      "2020-06",
+      "2021-08"
+     ]
+    },
+    "combined": {
+     "welch_steps_pct": [
+      {
+       "event": "2015-01",
+       "n_before": 24,
+       "n_after": 23,
+       "step_pct": -0.6263148579310363,
+       "ci95_pct": 0.19510310334538963,
+       "df": 35.7739981990804,
+       "flag_ci_excludes0_and_abs_gt_0p5": true
+      },
+      {
+       "event": "2016-03",
+       "n_before": 23,
+       "n_after": 24,
+       "step_pct": -0.47091582994169734,
+       "ci95_pct": 0.235278151971885,
+       "df": 32.351919909258584,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2018-02",
+       "n_before": 23,
+       "n_after": 24,
+       "step_pct": -0.1422691702611436,
+       "ci95_pct": 0.13378986616730099,
+       "df": 40.59606285891891,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2020-06",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": -0.09163065229285716,
+       "ci95_pct": 0.1399036164586591,
+       "df": 40.71985837984221,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2021-08",
+       "n_before": 24,
+       "n_after": 16,
+       "step_pct": -0.12327906991501325,
+       "ci95_pct": 0.1931265051495285,
+       "df": 23.567769815082666,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2022-04",
+       "n_before": 24,
+       "n_after": 8,
+       "step_pct": null,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2022-08",
+       "n_before": 24,
+       "n_after": 4,
+       "step_pct": null,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      }
+     ],
+     "primary_trend_with_code_steps": {
+      "n": 207,
+      "r1": 0.5882731410515923,
+      "n_eff": 53.66045524505405,
+      "slope_per_dec": -0.6110141369690547,
+      "slope_ci95": 0.5341587009513924,
+      "step_terms_pct": {
+       "2015-01": {
+        "step": -0.17829826659914152,
+        "ci95": 0.7724900723863621
+       },
+       "2016-03": {
+        "step": -0.12297227760446568,
+        "ci95": 0.8236510741172948
+       },
+       "2018-02": {
+        "step": 6.625900399029327e-05,
+        "ci95": 0.7037556912915124
+       }
+      },
+      "events_dropped": []
+     },
+     "events_in_primary_period": [
+      "2015-01",
+      "2016-03",
+      "2018-02"
+     ]
+    }
+   },
+   "N4060": {
+    "terra": {
+     "welch_steps_pct": [
+      {
+       "event": "2015-01",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": -0.9144001171277075,
+       "ci95_pct": 0.3518378740482212,
+       "df": 45.961275425053614,
+       "flag_ci_excludes0_and_abs_gt_0p5": true
+      },
+      {
+       "event": "2016-03",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": -0.684203967786772,
+       "ci95_pct": 0.4223225661788855,
+       "df": 38.106595677986405,
+       "flag_ci_excludes0_and_abs_gt_0p5": true
+      },
+      {
+       "event": "2018-02",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": -0.4674145534999803,
+       "ci95_pct": 0.30815388126192567,
+       "df": 45.91890549972628,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2020-06",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": 0.13163576921503117,
+       "ci95_pct": 0.3229209478696186,
+       "df": 45.959665047049,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2021-08",
+       "n_before": 24,
+       "n_after": 16,
+       "step_pct": 0.5631138020448669,
+       "ci95_pct": 0.4575857020238651,
+       "df": 24.00916356127232,
+       "flag_ci_excludes0_and_abs_gt_0p5": true
+      }
+     ],
+     "primary_trend_with_code_steps": {
+      "n": 236,
+      "r1": 0.642135958803772,
+      "n_eff": 51.4305245369771,
+      "slope_per_dec": -2.704710459998907,
+      "slope_ci95": 1.3667662481199072,
+      "step_terms_pct": {
+       "2015-01": {
+        "step": 0.6522631619288097,
+        "ci95": 2.430549831333421
+       },
+       "2016-03": {
+        "step": 0.16007540754896238,
+        "ci95": 2.6596330102502472
+       },
+       "2018-02": {
+        "step": 0.05134839873796246,
+        "ci95": 2.3212187889560836
+       }
+      },
+      "events_dropped": []
+     },
+     "events_in_primary_period": [
+      "2015-01",
+      "2016-03",
+      "2018-02"
+     ]
+    },
+    "aqua": {
+     "welch_steps_pct": [
+      {
+       "event": "2015-01",
+       "n_before": 24,
+       "n_after": 23,
+       "step_pct": 0.036262660605409947,
+       "ci95_pct": 0.36546989917975664,
+       "df": 44.93728524812818,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2016-03",
+       "n_before": 23,
+       "n_after": 24,
+       "step_pct": -0.20229598407278937,
+       "ci95_pct": 0.4171319578576128,
+       "df": 44.04862624695176,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2018-02",
+       "n_before": 23,
+       "n_after": 24,
+       "step_pct": -0.1611261564962616,
+       "ci95_pct": 0.35338507966514887,
+       "df": 44.96449739642474,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2020-06",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": -0.3183504394911598,
+       "ci95_pct": 0.36406590559030144,
+       "df": 45.96181706586298,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2021-08",
+       "n_before": 24,
+       "n_after": 16,
+       "step_pct": -0.33250515029127325,
+       "ci95_pct": 0.37727882014763,
+       "df": 35.53323867497859,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2022-04",
+       "n_before": 24,
+       "n_after": 8,
+       "step_pct": null,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2022-08",
+       "n_before": 24,
+       "n_after": 4,
+       "step_pct": null,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      }
+     ],
+     "primary_trend_with_code_steps": {
+      "n": 233,
+      "r1": 0.7602944152401406,
+      "n_eff": 31.72844313172916,
+      "slope_per_dec": -5.564417718820547,
+      "slope_ci95": 3.4137728572672446,
+      "step_terms_pct": {
+       "2015-01": {
+        "step": 2.1119716468532554,
+        "ci95": 4.961989086434997
+       },
+       "2016-03": {
+        "step": 0.7993120179542542,
+        "ci95": 5.292777711561031
+       },
+       "2018-02": {
+        "step": 0.9736918050665828,
+        "ci95": 4.3312383482415795
+       },
+       "2020-06": {
+        "step": 1.0109673285786316,
+        "ci95": 5.002558532940205
+       },
+       "2021-08": {
+        "step": -0.1724816323735009,
+        "ci95": 7.909934310071705
+       }
+      },
+      "events_dropped": []
+     },
+     "events_in_primary_period": [
+      "2015-01",
+      "2016-03",
+      "2018-02",
+      "2020-06",
+      "2021-08"
+     ]
+    },
+    "combined": {
+     "welch_steps_pct": [
+      {
+       "event": "2015-01",
+       "n_before": 24,
+       "n_after": 23,
+       "step_pct": -0.42842879591819416,
+       "ci95_pct": 0.2530661827866952,
+       "df": 44.489885229944356,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2016-03",
+       "n_before": 23,
+       "n_after": 24,
+       "step_pct": -0.46456004240683646,
+       "ci95_pct": 0.3296678020578722,
+       "df": 40.224169650602626,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2018-02",
+       "n_before": 23,
+       "n_after": 24,
+       "step_pct": -0.3205460858645668,
+       "ci95_pct": 0.25362385772472107,
+       "df": 44.97599043414258,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2020-06",
+       "n_before": 24,
+       "n_after": 24,
+       "step_pct": -0.09335733513806455,
+       "ci95_pct": 0.26300431313830197,
+       "df": 45.408557313953,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2021-08",
+       "n_before": 24,
+       "n_after": 16,
+       "step_pct": 0.1356118417933283,
+       "ci95_pct": 0.31724000601942814,
+       "df": 28.09023320081019,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2022-04",
+       "n_before": 24,
+       "n_after": 8,
+       "step_pct": null,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      },
+      {
+       "event": "2022-08",
+       "n_before": 24,
+       "n_after": 4,
+       "step_pct": null,
+       "flag_ci_excludes0_and_abs_gt_0p5": false
+      }
+     ],
+     "primary_trend_with_code_steps": {
+      "n": 207,
+      "r1": 0.7654355396412875,
+      "n_eff": 27.503039450604447,
+      "slope_per_dec": -3.175298459370195,
+      "slope_ci95": 1.8722710037009078,
+      "step_terms_pct": {
+       "2015-01": {
+        "step": 0.89449181872899,
+        "ci95": 2.707642430236127
+       },
+       "2016-03": {
+        "step": 0.3133591192017729,
+        "ci95": 2.886966028055483
+       },
+       "2018-02": {
+        "step": 0.3031327501994482,
+        "ci95": 2.4667226652823677
+       }
+      },
+      "events_dropped": []
+     },
+     "events_in_primary_period": [
+      "2015-01",
+      "2016-03",
+      "2018-02"
+     ]
+    }
+   }
+  },
+  "flagged": [
+   {
+    "band": "S4060",
+    "series": "terra",
+    "event": "2015-01",
+    "step_pct": -1.0528586981176324,
+    "ci95_pct": 0.4717148752834775
+   },
+   {
+    "band": "S4060",
+    "series": "terra",
+    "event": "2016-03",
+    "step_pct": -0.7485381462434487,
+    "ci95_pct": 0.48072833303901985
+   },
+   {
+    "band": "S4060",
+    "series": "terra",
+    "event": "2021-08",
+    "step_pct": 0.7041314944027159,
+    "ci95_pct": 0.4324741246539324
+   },
+   {
+    "band": "S4060",
+    "series": "combined",
+    "event": "2015-01",
+    "step_pct": -0.6118366290214093,
+    "ci95_pct": 0.23498358492821134
+   },
+   {
+    "band": "S4060",
+    "series": "combined",
+    "event": "2016-03",
+    "step_pct": -0.5006405058814126,
+    "ci95_pct": 0.231206680847148
+   },
+   {
+    "band": "T2020",
+    "series": "terra",
+    "event": "2015-01",
+    "step_pct": -0.9490320821820566,
+    "ci95_pct": 0.31126004673245034
+   },
+   {
+    "band": "T2020",
+    "series": "aqua",
+    "event": "2021-08",
+    "step_pct": -0.650093923916055,
+    "ci95_pct": 0.2327948236373448
+   },
+   {
+    "band": "T2020",
+    "series": "combined",
+    "event": "2015-01",
+    "step_pct": -0.6263148579310363,
+    "ci95_pct": 0.19510310334538963
+   },
+   {
+    "band": "N4060",
+    "series": "terra",
+    "event": "2015-01",
+    "step_pct": -0.9144001171277075,
+    "ci95_pct": 0.3518378740482212
+   },
+   {
+    "band": "N4060",
+    "series": "terra",
+    "event": "2016-03",
+    "step_pct": -0.684203967786772,
+    "ci95_pct": 0.4223225661788855
+   },
+   {
+    "band": "N4060",
+    "series": "terra",
+    "event": "2021-08",
+    "step_pct": 0.5631138020448669,
+    "ci95_pct": 0.4575857020238651
+   }
+  ],
+  "note": "an SSF production-code step of this size is present",
+  "flag_rule": "Welch step interval excludes 0 and |step| > 0.5 % (percent of reflected SW radiance)"
+ },
+ "falsifier_oos_2013_2014": {
+  "worst_abs_mean_q_pct": 0.6061070870946113,
+  "exceeds_1pct": false
+ }
+}

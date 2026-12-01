@@ -1,0 +1,25 @@
+{
+ "utc": "2026-11-25T06:21:07Z",
+ "command": "scripts/g93_marine_stability.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "2d304c59706d80531565342d4de2a26f12e42978",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "IGRA2",
+   "CUON",
+   "OISST v2.1 sst.mon.mean",
+   "cmip6_ccf2d ta/ts/tas",
+   "ERA5",
+   "MERRA-2",
+   "outputs/g91/result.json"
+  ]
+ }
+}

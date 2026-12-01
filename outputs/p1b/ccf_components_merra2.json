@@ -1,0 +1,198 @@
+{
+ "main_lnSAOD": {
+  "total": {
+   "observed_trend": 0.2597136614399103,
+   "reconstructed_trend": 0.018396699525759515,
+   "contributions": {
+    "SST": 0.13885782564305868,
+    "EIS": -0.188796393666641,
+    "Tadv": 0.01999101803836643,
+    "RH700": -0.022365086738028922,
+    "omega700": 0.0042380824579722805,
+    "WS": 0.04125856088642635,
+    "lnSAOD": 0.025212692904605698
+   },
+   "oos_r_detrended_monthly_area_mean": 0.3874512696528956,
+   "reconstructed_fraction": 0.07083454687660296
+  },
+  "amount": {
+   "observed_trend": 0.08104445732933335,
+   "reconstructed_trend": 0.04632937725900539,
+   "contributions": {
+    "SST": 0.11487585396898815,
+    "EIS": -0.179562125243815,
+    "Tadv": 0.01914692628289024,
+    "RH700": -0.03425682772708396,
+    "omega700": 0.003875895960915686,
+    "WS": 0.041375481817297555,
+    "lnSAOD": 0.08087417219981273
+   },
+   "oos_r_detrended_monthly_area_mean": 0.43910156727380073,
+   "reconstructed_fraction": 0.5716538648749379
+  },
+  "brightness": {
+   "observed_trend": 0.2160450674292008,
+   "reconstructed_trend": 0.035641413661449864,
+   "contributions": {
+    "SST": 0.033068503037658854,
+    "EIS": -0.008345047021027074,
+    "Tadv": 0.0015094396128096273,
+    "RH700": 0.010517828705179012,
+    "omega700": 0.0003809349905199814,
+    "WS": 0.00260381074405472,
+    "lnSAOD": -0.004094056407745259
+   },
+   "oos_r_detrended_monthly_area_mean": 0.02259689838207424,
+   "reconstructed_fraction": 0.16497212403671174
+  },
+  "clear_sky": {
+   "observed_trend": -0.03800378394726231,
+   "reconstructed_trend": -0.0626147923220161,
+   "contributions": {
+    "SST": -0.00836802576597948,
+    "EIS": -0.00037805118564149715,
+    "Tadv": -0.0009477770982407315,
+    "RH700": 0.0003744574528475809,
+    "omega700": 0.00029483964977460454,
+    "WS": -0.00285618100619092,
+    "lnSAOD": -0.050734054368585656
+   },
+   "oos_r_detrended_monthly_area_mean": 0.33801208559155044,
+   "reconstructed_fraction": 1.6475936293319207
+  }
+ },
+ "var_lnAI": {
+  "total": {
+   "observed_trend": 0.2597136614399103,
+   "reconstructed_trend": 0.020539997226011034,
+   "contributions": {
+    "SST": 0.14047317167253193,
+    "EIS": -0.18905635219188907,
+    "Tadv": 0.019823005688231855,
+    "RH700": -0.024147839443977435,
+    "omega700": 0.004564756561257895,
+    "WS": 0.0428586511659041,
+    "lnAI": 0.026024603773951764
+   },
+   "oos_r_detrended_monthly_area_mean": 0.3821992156425918,
+   "reconstructed_fraction": 0.07908708811131736
+  },
+  "amount": {
+   "observed_trend": 0.08104445732933335,
+   "reconstructed_trend": -0.010165580247880914,
+   "contributions": {
+    "SST": 0.11547018359840883,
+    "EIS": -0.17906994015885305,
+    "Tadv": 0.018920318110396805,
+    "RH700": -0.03541004403746245,
+    "omega700": 0.003965550911060951,
+    "WS": 0.044054081018197556,
+    "lnAI": 0.02190427031037045
+   },
+   "oos_r_detrended_monthly_area_mean": 0.4309007321267611,
+   "reconstructed_fraction": -0.12543214653868215
+  },
+  "brightness": {
+   "observed_trend": 0.2160450674292008,
+   "reconstructed_trend": 0.044913094202827165,
+   "contributions": {
+    "SST": 0.03333063179763085,
+    "EIS": -0.008725228129611585,
+    "Tadv": 0.0015299420719461,
+    "RH700": 0.010090327368622221,
+    "omega700": 0.00041321336263097413,
+    "WS": 0.0023358800790189544,
+    "lnAI": 0.005938327652589651
+   },
+   "oos_r_detrended_monthly_area_mean": 0.13804566819191344,
+   "reconstructed_fraction": 0.20788761686283555
+  },
+  "clear_sky": {
+   "observed_trend": -0.03800378394726231,
+   "reconstructed_trend": -0.013294785074670254,
+   "contributions": {
+    "SST": -0.008003998966519309,
+    "EIS": -0.0006873905544813231,
+    "Tadv": -0.0009035969955383804,
+    "RH700": 0.0005360314374429954,
+    "omega700": 0.00038268531200626616,
+    "WS": -0.0036053055143058566,
+    "lnAI": -0.0010132097932746473
+   },
+   "oos_r_detrended_monthly_area_mean": 0.4509981547934241,
+   "reconstructed_fraction": 0.3498279301113639
+  }
+ },
+ "var_lnNd": {
+  "total": {
+   "observed_trend": 0.2597136614399103,
+   "reconstructed_trend": 0.22561602847718412,
+   "contributions": {
+    "SST": 0.13531311190860879,
+    "EIS": -0.17252487343362205,
+    "Tadv": 0.01999653624503119,
+    "RH700": -0.01106070822795728,
+    "omega700": 0.003818491080383189,
+    "WS": 0.045078416112527546,
+    "lnNd": 0.20499505479221275
+   },
+   "oos_r_detrended_monthly_area_mean": 0.4025033094088322,
+   "reconstructed_fraction": 0.8687106686121888
+  },
+  "amount": {
+   "observed_trend": 0.08104445732933335,
+   "reconstructed_trend": 0.1417545418433035,
+   "contributions": {
+    "SST": 0.11656924192966153,
+    "EIS": -0.16983375071805493,
+    "Tadv": 0.018777606965105383,
+    "RH700": -0.029388051717657,
+    "omega700": 0.003984866536473807,
+    "WS": 0.04418113016910694,
+    "lnNd": 0.15746349867866777
+   },
+   "oos_r_detrended_monthly_area_mean": 0.4372665091206043,
+   "reconstructed_fraction": 1.7490960704106862
+  },
+  "brightness": {
+   "observed_trend": 0.2160450674292008,
+   "reconstructed_trend": 0.09571332227725976,
+   "contributions": {
+    "SST": 0.030625619480030307,
+    "EIS": -0.0039034159041596733,
+    "Tadv": 0.0017121000289879796,
+    "RH700": 0.013540848822047246,
+    "omega700": -0.00035964557455709224,
+    "WS": 0.0027687132106729534,
+    "lnNd": 0.05132910221423804
+   },
+   "oos_r_detrended_monthly_area_mean": 0.2720862286063753,
+   "reconstructed_fraction": 0.44302479763221425
+  },
+  "clear_sky": {
+   "observed_trend": -0.03800378394726231,
+   "reconstructed_trend": -0.014861418290433795,
+   "contributions": {
+    "SST": -0.011009674900007574,
+    "EIS": 0.0015177230184568336,
+    "Tadv": -0.0007926242998778037,
+    "RH700": 0.003610845585560449,
+    "omega700": 0.0005692917707994545,
+    "WS": -0.002017268340689986,
+    "lnNd": -0.0067397111246751676
+   },
+   "oos_r_detrended_monthly_area_mean": 0.14988798937575143,
+   "reconstructed_fraction": 0.39105101510567797
+  }
+ },
+ "decision": {
+  "brightness_reconstructed_fraction": 0.16497212403671174,
+  "ccf_explains_brightness": false,
+  "aerosol_contribution_sign_by_variant": {
+   "main_lnSAOD": -1.0,
+   "var_lnAI": 1.0,
+   "var_lnNd": 1.0
+  }
+ },
+ "meteorology": "merra2 (DEVIATION: ERA5 unavailable at run time; MERRA-2 used)"
+}

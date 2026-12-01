@@ -1,0 +1,134 @@
+# Public copy, checked when this copy was built: with the rule below, the hashes of G33, G41, G58, G59, G62, G61, G65, G66, G67, G67b, G68, G69, G71, G72, G73, G74, G75, G76, G76b, G77, G78, G77b, G79, G81, G79a, G81a, G84, G82, G85, G85b, G86, G79b, G87, G88, G89, G90, G91, G92, G93, G94, G95, G96, G97, G99, G100, G98, G101, G101b, G101c, G101e, G102, G103, G104 reproduce from this file.
+# The others do not: they were taken over other spans, or their text differs in this copy (a passage withheld, or an
+# attribution replaced by the public source it came from), or the wording describing
+# how reviews and runs were carried out was edited on 2026-12-01 (no registered test, input, threshold or decision
+# changed). G63 and G63b are withheld whole. The text as hashed, for every registration, is available to editors and
+# referees on request.
+# Rule for the G20-G23 and G69-G73 entries (checked 2026-11-24; other entries were hashed over other spans): the text runs from
+# the blank line before the "# Gnn (pre-registered" heading in docs/analysis_plan.md to the last non-blank line before the next
+# line starting "# " or "### " (or the end of the file), each line ending in a newline; the hash is the sha256 of that text.
+# Reproduce (repo root; replace G21 by G20, G22 or G23):
+# python3 -c "import sys,hashlib;L=open('docs/analysis_plan.md').read().split('\n');i=next(k for k,l in enumerate(L) if l.startswith('# '+sys.argv[1]+' (pre-registered'));j=next((k for k in range(i+1,len(L)) if L[k].startswith(('# ','### '))),len(L));print(hashlib.sha256(('\n'.join(L[i-1:j]).rstrip('\n')+'\n').encode()).hexdigest())" G21
+2026-11-04T08:00:25Z G9 pre-registration text sha256 b7856e8b66b3c2d849e3eb8ca95e58512fe33def4a77e2b711595460a963f0e4 (docs/analysis_plan.md from '# G9 (pre-registered' to end)
+2026-11-04T08:00:30Z G9 pre-registration text sha256 c26bc7723903568e2d85c7127ad6380c6d05ba6b643b35140a644647a6377e78 (header time corrected 08:10 -> 08:00, the actual write time; no content change)
+2026-11-04T08:01:55Z G6b-CUON pre-registration text sha256 0a10fac6cd606b2cc0d86f6f85a54e018fd012f8a9b3a2d4a3a0c12898f936b5
+2026-11-04T08:02:00Z G6b-CUON pre-registration text sha256 8ac67caf2ee0dc26637eb0fab3c507e0c7f66279dfbb895625de425086ff767d (header time corrected 08:20 -> 08:01, the actual write time)
+2026-11-04T08:07:28Z G6b-RO scoping note appended
+2026-11-04T08:12:58Z G1f pre-registration text sha256 648413bd60f72d7f32b9e2513da5fb3345919a6e8506ff8e2b88a71862bbf620
+2026-11-05T01:52:52Z G10 pre-registration text sha256 abcae37e136fb68fd662ea63571e8e8c131d7a8c7429a596c7bb986640efc6e3
+2026-11-05T02:06:06Z G11 pre-registration text sha256 6f9fad371a59e30389c784eb8cd4271156a2a498a299fda98e9e4364b202360d
+2026-11-05T20:13:20Z G12 pre-registration text sha256 e7082a5bbb7c3246ce88a2948cd98d0414fb0bff3ca781fa1ab10597b9961528
+2026-11-05T20:13:38Z G13 pre-registration text sha256 321cd84aca0ca21b1e21564a54cd1ea45a7f6cf946e912e4a7162ee61703f77e
+2026-11-10T04:02:22Z G14 pre-registration text sha256 8b7bd3279e4ec07894c68360d75f3c7a50159489437d9a8c9760358ef8229896
+2026-11-10T04:14:05Z G15 pre-registration text sha256 d33ca0e4df44e0c5447eb9da9570dfdc1b4e8da4c22e47992c1cf49db09a48d7
+2026-11-10T04:19:57Z G16 pre-registration text sha256 db8f35e4ea9d6bbd4bfa3a4c89bef8220b46e285fbafbd34ea52e359a3c3d143
+2026-11-10T04:41:09Z G17 pre-registration text sha256 91b74b067ea834637ed5f8f87e556a01867ed20720f1b85625d5d23554b324a9
+2026-11-10T04:58:00Z G18 pre-registration text sha256 4f54b8e1e027db09fb5d5b73df348553e44e999294d1853c4cae2f771d790562
+2026-11-10T05:10:04Z G19 pre-registration text sha256 19ded27cc6d202487072589148adf69d633f4bb198b722bb4584186f166b8af7
+2026-11-10T08:45:35Z G20 pre-registration text sha256 f234406aef62189c06304d0baa0ab7ec33058b3a80c05ed5ba0f975ec75e60de
+2026-11-10T08:48:04Z G21 pre-registration text sha256 b999fe3f4a515cdebbadbf7b0c903a4b22cbee84e645199d7660abc9995ba452
+2026-11-10T13:53:18Z G22 pre-registration text sha256 4cc12fcde2fc6f2bc2a4b695b74576ffde032df0fbd779f88b4c39feaf6178c4
+2026-11-10T14:01:34Z G23 pre-registration text sha256 49046bb3f3ec49c2b897cc23633f53ad41d51461a3cfa26aeb14db3c52537694 (the text in docs/analysis_plan.md from the blank line before its heading to the end of the section; G20-G22 hashed the same way)
+2026-11-11T08:22:17Z G24 pre-registration text sha256 b85492b7cb53f60126fe9cc3dc2befc627076067e32a8e075a82329200aae789
+2026-11-11T08:33:25Z G24 note appended (sign of the visible-channel drift; before any G24 result)
+2026-11-11T08:55:17Z G25 pre-registration text sha256 246b9ab613a9ffb795db3bd125d8347c75076c41de28e50c61fddc2bf4f4beab
+2026-11-11T15:20:08Z G26 pre-registration text sha256 2968623980b693f80cebecd4cb705084906aa86d726b7b0b0b743a7310eea1ef
+2026-11-12T05:14:29Z G27 pre-registration text sha256 58905504ff379b804ef332fffb3fbbecdba21db74b8d87f353ec8ead2ea9ef58
+2026-11-12T05:33:04Z G28 pre-registration text sha256 5c8f0423a092aed63c557d1495786698dad3ccde78c3a12684a9b66962e77eb0
+2026-11-12T05:44:57Z G29 pre-registration text sha256 df73d9bfbd651a4075b7754f4987f4bb32a1b10e18d2a49728932bcedd5b1630
+2026-11-12T06:01:13Z G30 pre-registration text sha256 c19474502de471e75da293bff598d50b3d1c2b28c8722170c00333b7daf1f951
+2026-11-12T06:04:41Z G31 pre-registration text sha256 b294cf326aa573868efcb2fb13d64a7d289fed98ccc1075d11763ddc2dd8ae00
+2026-11-12T10:22:19Z G32 pre-registration text sha256 4f1b71cddf1ee835019a1898f69f24efa7a647d762d834be8c7566129c2d7e1b
+2026-11-12T10:39:15Z G33 pre-registration text sha256 4918cfc2bd9a2e6ce1096a166f8a3cf3a571b3777c9f896318c41e2db9951d17
+2026-11-12T15:42:32Z G34 pre-registration text sha256 8ac30543482174f8e46a761bdf5f1f909495601f3b34c185a15a546b7dd908fd
+2026-11-12T15:42:32Z G35 pre-registration text sha256 39eeb81daffae2f4639bb430708b1f975c5cfd412c517e6555d49b821dae31bd
+2026-11-12T15:44:24Z G36 pre-registration text sha256 1e16d387cdabf04bd0f992f2fde6eb6064dd136a4378df0ca60f4e24b8dc7f87
+2026-11-12T15:49:01Z G37 pre-registration text sha256 a1a62301574873e7fb73f83870e4308a1032811c55e58d51dcd06d8fb87c0bfe
+2026-11-12T20:24:20Z G38 pre-registration text sha256 4f33b60df3abfad571d76cc35027ac6120e64d3f01cef638b2b7d383f1e67dce
+2026-11-12T20:25:12Z G39 pre-registration text sha256 f3849686494c3ef6d0c7e8046c19b1d15f3b492b15d0192b1e69f797ad8a6093
+2026-11-13T04:48:33Z G40 pre-registration text sha256 b648c2b48be4203d7f0038087efeab1747c88a20a268b65306eb5b58ad1e12f2
+2026-11-13T05:00:23Z G41 pre-registration text sha256 e897bed6154d2ebcae85e9b597a8064474230c9178bc4b582fd68d612ede86a8
+2026-11-13T09:49:49Z G42 pre-registration text sha256 33729a77bd4b2d711f5863c2628872dabbe2dd81e81a87dfac1088ae63c4ad03
+2026-11-14T05:01:40Z G43 pre-registration text sha256 ae7d27f59c81d043fa927dfe105354bdba6e6e4b9dc16bd50daf6d1aae35c863
+2026-11-14T05:13:54Z G44 pre-registration text sha256 7706bd821a48966dc9b1ac3f1b159a036b45ef2ed9cb8c49b43e01cd35f41a0c
+2026-11-14T11:43:57Z G45 pre-registration text sha256 56cc54c75dd41248df015af57c13eb9b3d05e7f6329bde2349d2d6b5cd92f89d
+2026-11-14T15:00:21Z G46 pre-registration text sha256 c7f0c5a3c8818a5d89bc59f7fb73954f919ccb01664ac74e7fa6f5eda0bde7bd
+2026-11-14T15:20:18Z G47 pre-registration text sha256 1de154ccb1559577c5b82fbf7fe502e365c5f1244fa7622d63a19cfc499321f4
+2026-11-14T20:35:08Z G48 pre-registration text sha256 51b045d3d365d94e0149e043806efb01b330ed64454e47cf4f795e8a8127d753
+2026-11-16T11:59:55Z G48 amendment (hour check, duplicates, local hour) sha256 55f6546a252a8b88df430e5904e8e931652e869e8ff2e829a388ffa645f4a22d
+2026-11-16T12:32:00Z G48-P post-hoc screen sha256 306c4ed6437450db63fb64636348b243c9c0e214b2aef7d566fca578b9f03eab
+2026-11-16T12:51:32Z G50 pre-registration text sha256 3e31863e1ef4e550c10cb9ab1bbeb9d7b350ffc4cf1b68121b6f233280047c37
+2026-11-16T13:03:48Z G49 pre-registration text sha256 aa0095f92f7a1bf6513ee36b550e2220dd0222446b47342cf24c472cbe237811
+2026-11-16T13:13:03Z G50 clarification before the run sha256 4e073e862735e0e775cd0610e952b6b87754a9f6fc700b7f79e2a97d8233f87f
+2026-11-16T21:04:28Z G51 pre-registration text sha256 72abdeb8a79a7be3453be323cb5ddffc7d472a6c0ffcb1a33fc693cbc32d1787
+2026-11-16T22:43:29Z G51 correction before the run sha256 612fd1cb2d33c925848e8cceb2d09f90b5efc074fce457049be8e857bc3e6a97
+2026-11-17T05:00:40Z G51 second correction sha256 72cae157604f75bb86bd64268d263b5c374a2dc5269b6360f377f91631f5192b
+2026-11-17T09:28:46Z G52 pre-registration text sha256 6d291558bd1e6494d465eb593720694f7c89b4e5b6c86001c48ceeadc0f68976
+2026-11-17T10:03:06Z G53 pre-registration text sha256 0ba8b5037893520983825379dd0e23d7b441bd5061679b6870a33d9010fb2c3a
+2026-11-17T10:03:06Z G54 pre-registration text sha256 0f344432df66a25725ec9d96e03d5548d5288d5787f05305d0e1b732e1c58f0a
+2026-11-17T18:33:03Z G55 pre-registration text sha256 82ed31ba4bddd5c26fccb1586bcf0af6b733ca25e82885db039e207102306dff
+2026-11-17T18:33:03Z G56 pre-registration text sha256 b15c0a2e8d9d72535fae3731bc2b0210e1e4e5ca93fcf6324033223ebd9f221c
+2026-11-18T11:21:17Z G57 pre-registration text sha256 8e08cf31f6e7c912094e9adca6763198167fc078de28f5d2976095e346157679
+2026-11-18T11:23:53Z G57 correction before power and run sha256 3d013b77e107310089f4e3aaf40372e956a50a76953bdf72647e87bf6d5fa949
+2026-11-18T11:26:37Z G58 pre-registration text sha256 5a716821913131309375ddca80e9b87cd5ff383dd8735f3857d0735849c84bc4
+2026-11-18T11:33:51Z G59 pre-registration text sha256 8fa987720ed45223214975469fa87f9223cf2e6819fab4c23405da3e727328d1
+2026-11-18T12:00:55Z G60 pre-registration text sha256 4c652f5b76597083ff1a27b8028285ac7d1432d9796d8f017475dfb2be38083a
+2026-11-18T12:09:30Z G62 pre-registration text sha256 59389fb34ffe99830df90c2f6e62a7ac8f93d83b15dc3a819a7fff94311e3cfa
+2026-11-18T12:16:12Z G61 pre-registration text sha256 442a3ca9697390ff171155caa736dda5f480e3a22668a4b32b479f3de76c201e
+2026-11-18T17:44:12Z G63 pre-registration text sha256 2bd0f944c996a75cf3201f65d5d5d6f07f9dcc44841f44057be9c15d6cacbcbb
+2026-11-18T17:45:13Z G63b pre-registration text sha256 f208c8e8fb87f463a3db74d313e19f1cd2285a520e7517044e6c029e5752f5e2
+2026-11-18T17:58:33Z G64 pre-registration text sha256 9a95c8e285e1e1d94bf115c0e47735277ef17afadca5c426d216017f2c8785b0
+2026-11-18T18:07:44Z G65 pre-registration text sha256 78cce1814dac17c7e79cba792df8e508af7aecbf9f778a59f5d6c845dd0e5895
+2026-11-18T19:22:36Z G66 pre-registration text sha256 b8a2e3c49269c4c4bb7ea8ab179b7a1e27bfa4161c96c91e1426f0325bc552aa
+2026-11-18T19:29:19Z G67 pre-registration text sha256 e5c9f5e7f1362d6845fb86de77c62f51980f7571be880d91a0cc954b61f2d6b1
+2026-11-18T20:00:07Z G67b pre-registration text sha256 3ae2138318423cf8ee24f8e11beda6528dd50aa1cd2d3aac334628811cf95b00
+2026-11-18T20:02:10Z G68 pre-registration text sha256 b5e6592f2bba4880690c65941a106026d080a11cad359570ae6049bd24aef2e6
+2026-11-19T05:02:21Z G69 pre-registration text sha256 c16ff8cfd6d273d837d6bf456ad5fe6639aad2f3b2778938fb60118a255bed91
+2026-11-19T05:02:22Z G70 pre-registration text sha256 52c409901385626c3f0d5199ff92ccbd8b8994299984ef8f26be50aad3e9f1b9
+2026-11-19T05:07:04Z G70b pre-registration text sha256 dc9e5cc10dafc3b22c97c6388297ed9c6cebbbcc30e76ff2391fa1dff4179ca4
+2026-11-19T05:08:11Z G71 pre-registration text sha256 a977d0817e3adfdbf154f1cce65f2d98a35aab3b0acce9574bcdea5a7f125fc3
+2026-11-24T03:29:28Z G72 pre-registration text sha256 ce6a10613c821b2cb487327c167dbef385fc4a80a0f6eb0e055894d1fdc5e825
+2026-11-24T03:42:24Z G73 pre-registration text sha256 7416e17fe466c70825fdbd58d352ed095d20d2f11414ff7fd5c8da1b74280fbb
+2026-11-24T03:44:17Z G73b pre-registration text sha256 a61bc394beb0303de1b85d93248c5e659a06e581a8a1e160a7f572ab4375c1fc (span: from the G73b heading)
+2026-11-24T07:44:26Z G74 pre-registration text sha256 3bc475d2bafac66eae466653f91e6573293e403afaf3d4c18e88f1e80c5384c1
+2026-11-24T11:00:53Z G75 pre-registration text sha256 32835d144ffb63cd47c09e90d7a55ad1fc2fec28916d332bebdc45d176bccf21
+2026-11-24T11:24:13Z G76 pre-registration text sha256 07bfc3b7fb02ef1d3b0fc0107d9ee36b19fe66e53afb357fa2d519e7e1ee629e
+2026-11-24T11:27:23Z G76b pre-registration text sha256 1975524dfe4b9f53ba4646c6694ec8052efcf38dd97248a5986c29cc6a68b113
+2026-11-24T11:41:25Z G77 pre-registration text sha256 8abc9d3244f0f1102bbe5f8c1400fb3989c1139ee045ca9803321e79d2f5f0ae
+2026-11-24T11:41:42Z G78 pre-registration text sha256 d4b03621fc6f9087d27474fcd422d1e42452c71834b1ff8a6b852595c86c5fd2
+2026-11-24T11:43:40Z G77b pre-registration text sha256 7e900f2c6d6cb464c0362b7938f6ed53152c872d44899c8ab85991ac3a85c455
+2026-11-24T12:05:55Z G79 pre-registration text sha256 4173b4fad8a1b9265fd1a9ddca391012e9314d9cf0dd2039830b36fcf88a6218
+2026-11-24T12:06:13Z G81 pre-registration text sha256 c67a553b8845f83d4ae69834de3124e0927156655e2b7992cfcf43c731a38afa
+2026-11-24T12:13:21Z G79a pre-registration text sha256 5270b4ef3f987b1c3f0b35f1ee7a2aad20a78fe7d161e10a8a0712fedd692220
+2026-11-24T12:13:21Z G81a pre-registration text sha256 cb1bcd47ec83e0f2d55318200437cd4f7c1f30d9fae968342763e1ee25ce66c8
+2026-11-24T12:13:21Z G84 pre-registration text sha256 8247dd2b24a623b10d8b033f0a23e6eeec55bd2b119027ede4dc4e4ad4ef83a9
+2026-11-24T12:18:48Z G82 pre-registration text sha256 7ed03403a4800a9c2b6db1a75f5767308aea20bc9d761b0c36b2a3757a6a435c
+2026-11-24T12:35:39Z G85 pre-registration text sha256 8c63e3f580061866cbfbc17b3413e19513522248a956ddee22860e24bb9db220
+2026-11-24T12:54:59Z G85b pre-registration text sha256 b4857dcfb717683192099ea27cb1407dd0199d6c569ea617581c49266b0388d6
+2026-11-24T13:58:32Z G86 pre-registration text sha256 cbc6c8fc29c7d6d2b9da35e083392cc61da0fd80ec72245ba24a423b20c7781e
+2026-11-24T15:07:52Z G79b pre-registration text sha256 f9a5c44efba372e28b3876f8b9c3bbf41b1160044ab4e8fd9e05f9eb9b9e2a89
+2026-11-24T15:21:52Z G87 pre-registration text sha256 70246b0261ea9f9432f1454736b9ca2289cc1776a6645982ee6dcaa9fba57bb0
+2026-11-24T19:35:56Z G88 pre-registration text sha256 07799a26f2e4035ccb10407f0a17afeaa6e1d7fb3ce73f6cdc7533f5c76fce4f
+2026-11-24T19:35:56Z G89 pre-registration text sha256 4ffbc38e19ee2d1b41a6b6f9cb27fd183ae1b800a70696c2bae9ed59f2570556
+2026-11-24T19:36:14Z G88 pre-registration text sha256 587b6b658728fa8d8de6453fff99a9b0c47181eea7c9a31700c7ab01f00fcafe (text repaired: two code names lost to shell substitution when first written were restored; no content change; nothing computed in between)
+2026-11-24T19:36:14Z G89 pre-registration text sha256 4ffbc38e19ee2d1b41a6b6f9cb27fd183ae1b800a70696c2bae9ed59f2570556 (text repaired: two code names lost to shell substitution when first written were restored; no content change; nothing computed in between)
+- note 2026-11-25: the G89 line above marked 'text repaired' refers to G88 only; G89's text was not altered (hash identical).
+2026-11-25T05:28:43Z G90 pre-registration text sha256 74071d9b8289be647ee64006a3bc5511667e990f20241ab8de66c6bab0feb12b
+2026-11-25T05:42:01Z G91 pre-registration text sha256 49646ff99a5366c80836aeb879ed7437a8b9bc342efceb1342b383150de5f992
+2026-11-25T05:42:01Z G92 pre-registration text sha256 c770ba275d147244b1ac861c52f4df9c8736e060807ec72f5a3c2da8721c3271
+2026-11-25T05:56:38Z G93 pre-registration text sha256 5554f04e3241482bc54be51e4e076cee76316768cc3bf6ebb7a917424c0e9633
+2026-11-25T05:56:38Z G94 pre-registration text sha256 07022e561bf3f840ae5ecdaa89fb88ffa8a989b863baf02923ad178999d0bf5e
+2026-11-25T05:56:38Z G95 pre-registration text sha256 9dc8517fc2c83f64774473b9dd223cb0e9a2a17131a5dd31f99588407ecaafcf
+2026-11-25T06:29:20Z G96 pre-registration text sha256 8c6ddb4cb940dca9e74eaf5bb53fb8d8141679d5d9299187445863698317939a
+2026-11-27T11:57:00Z G97 pre-registration text sha256 6ba3e137ebc4cc3599b20cbac83bcc1f8dc80496b32694738ea3f1883e5c6cb7
+2026-11-27T11:57:00Z G99 pre-registration text sha256 49e8fd77f17e9b6f778ba3a50e7863a45b944185e42ebc26e11fb3414b85f965
+2026-11-27T11:57:00Z G100 pre-registration text sha256 50755241d9fdbe67c717775e0a5b4c5ff148015766b3118d92b9d5c270ef23d9
+2026-11-27T12:08:10Z G98 pre-registration text sha256 22d459b98c50ee15476e714f7e814c3cc2716ce9093495e697ccdab491b356bb
+2026-11-27T12:31:57Z G101 pre-registration text sha256 4ef70733b959cbc2f8b66459dd5517497f2a90a1bc85230ddec91498d5145601
+2026-11-27T16:15:37Z G101b pre-registration text sha256 da7d8175cbb87a3d2a41dedfc17136f13e1a1f8f221e0213c0d821c212fbc51c
+2026-11-27T17:30:19Z G101c pre-registration text sha256 5676f9de22c6fedabd6c7467ad12cb7fbad1c49541df51e9467820d5ccc918d4
+2026-11-27T18:54:26Z G101d pre-registration text sha256 702dd7b32db7740abac80a29f2da837458a01bec2691c6620a6e1a9e9ca17fa9
+2026-11-28T07:44:52Z G101e pre-registration text sha256 d687a536ce7dff12d5d397ff03ab3fda414dc752949744f2f1820f7abc88d49b
+2026-11-28T10:12:40Z G102 pre-registration text sha256 d581f575400dcb5e3bfd0fe4e35ca08efb670a80bf5119b20372b4a88da69e03
+2026-11-28T10:13:15Z G103 pre-registration text sha256 c6de4bce280f283279f3ac25aac1621e7233d466214a0586da05c80b591d7fd9
+2026-11-28T10:13:29Z G104 pre-registration text sha256 cd6a8462b763bca60c30e4bf30cdce2c1d5e12d2e557d00d95ce71b7b2cb37a3

@@ -1,0 +1,18 @@
+{
+ "label": "post hoc",
+ "n_stations_common": 140,
+ "n_boxes_common": 102,
+ "sonde_only_day_minus_night_common_mask": {
+  "step_K": -0.0032675820442423942,
+  "t": -0.27891166791226424,
+  "p_surrogate": 0.777,
+  "lag1": 0.018994359849989467
+ },
+ "product_only_part_of_registered_contrast_era5": {
+  "step_K": -0.03214052767880071,
+  "t": -1.3348066210229088,
+  "p_surrogate": 0.3535,
+  "lag1": 0.3552808581104596
+ },
+ "mde_80pct_power_K": 0.03280332369155932
+}

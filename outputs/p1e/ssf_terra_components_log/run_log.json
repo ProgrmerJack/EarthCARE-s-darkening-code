@@ -1,0 +1,19 @@
+{
+ "utc": "2026-10-29T20:21:11Z",
+ "command": "scripts/p1e_diag_components.py ssf_aqua ssf_terra --season",
+ "python": "3.13.17",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "767f8476376922c2581c05eaa069ccd0ada73643",
+ "git_dirty": true,
+ "inputs": {
+  "ssf": "data/extract/ssf_terra"
+ },
+ "seed": 20261029,
+ "n_boot": 1000
+}

@@ -1,0 +1,27 @@
+{
+ "utc": "2026-11-11T16:34:56Z",
+ "command": "scripts/g26_microwave_lwp.py run",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "399f5f17be1b2e0f6b828ef93b08bb74876c6bac",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/raw/rss_mw/amsre",
+   "data/raw/rss_mw/f16",
+   "data/raw/rss_mw/f17",
+   "data/raw/rss_mw/amsr2",
+   "data/raw/oisst_icec",
+   "data/raw/era5_invariant/era5_lsm.nc",
+   "outputs/g24/ice5.nc"
+  ]
+ },
+ "stage": "run",
+ "wall_seconds": 15.463223457336426
+}

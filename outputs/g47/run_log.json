@@ -1,0 +1,29 @@
+{
+ "utc": "2026-11-14T15:39:33Z",
+ "command": "scripts/g47_interval_audit.py partB",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "017a851e6af5d534611b1a6e0460da93c1555c73",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g47/coverage.json",
+   "outputs/g47/series_list.json",
+   "outputs/g27/outside_checks.json",
+   "outputs/g45/joint_budget.json",
+   "outputs/g46/posthoc_pairs.json",
+   "outputs/g30/misr_desert_ensemble.json",
+   "data/extract/ssf1deg_terra",
+   "data/extract/ssf1deg_aqua",
+   "data/extract/misr_mal_spec",
+   "outputs/g26/box5.nc"
+  ],
+  "seed": 20261116
+ }
+}

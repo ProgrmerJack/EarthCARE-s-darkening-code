@@ -1,0 +1,21 @@
+{
+ "utc": "2026-11-18T19:59:43Z",
+ "command": "scripts/g67_omi_step.py power",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "49eacfee5f590bd9144e2358954eee44d097fea1",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g67/monthly.csv"
+  ]
+ },
+ "stage": "power",
+ "seed": 20261124
+}

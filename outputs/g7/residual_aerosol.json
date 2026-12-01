@@ -1,0 +1,39 @@
+{
+ "eis_sources_used": [
+  "era5",
+  "merra2",
+  "jra3q"
+ ],
+ "n_members": 24,
+ "label": "pre-registered",
+ "aer_cams_aod": {
+  "all": {
+   "r": 0.054649523504360455,
+   "p_rotation": 0.615,
+   "null_sd": 0.09687511722108619
+  },
+  "ocean": {
+   "r": 0.12501209659046136,
+   "p_rotation": 0.298,
+   "null_sd": 0.08094650134486554
+  }
+ },
+ "aer_m2_aod": {
+  "all": {
+   "r": 0.05107088046673915,
+   "p_rotation": 0.396,
+   "null_sd": 0.07768336380457339
+  },
+  "ocean": {
+   "r": 0.08684083963533729,
+   "p_rotation": 0.21,
+   "null_sd": 0.06555160609675294
+  }
+ },
+ "residual_mean_by_hemisphere": {
+  "NH": 0.16993658932441016,
+  "SH": 0.23730650552524896
+ },
+ "residual_mean_60S60N_unscaled": 0.20362154742482957,
+ "verdict": "not aerosol-patterned"
+}

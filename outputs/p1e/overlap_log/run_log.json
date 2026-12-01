@@ -1,0 +1,21 @@
+{
+ "utc": "2026-10-29T18:11:20Z",
+ "command": "scripts/p1e_overlap.py",
+ "python": "3.13.17",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "f27acc43326a524524f6dad819b700c8e558021c",
+ "git_dirty": true,
+ "inputs": {
+  "ssf_aqua": "data/extract/ssf_aqua",
+  "ssf_terra": "data/extract/ssf_terra",
+  "ssf_n20": "data/extract/ssf_n20"
+ },
+ "seed": 20261029,
+ "n_boot": 1000
+}

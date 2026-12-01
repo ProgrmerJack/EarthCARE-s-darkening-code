@@ -1,0 +1,73 @@
+{
+ "cache": {
+  "months_present": {
+   "gmi": 124,
+   "windsat": 154
+  },
+  "present_equals_files": true,
+  "f17_2015_07_box_means_equal_g26_cache": true,
+  "passed": true
+ },
+ "item1_P6_vs_G45": {
+  "here_pct_per_decade": {
+   "40-60S": -2.7741561484849058,
+   "60S-60N": -1.793626159673105
+  },
+  "registered": {
+   "40-60S": -2.77,
+   "60S-60N": -1.79
+  },
+  "stored_g45_json": {
+   "40-60S": -2.7741561484849058,
+   "60S-60N": -1.793626159673105
+  },
+  "tolerance": 0.15,
+  "passed": true,
+  "all_water_terms_equal_g45_json": true
+ },
+ "item1b_budget_tables_reproduce_g45": {
+  "passed": true
+ },
+ "item2_documented_verify_blocks": {
+  "passed": null,
+  "status": "NOT RE-RUN here: registered as done in the data step; the RSS reference blocks are not stored in the repository"
+ },
+ "item3_synthetic": {
+  "interval_choice": {
+   "coverage_of_zero": {
+    "lag1": {
+     "40-60S": 0.832,
+     "60S-60N": 0.858
+    },
+    "annual": {
+     "40-60S": 0.904,
+     "60S-60N": 0.928
+    }
+   },
+   "needed": 0.93,
+   "n_trials": 500,
+   "chosen": null,
+   "passed": false
+  },
+  "passed": false,
+  "note": "neither interval covers: the arbitration is not run"
+ },
+ "item_smoke_arbitration_path_on_stand_in_sensors": {
+  "passed": true,
+  "classes": {
+   "40-60S": "references disagree: no arbitration",
+   "20-40S": "references disagree: no arbitration",
+   "20S-20N": "references disagree: no arbitration",
+   "20-40N": "references disagree: no arbitration",
+   "40-60N": "references disagree: no arbitration",
+   "60S-60N": "references disagree: no arbitration"
+  },
+  "n_B_regions": 0
+ },
+ "item4_review": {
+  "passed": null,
+  "status": "pending (separate review, not part of this script)"
+ },
+ "passed": false,
+ "wall_seconds": 18.05539059638977
+}

@@ -1,0 +1,223 @@
+{
+ "registration": "G96",
+ "B1_lowcloud_by_source": {
+  "era5": {
+   "feedback": {
+    "mean": 0.10702104136224642,
+    "min": 0.10279793363335843,
+    "max": 0.11019753582647812
+   },
+   "aerosol": {
+    "mean": 0.020824587499461766,
+    "min": -0.0004695423913276917,
+    "max": 0.03194090722888972
+   },
+   "unforced": {
+    "mean": -0.07889810826266527,
+    "min": -0.0881491761502213,
+    "max": -0.06899179680759515
+   },
+   "total": {
+    "mean": 0.04894752059904292,
+    "min": 0.027879149992824752,
+    "max": 0.06717288522013538
+   },
+   "residual": {
+    "mean": 0.20948229262193555,
+    "min": 0.1912569280008431,
+    "max": 0.2305506632281537
+   },
+   "n": 8
+  },
+  "merra2": {
+   "feedback": {
+    "mean": 0.1214712244082124,
+    "min": 0.10955930967645788,
+    "max": 0.1326162526647535
+   },
+   "aerosol": {
+    "mean": 0.022553621905374507,
+    "min": 0.00719678654068639,
+    "max": 0.0316515181016698
+   },
+   "unforced": {
+    "mean": -0.09006318026675053,
+    "min": -0.09983262094035308,
+    "max": -0.07601288292591983
+   },
+   "total": {
+    "mean": 0.053961666046836367,
+    "min": 0.04203838910274284,
+    "max": 0.0671958050730061
+   },
+   "residual": {
+    "mean": 0.2044681471741421,
+    "min": 0.19123400814797237,
+    "max": 0.21639142411823564
+   },
+   "n": 8
+  },
+  "jra3q": {
+   "feedback": {
+    "mean": 0.13214410060228987,
+    "min": 0.12225374821589276,
+    "max": 0.1407784708651282
+   },
+   "aerosol": {
+    "mean": 0.019940459435319163,
+    "min": 0.0010099786006972492,
+    "max": 0.0299393380930663
+   },
+   "unforced": {
+    "mean": -0.008134746197174398,
+    "min": -0.017833626619284806,
+    "max": 0.00285631538015383
+   },
+   "total": {
+    "mean": 0.14394981384043465,
+    "min": 0.1261291116355817,
+    "max": 0.1603447083099346
+   },
+   "residual": {
+    "mean": 0.11447999938054382,
+    "min": 0.09808510491104386,
+    "max": 0.13230070158539678
+   },
+   "n": 8
+  },
+  "airs": {
+   "feedback": {
+    "mean": 0.08186514129675382,
+    "min": 0.07552439889867128,
+    "max": 0.08723082741410865
+   },
+   "aerosol": {
+    "mean": 0.014408056968963422,
+    "min": -0.016575680908174528,
+    "max": 0.02683439213773253
+   },
+   "unforced": {
+    "mean": 0.2034442745004656,
+    "min": 0.18677696990338716,
+    "max": 0.2217446643112489
+   },
+   "total": {
+    "mean": 0.2997174727661829,
+    "min": 0.263550780808244,
+    "max": 0.3264055351201938
+   },
+   "residual": {
+    "mean": -0.041287659545204414,
+    "min": -0.06797572189921536,
+    "max": -0.005120967587265546
+   },
+   "n": 8
+  },
+  "climcaps": {
+   "feedback": {
+    "mean": 0.12605608821391237,
+    "min": 0.12044899345588064,
+    "max": 0.13109021426023632
+   },
+   "aerosol": {
+    "mean": 0.018259618124810202,
+    "min": -0.006010798066150035,
+    "max": 0.03139062040342197
+   },
+   "unforced": {
+    "mean": 0.08654699902990604,
+    "min": 0.07190164417481555,
+    "max": 0.10634019784332853
+   },
+   "total": {
+    "mean": 0.23086270536862857,
+    "min": 0.20378627555829387,
+    "max": 0.25570436405422137
+   },
+   "residual": {
+    "mean": 0.027567107852349892,
+    "min": 0.002725449166757099,
+    "max": 0.054643537662684594
+   },
+   "n": 8
+  }
+ },
+ "C1_allcloud_by_source": {
+  "era5": {
+   "observed": 0.5405044746644517,
+   "reconstructed_mean": 0.14822747095473163,
+   "reconstructed_min": 0.042433201786117467,
+   "reconstructed_max": 0.22039450158222304,
+   "fraction_explained": 0.27423911901331083,
+   "fraction_min": 0.07850666141563442,
+   "fraction_max": 0.40775703423925436,
+   "n": 8,
+   "minority": true
+  },
+  "merra2": {
+   "observed": 0.5405044746644517,
+   "reconstructed_mean": 0.14810824661415767,
+   "reconstructed_min": 0.03896312524365339,
+   "reconstructed_max": 0.2346498478912187,
+   "fraction_explained": 0.2740185392657556,
+   "fraction_min": 0.07208659145299753,
+   "fraction_max": 0.43413118464355116,
+   "n": 8,
+   "minority": true
+  },
+  "jra3q": {
+   "observed": 0.5405044746644517,
+   "reconstructed_mean": 0.23069170983879927,
+   "reconstructed_min": 0.12276262235021453,
+   "reconstructed_max": 0.31540196457133707,
+   "fraction_explained": 0.42680814063937955,
+   "fraction_min": 0.22712600561989105,
+   "fraction_max": 0.5835325688416186,
+   "n": 8,
+   "minority": false
+  },
+  "airs": {
+   "observed": 0.5405044746644517,
+   "reconstructed_mean": 0.5088516147553666,
+   "reconstructed_min": 0.42375723437602897,
+   "reconstructed_max": 0.5725499672076633,
+   "fraction_explained": 0.9414383018221348,
+   "fraction_min": 0.7840031937554262,
+   "fraction_max": 1.059288117019023,
+   "n": 8,
+   "minority": false
+  },
+  "climcaps": {
+   "observed": 0.5405044746644517,
+   "reconstructed_mean": 0.34927632297835953,
+   "reconstructed_min": 0.2642205197680119,
+   "reconstructed_max": 0.4056462898318307,
+   "fraction_explained": 0.6462043134706559,
+   "fraction_min": 0.48884057792868696,
+   "fraction_max": 0.7504957106667031,
+   "n": 8,
+   "minority": false
+  }
+ },
+ "S1": {
+  "lowcloud": "radiosonde-consistent stability reverses the sign of the natural-variability term",
+  "allcloud_minority": true
+ },
+ "S2": {
+  "sources": [
+   "era5"
+  ],
+  "fallback_era5": true,
+  "lowcloud": "radiosonde-consistent stability reverses the sign of the natural-variability term",
+  "allcloud_minority": true
+ },
+ "decision_lowcloud": "G88 sign flip survives independently of the late-2017 step",
+ "decision_allcloud": "minority fraction survives",
+ "inputs": [
+  "part_a.json",
+  "b2.json",
+  "b3.json",
+  "outputs/g88/result.json",
+  "outputs/g13/allcloud_boxes.nc"
+ ]
+}

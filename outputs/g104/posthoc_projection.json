@@ -1,0 +1,25 @@
+{
+ "label": "post hoc, not registered (2026-11-29)",
+ "slope_2003_2019": 0.08872968729493276,
+ "end_members_60S60N": {
+  "flat_before_2003|flat_after_2019": 0.07950101989748896,
+  "flat_before_2003|continue_to_2022-03_after_2019": 0.0852265099462027,
+  "flat_before_2003|continue_to_2023_after_2019": 0.08675710053382052,
+  "continue_before_2003|flat_after_2019": 0.08147360665860119,
+  "continue_before_2003|continue_to_2022-03_after_2019": 0.08719909670731493,
+  "continue_before_2003|continue_to_2023_after_2019": 0.08872968729493272
+ },
+ "check_continue_both_reproduces_slope": 1.0,
+ "range_60S60N": [
+  0.07950101989748896,
+  0.08872968729493272
+ ],
+ "range_global_poles_unbiased": [
+  0.06884788323122544,
+  0.07683990919741174
+ ],
+ "range_flat_before_2003_60S60N": [
+  0.07950101989748896,
+  0.08675710053382052
+ ]
+}

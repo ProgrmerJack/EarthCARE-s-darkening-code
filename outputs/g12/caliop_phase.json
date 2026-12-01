@@ -1,0 +1,70 @@
+{
+ "label": "pre-registered G12",
+ "night": {
+  "n_months": 204,
+  "primary_2006-07_2018-08": {
+   "T12a_r_LFlow_trend_vs_residual": 0.12909223197683375,
+   "p_rotation": 0.326,
+   "verdict": "not confirmed",
+   "T12c_band_LF_low": {
+    "slope": 0.0247712349798695,
+    "ci95": 0.009944814467617347
+   },
+   "T12c_band_SLF": {
+    "slope": -0.0016976323913079651,
+    "ci95": 0.0158077782947645
+   },
+   "T12b_r_CALIOP_vs_MODIS_LF_trend": {
+    "r": -0.03636844131350869,
+    "p_rotation": 0.788
+   }
+  },
+  "sensitivity_2006-07_2023-06": {
+   "T12a_r_LFlow_trend_vs_residual": 0.14903195478145942,
+   "p_rotation": 0.19,
+   "verdict": "not confirmed",
+   "T12c_band_LF_low": {
+    "slope": 0.013637412682538406,
+    "ci95": 0.005550658195824359
+   },
+   "T12c_band_SLF": {
+    "slope": 0.00514019486473585,
+    "ci95": 0.009549287166551944
+   }
+  }
+ },
+ "day": {
+  "n_months": 204,
+  "primary_2006-07_2018-08": {
+   "T12a_r_LFlow_trend_vs_residual": 0.2564127105315895,
+   "p_rotation": 0.044,
+   "verdict": "contradicted",
+   "T12c_band_LF_low": {
+    "slope": 0.01817413669439948,
+    "ci95": 0.010383823474874791
+   },
+   "T12c_band_SLF": {
+    "slope": 0.003898691453913306,
+    "ci95": 0.011245533174601734
+   },
+   "T12b_r_CALIOP_vs_MODIS_LF_trend": {
+    "r": -0.08628752981936473,
+    "p_rotation": 0.545
+   }
+  },
+  "sensitivity_2006-07_2023-06": {
+   "T12a_r_LFlow_trend_vs_residual": 0.14917001313903505,
+   "p_rotation": 0.181,
+   "verdict": "not confirmed",
+   "T12c_band_LF_low": {
+    "slope": 0.009789670423479958,
+    "ci95": 0.005697488846629229
+   },
+   "T12c_band_SLF": {
+    "slope": 0.0035656289813414885,
+    "ci95": 0.006515500600658367
+   }
+  }
+ },
+ "primary_verdict": "not confirmed"
+}

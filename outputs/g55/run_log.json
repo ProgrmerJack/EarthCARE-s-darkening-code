@@ -1,0 +1,25 @@
+{
+ "utc": "2026-11-18T10:43:36Z",
+ "command": "scripts/g55_modis_broadband.py run",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "5e0925e33629a94ac8efc8d029c930664df2eee7",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g55/train.json",
+   "outputs/g55/power.json",
+   "outputs/g55/model_terra.npz",
+   "outputs/g55/model_aqua.npz",
+   "data/extract/ssf_allfp_terra",
+   "data/extract/ssf_allfp_aqua"
+  ]
+ },
+ "stage": "run"
+}

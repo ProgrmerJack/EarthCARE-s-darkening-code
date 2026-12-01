@@ -1,0 +1,28 @@
+{
+ "utc": "2026-10-30T16:35:48Z",
+ "command": "scripts/g1d_stakes.py",
+ "python": "3.13.17",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "493bd8aafc5c59a359f993bf4ce4a78f248f15e2",
+ "git_dirty": true,
+ "inputs": {
+  "g1g": "outputs/g1g",
+  "fbct": "data/extract/fbct42_ta_4a",
+  "p1c": "outputs/p1c/sw_budget.json",
+  "ebaf": "data/raw/ceres_ebaf_ed4.2.1",
+  "ncei": "data/raw/ncei_ohc",
+  "ssf": "data/extract/ssf_{aqua,terra}"
+ },
+ "seed": 20261029,
+ "n_boot": 1000,
+ "period": [
+  "2003-07",
+  "2022-04"
+ ]
+}

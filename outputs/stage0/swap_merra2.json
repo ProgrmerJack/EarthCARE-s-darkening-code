@@ -1,0 +1,24 @@
+{
+ "meteorology": "merra2 (DEVIATION: ERA5 unavailable at run time)",
+ "nd_source": "myd08_m3x",
+ "pooled_k": {
+  "k": 0.18871526884439696,
+  "T_A": 0.02521269290941923,
+  "T_B": 0.20499505495042245,
+  "sA_with_dXB": 0.14765104751918237,
+  "sB_with_dXA": 0.05551181506515627,
+  "log_ratio_total": 2.095638302062967,
+  "log_ratio_due_to_sensitivity": 0.32813415387952966,
+  "log_ratio_due_to_change": 1.7675041481834377
+ },
+ "per_box_k": {
+  "k": 0.1612818444710543,
+  "T_A": 0.02521269290941923,
+  "T_B": 0.20499505495042245,
+  "sA_with_dXB": -0.5848710720919909,
+  "sB_with_dXA": 0.06562528707605823,
+  "log_ratio_total": 2.095638302062967,
+  "log_ratio_due_to_sensitivity": -1.0484055767017602,
+  "log_ratio_due_to_change": 3.1440438787647276
+ }
+}

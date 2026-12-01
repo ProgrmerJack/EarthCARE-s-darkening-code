@@ -1,0 +1,20 @@
+{
+ "utc": "2026-11-24T14:42:26Z",
+ "command": "scripts/g66_ensembles.py fetch_nird",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "7dd45ad3e53a7ef1c0f0f094ed661aac0120bb93",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "NIRD 10.11582/2024.00024"
+  ]
+ },
+ "stage": "fetch_nird"
+}

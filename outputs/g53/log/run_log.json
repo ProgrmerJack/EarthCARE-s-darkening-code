@@ -1,0 +1,23 @@
+{
+ "utc": "2026-11-17T10:05:45Z",
+ "command": "scripts/g53_calibrated_sign.py run",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "078a05f250b5e706b5d96b58dfb976a41b231072",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g53/verify.json",
+   "outputs/g53/power.json",
+   "outputs/g13/allcloud_boxes.nc",
+   "outputs/g21/structural.json"
+  ]
+ },
+ "stage": "run"
+}

@@ -1,0 +1,19 @@
+{
+ "utc": "2026-11-11T08:25:05Z",
+ "command": "scripts/g20_cmip6_bands.py --with-esgf",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "485ea92b641a7eb3195d59dc33f47a80c9c9ec59",
+ "git_dirty": true,
+ "inputs": {
+  "cmip6_zonal": "data/extract/cmip6_sw_zonal",
+  "ebaf": "CERES_EBAF_Edition4.2.1_200003-202605.nc",
+  "zelinka_ecs": "data/raw/zelinka_ecs/cmip56_forcing_feedback_ecs.json"
+ }
+}

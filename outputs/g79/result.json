@@ -1,0 +1,38 @@
+{
+ "registration": "G79 + G79a(a)",
+ "months_present": 240,
+ "months_needed": 240,
+ "verification": {
+  "v1_jan2010_S": {
+   "values": {
+    "tau_raw": 12.586087573411453,
+    "re_raw": 32.65999092177657,
+    "fi_raw": 0.1873973108625337
+   },
+   "registered_cells": {
+    "tau": 12.8,
+    "re": 33,
+    "fi": 0.19
+   },
+   "pass": true
+  },
+  "v2_identity_spread": {
+   "n_cells": 13612749,
+   "min": -1.2447949014986375,
+   "max": 2.462415821530658,
+   "sd": 0.137330679086845,
+   "pass": true,
+   "note": "reported, not a stop (monthly means of daily means)"
+  },
+  "v3_injection": {
+   "recovered": -3.600000000000001,
+   "pass": true
+  }
+ },
+ "power": {
+  "pre_SminusN_halfwidth": 4.2653037023706215,
+  "projected": 2.2352185585134623,
+  "gate": 1.8,
+  "pass": false
+ }
+}

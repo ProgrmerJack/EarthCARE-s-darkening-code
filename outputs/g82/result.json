@@ -1,0 +1,144 @@
+{
+ "models": [
+  "ACCESS-CM2",
+  "AWI-CM-1-1-MR",
+  "BCC-CSM2-MR",
+  "CAMS-CSM1-0",
+  "CNRM-CM6-1",
+  "CNRM-ESM2-1",
+  "CanESM5",
+  "GFDL-CM4",
+  "GFDL-ESM4",
+  "HadGEM3-GC31-LL",
+  "INM-CM4-8",
+  "IPSL-CM6A-LR",
+  "KACE-1-0-G",
+  "MIROC-ES2L",
+  "MIROC6",
+  "MPI-ESM1-2-HR",
+  "MPI-ESM1-2-LR",
+  "MRI-ESM2-0",
+  "UKESM1-0-LL"
+ ],
+ "n": 19,
+ "verification": {
+  "v1_simple_r": {
+   "here": 0.6194669296805708,
+   "g23": 0.619,
+   "pass": true
+  },
+  "v2_E_eq_T_minus_R": {
+   "max": 0.0,
+   "pass": true
+  }
+ },
+ "primary": {
+  "r": 0.4515625852308481,
+  "p": 0.0599546755896632,
+  "df": 16,
+  "n": 19
+ },
+ "decision": "the link is carried by the model's own trend",
+ "descriptive": {
+  "40-60S": {
+   "simple_E_SWCLD": 0.6194669296805708,
+   "simple_T_SWCLD": 0.49213067158681834,
+   "simple_R_SWCLD": 0.3366630089235607,
+   "simple_E_T": 0.881331703974467,
+   "partial_E_SWCLD_given_T": {
+    "r": 0.4515625852308481,
+    "p": 0.0599546755896632,
+    "df": 16,
+    "n": 19
+   },
+   "partial_E_SWCLD_given_gm": {
+    "r": 0.5879875042060109,
+    "p": 0.010275473681940869,
+    "df": 16,
+    "n": 19
+   },
+   "partial_E_SWCLD_given_T_gm": {
+    "r": 0.46157197465959726,
+    "p": 0.06217173121333061,
+    "df": 15,
+    "n": 19
+   },
+   "simple_E_LWCLD": -0.5071457140233462,
+   "simple_E_ECS": 0.37058188005579523,
+   "partial_E_ECS_given_T": {
+    "r": 0.3538824708054921,
+    "p": 0.14966306215957845,
+    "df": 16,
+    "n": 19
+   }
+  },
+  "40-60N": {
+   "simple_E_SWCLD": 0.3592947644509911,
+   "simple_T_SWCLD": 0.6396637883665566,
+   "simple_R_SWCLD": 0.5193938253666867,
+   "simple_E_T": 0.7600464978184812,
+   "partial_E_SWCLD_given_T": {
+    "r": -0.25400036436087403,
+    "p": 0.3091184069571819,
+    "df": 16,
+    "n": 19
+   },
+   "partial_E_SWCLD_given_gm": {
+    "r": 0.19772759825642616,
+    "p": 0.4315895147696135,
+    "df": 16,
+    "n": 19
+   },
+   "partial_E_SWCLD_given_T_gm": {
+    "r": -0.28584803789957813,
+    "p": 0.2660441764573703,
+    "df": 15,
+    "n": 19
+   },
+   "simple_E_LWCLD": -0.15063813011489846,
+   "simple_E_ECS": 0.3344043133894496,
+   "partial_E_ECS_given_T": {
+    "r": -0.03591906002147022,
+    "p": 0.8874780569466018,
+    "df": 16,
+    "n": 19
+   }
+  },
+  "60S-60N": {
+   "simple_E_SWCLD": 0.7075516722908146,
+   "simple_T_SWCLD": 0.8825636238586019,
+   "simple_R_SWCLD": 0.7624446653565805,
+   "simple_E_T": 0.8321944600174134,
+   "partial_E_SWCLD_given_T": {
+    "r": -0.10322744809453624,
+    "p": 0.6835619115794285,
+    "df": 16,
+    "n": 19
+   },
+   "partial_E_SWCLD_given_gm": {
+    "r": 0.6345503492755471,
+    "p": 0.004673455362064336,
+    "df": 16,
+    "n": 19
+   },
+   "partial_E_SWCLD_given_T_gm": {
+    "r": 0.10463407460887397,
+    "p": 0.6894095471495696,
+    "df": 15,
+    "n": 19
+   },
+   "simple_E_LWCLD": -0.4907276078737922,
+   "simple_E_ECS": 0.557710368926082,
+   "partial_E_ECS_given_T": {
+    "r": 0.13584036377470102,
+    "p": 0.5909575020833582,
+    "df": 16,
+    "n": 19
+   }
+  },
+  "primary_leave_one_out_r": [
+   0.35224285269614725,
+   0.5988032148057737
+  ]
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "chi_trend_per_dec": {
+  "slope": 0.009160617740509332,
+  "ci95": 0.0011934886884277505,
+  "mean": 0.6401320032407263
+ },
+ "pattern_correlation_chi_trend_vs_brightness_trend": -0.30820080394087035,
+ "within_cell_dB_dchi_median_W_m2": -1.0348231749975303,
+ "predicted_brightness_from_chi_ocean": {
+  "slope": -0.014572236260795814,
+  "ci95": 0.00279619221824446
+ },
+ "brightness_ocean_same_domain": {
+  "slope": 0.22933103078226133,
+  "ci95": 0.07995311029165453
+ },
+ "share": -0.0635423658590339,
+ "decision_met": false
+}

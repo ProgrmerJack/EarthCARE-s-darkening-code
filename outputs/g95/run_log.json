@@ -1,0 +1,23 @@
+{
+ "utc": "2026-11-25T06:31:47Z",
+ "command": "scripts/g95_sounder_bias.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "a6db4a8327b21fe650dd49d9090013b439bcc748",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g6/sonde_t700.json",
+   "IGRA2",
+   "AIRS/CLIMCAPS/MERRA-2/ERA5 T700",
+   "ERA5 d2m, sp"
+  ]
+ },
+ "seed": 95
+}

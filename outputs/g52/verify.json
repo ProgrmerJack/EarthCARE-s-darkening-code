@@ -1,0 +1,72 @@
+{
+ "g35_window_steps": {
+  "CERES": {
+   "here_pct": -1.023765802383423,
+   "registered_pct": -1.02,
+   "G35_json_pct": -1.023765802383423,
+   "pass": true
+  },
+  "MISR_NIR_band": {
+   "here_pct": -1.0069435890602991,
+   "registered_pct": -1.01,
+   "G35_json_pct": -1.0069435890602991,
+   "pass": true
+  },
+  "desert": {
+   "here_pct": -0.3863324416266147,
+   "registered_pct": -0.39,
+   "G35_json_pct": -0.3863324416266147,
+   "pass": true
+  }
+ },
+ "n_desert_cells": 593,
+ "s_primary": {
+  "here": 1.058252095003054,
+  "registered": 1.058,
+  "pass": true
+ },
+ "g30_desert_drift": {
+  "window": [
+   "2011-07",
+   "2019-12"
+  ],
+  "G52_fit_pct_per_dec": -0.754835665682036,
+  "G52_ci95": 0.6330375518749161,
+  "G30_recomputed": {
+   "slope": -0.7548356651389649,
+   "ci95": 0.6009652439505124
+  },
+  "registered": [
+   -0.75,
+   0.6
+  ],
+  "diff_G52_minus_registered": -0.004835665682035972,
+  "within_G52_interval": true,
+  "within_quadrature_interval": true,
+  "slope_equals_G30_recomputed_to_1e-6": true
+ },
+ "synthetic_recovery": {
+  "injected_c_pct": -1.02,
+  "injected_b_pct_per_dec": -0.75,
+  "noiseless": {
+   "c_pct": -1.0224840224600642,
+   "b_pct_per_dec": -0.7468558097555608,
+   "pass": true
+  },
+  "n_missing_months_in_mask": 0,
+  "noiseless_with_gaps": {
+   "c_pct": -1.0224840224600642,
+   "b_pct_per_dec": -0.7468558097555608
+  },
+  "noisy_400_AR1_0.4": {
+   "mean_c_pct": -1.0282261412089784,
+   "sd_c_pct": 0.16508340284723125,
+   "mean_se_c_pct": 0.15533741169751325,
+   "mean_b_pct_per_dec": -0.738288235899941,
+   "coverage_of_c_by_1.96se": 0.935,
+   "mean_unbiased_pass": true
+  },
+  "passed": true
+ },
+ "passed": true
+}

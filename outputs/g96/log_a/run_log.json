@@ -1,0 +1,23 @@
+{
+ "utc": "2026-11-25T10:27:46Z",
+ "command": "scripts/g96_step_robustness.py A",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "7bd13273a94ae0d9c6579a7f97e65a340afba7b4",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "IGRA2",
+   "CUON",
+   "ERA5/MERRA-2/JRA-3Q/AIRS/CLIMCAPS T700",
+   "outputs/g6/sonde_t700.json"
+  ]
+ },
+ "seed": 96
+}

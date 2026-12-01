@@ -1,0 +1,18 @@
+{
+ "1_amsr2_g56_window_step": {
+  "here": -1.505246661074732,
+  "g56": -1.505246661074732,
+  "pass": true
+ },
+ "2_viirs_re_g35_step": {
+  "here": 0.010174894809947318,
+  "g35": 0.010174894809947318,
+  "pass": true
+ },
+ "3_synthetic_propagation": {
+  "step_p": -0.010666666666666665,
+  "expected": -0.010666666666666668,
+  "pass": true
+ },
+ "pass": true
+}

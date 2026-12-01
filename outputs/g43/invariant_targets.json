@@ -1,0 +1,1066 @@
+{
+ "definitions": {
+  "before": [
+   2007,
+   2014
+  ],
+  "after": [
+   2017,
+   2022
+  ],
+  "base": [
+   2007,
+   2022
+  ],
+  "R_ref": -1.28,
+  "U_ref": -1.98,
+  "months_in_file": [
+   "2000-03-01",
+   "2026-05-01"
+  ]
+ },
+ "plateau": {
+  "n_cells": 560,
+  "mean_albedo_before": 0.6900335971022024,
+  "main": {
+   "step_pct": -0.1572224384143544,
+   "ci95_pct": 0.4165542755651295,
+   "per_decade": -0.17469159823817157,
+   "ci95_per_decade": 0.462838083961255,
+   "separation_decades": 0.9,
+   "n_before": 16,
+   "n_after": 12,
+   "r1_before": 0.17242525961829136,
+   "r1_after": 0.13752947451937758
+  },
+  "verdict": "no plateau verdict (sub-boxes differ by more than 1 % per decade)",
+  "after_2017_2021": {
+   "step_pct": -0.27824850842916155,
+   "ci95_pct": 0.38094909269977134,
+   "per_decade": -0.32735118638724886,
+   "ci95_per_decade": 0.4481754031762016,
+   "separation_decades": 0.85,
+   "n_before": 16,
+   "n_after": 10,
+   "r1_before": 0.17242525961829136,
+   "r1_after": 0.0,
+   "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded"
+  },
+  "after_2017_2020": {
+   "step_pct": -0.3312849512699726,
+   "ci95_pct": 0.4009017852179997,
+   "per_decade": -0.4141061890874657,
+   "ci95_per_decade": 0.5011272315224996,
+   "separation_decades": 0.8,
+   "n_before": 16,
+   "n_after": 8,
+   "r1_before": 0.17242525961829136,
+   "r1_after": 0.0,
+   "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded"
+  },
+  "yearly_pct": {
+   "2001": -0.726,
+   "2002": 0.9731,
+   "2003": 0.0504,
+   "2004": 0.1686,
+   "2005": -0.2484,
+   "2006": 0.561,
+   "2007": 0.5134,
+   "2008": 0.6242,
+   "2009": 0.0903,
+   "2010": -0.2463,
+   "2011": 0.3775,
+   "2012": 0.0079,
+   "2013": -0.3262,
+   "2014": -0.4683,
+   "2015": -0.5372,
+   "2016": 0.4783,
+   "2017": -0.3969,
+   "2018": -0.004,
+   "2019": -0.1251,
+   "2020": -0.5128,
+   "2021": 0.0055,
+   "2022": 0.5195,
+   "2023": 0.0312,
+   "2024": 0.524,
+   "2025": -0.4681,
+   "2026": -0.5691
+  },
+  "trends_pct_per_decade": {
+   "2003-2025": {
+    "n": 23,
+    "slope_per_decade": -0.11902555893128512,
+    "ci95": 0.26062944666625126,
+    "r1": 0.02272254978415366
+   },
+   "2003-2010": {
+    "n": 8,
+    "slope_per_decade": 0.01215382831854168,
+    "ci95": 1.9555114241532672,
+    "r1": 0.1407435546520074
+   },
+   "2011-2019": {
+    "n": 9,
+    "slope_per_decade": -0.2068585413773412,
+    "ci95": 1.1672573479973427,
+    "r1": 0.0
+   },
+   "2011-2025": {
+    "n": 15,
+    "slope_per_decade": 0.10114009487730292,
+    "ci95": 0.5194444962579253,
+    "r1": 0.0
+   }
+  },
+  "sub_boxes": {
+   "40-60E": {
+    "n_cells": 140,
+    "mean_albedo_before": 0.6930944337517491,
+    "main": {
+     "step_pct": -0.4493883006153247,
+     "ci95_pct": 0.6847028975356801,
+     "per_decade": -0.4993203340170274,
+     "ci95_per_decade": 0.7607809972618668,
+     "separation_decades": 0.9,
+     "n_before": 16,
+     "n_after": 12,
+     "r1_before": 0.3649127125046467,
+     "r1_after": 0.45776925056309903
+    },
+    "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded",
+    "after_2017_2021": {
+     "step_pct": -0.6664106710395119,
+     "ci95_pct": 0.4611100478587527,
+     "per_decade": -0.7840125541641316,
+     "ci95_per_decade": 0.5424824092455914,
+     "separation_decades": 0.85,
+     "n_before": 16,
+     "n_after": 10,
+     "r1_before": 0.3649127125046467,
+     "r1_after": 0.0,
+     "verdict": "CERES darkens at the target; by the size of the unexplained part"
+    },
+    "after_2017_2020": {
+     "step_pct": -0.6940441754059227,
+     "ci95_pct": 0.47937963031323094,
+     "per_decade": -0.8675552192574033,
+     "ci95_per_decade": 0.5992245378915386,
+     "separation_decades": 0.8,
+     "n_before": 16,
+     "n_after": 8,
+     "r1_before": 0.3649127125046467,
+     "r1_after": 0.0,
+     "verdict": "CERES darkens at the target; by the size of the unexplained part"
+    }
+   },
+   "60-80E": {
+    "n_cells": 140,
+    "mean_albedo_before": 0.6948712469426354,
+    "main": {
+     "step_pct": -0.48622775185785133,
+     "ci95_pct": 0.5062302572782414,
+     "per_decade": -0.5402530576198348,
+     "ci95_per_decade": 0.5624780636424905,
+     "separation_decades": 0.9,
+     "n_before": 16,
+     "n_after": 12,
+     "r1_before": 0.20299223027787183,
+     "r1_after": 0.0
+    },
+    "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded",
+    "after_2017_2021": {
+     "step_pct": -0.6447143144672367,
+     "ci95_pct": 0.4796014835546454,
+     "per_decade": -0.7584874287849844,
+     "ci95_per_decade": 0.5642370394760534,
+     "separation_decades": 0.85,
+     "n_before": 16,
+     "n_after": 10,
+     "r1_before": 0.20299223027787183,
+     "r1_after": 0.0,
+     "verdict": "CERES darkens at the target; by the size of the unexplained part"
+    },
+    "after_2017_2020": {
+     "step_pct": -0.6547596062448098,
+     "ci95_pct": 0.5182071783253004,
+     "per_decade": -0.8184495078060122,
+     "ci95_per_decade": 0.6477589729066254,
+     "separation_decades": 0.8,
+     "n_before": 16,
+     "n_after": 8,
+     "r1_before": 0.20299223027787183,
+     "r1_after": 0.0,
+     "verdict": "CERES darkens at the target; by the size of the unexplained part"
+    }
+   },
+   "80-100E": {
+    "n_cells": 140,
+    "mean_albedo_before": 0.6917550407052295,
+    "main": {
+     "step_pct": -0.11606290874146113,
+     "ci95_pct": 0.406702285294795,
+     "per_decade": -0.12895878749051237,
+     "ci95_per_decade": 0.4518914281053278,
+     "separation_decades": 0.9,
+     "n_before": 16,
+     "n_after": 12,
+     "r1_before": 0.0,
+     "r1_after": 0.0
+    },
+    "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded",
+    "after_2017_2021": {
+     "step_pct": -0.16808938312621882,
+     "ci95_pct": 0.4389558594618759,
+     "per_decade": -0.19775221544261037,
+     "ci95_per_decade": 0.5164186581904422,
+     "separation_decades": 0.85,
+     "n_before": 16,
+     "n_after": 10,
+     "r1_before": 0.0,
+     "r1_after": 0.0,
+     "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded"
+    },
+    "after_2017_2020": {
+     "step_pct": -0.20483887687544472,
+     "ci95_pct": 0.4668506918252535,
+     "per_decade": -0.25604859609430586,
+     "ci95_per_decade": 0.5835633647815669,
+     "separation_decades": 0.8,
+     "n_before": 16,
+     "n_after": 8,
+     "r1_before": 0.0,
+     "r1_after": 0.0,
+     "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded"
+    }
+   },
+   "100-120E": {
+    "n_cells": 140,
+    "mean_albedo_before": 0.6804128088712726,
+    "main": {
+     "step_pct": 0.4308565780757938,
+     "ci95_pct": 0.4437851273803803,
+     "per_decade": 0.47872953119532646,
+     "ci95_per_decade": 0.49309458597820033,
+     "separation_decades": 0.9,
+     "n_before": 16,
+     "n_after": 12,
+     "r1_before": 0.0,
+     "r1_after": 0.021808000114635632
+    },
+    "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded",
+    "after_2017_2021": {
+     "step_pct": 0.37537530248879386,
+     "ci95_pct": 0.4915802683351952,
+     "per_decade": 0.4416180029279928,
+     "ci95_per_decade": 0.5783297274531708,
+     "separation_decades": 0.85,
+     "n_before": 16,
+     "n_after": 10,
+     "r1_before": 0.0,
+     "r1_after": 0.05802333245019821,
+     "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded"
+    },
+    "after_2017_2020": {
+     "step_pct": 0.23689544811680702,
+     "ci95_pct": 0.6971901740495998,
+     "per_decade": 0.29611931014600873,
+     "ci95_per_decade": 0.8714877175619997,
+     "separation_decades": 0.8,
+     "n_before": 16,
+     "n_after": 8,
+     "r1_before": 0.0,
+     "r1_after": 0.4204203094278469,
+     "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded"
+    }
+   }
+  },
+  "sub_box_spread_per_decade": 1.0189825888151613,
+  "invariant_enough": false,
+  "clear_sky": {
+   "n_cells": 560,
+   "mean_albedo_before": 0.6756178315964085,
+   "main": {
+    "step_pct": 0.039083270188351615,
+    "ci95_pct": 0.3219624642705579,
+    "per_decade": 0.043425855764835125,
+    "ci95_per_decade": 0.357736071411731,
+    "separation_decades": 0.9,
+    "n_before": 16,
+    "n_after": 12,
+    "r1_before": 0.0,
+    "r1_after": 0.0
+   },
+   "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded",
+   "after_2017_2021": {
+    "step_pct": 0.02106640402550798,
+    "ci95_pct": 0.3635919427765423,
+    "per_decade": 0.024784004735891745,
+    "ci95_per_decade": 0.4277552267959321,
+    "separation_decades": 0.85,
+    "n_before": 16,
+    "n_after": 10,
+    "r1_before": 0.0,
+    "r1_after": 0.030458708141354075,
+    "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded"
+   },
+   "after_2017_2020": {
+    "step_pct": -0.1209924649131524,
+    "ci95_pct": 0.32813129340685243,
+    "per_decade": -0.15124058114144048,
+    "ci95_per_decade": 0.4101641167585655,
+    "separation_decades": 0.8,
+    "n_before": 16,
+    "n_after": 8,
+    "r1_before": 0.0,
+    "r1_after": 0.0,
+    "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded"
+   },
+   "yearly_pct": {
+    "2001": -0.0551,
+    "2002": -0.8537,
+    "2003": 0.1774,
+    "2004": -0.1308,
+    "2005": -0.384,
+    "2006": -0.0005,
+    "2007": -0.0462,
+    "2008": 0.3793,
+    "2009": 0.1296,
+    "2010": -0.3311,
+    "2011": 0.2849,
+    "2012": -0.4234,
+    "2013": -0.0455,
+    "2014": -0.2442,
+    "2015": -0.0839,
+    "2016": 0.3684,
+    "2017": -0.5149,
+    "2018": 0.056,
+    "2019": -0.1261,
+    "2020": -0.0473,
+    "2021": 0.5522,
+    "2022": 0.0921,
+    "2023": 0.3387,
+    "2024": 0.4979,
+    "2025": 0.2464,
+    "2026": -0.1653
+   },
+   "trends_pct_per_decade": {
+    "2003-2025": {
+     "n": 23,
+     "slope_per_decade": 0.15153229660340478,
+     "ci95": 0.18599371954120925,
+     "r1": 0.0
+    },
+    "2003-2010": {
+     "n": 8,
+     "slope_per_decade": -0.0015920947840569433,
+     "ci95": 1.1894204777994832,
+     "r1": 0.06002569057406086
+    },
+    "2011-2019": {
+     "n": 9,
+     "slope_per_decade": -0.08859975333590969,
+     "ci95": 0.9551823095899951,
+     "r1": 0.0
+    },
+    "2011-2025": {
+     "n": 15,
+     "slope_per_decade": 0.35677972786032525,
+     "ci95": 0.3706098986356234,
+     "r1": 0.0
+    }
+   }
+  },
+  "clear_minus_all_per_decade": 0.2181174540030067,
+  "cloud_matters": false,
+  "nov_to_feb": {
+   "n_cells": 560,
+   "mean_albedo_before": 0.6993914504945088,
+   "main": {
+    "step_pct": -0.3520520962930975,
+    "ci95_pct": 0.5621436338891094,
+    "per_decade": -0.39116899588121945,
+    "ci95_per_decade": 0.624604037654566,
+    "separation_decades": 0.9,
+    "n_before": 32,
+    "n_after": 24,
+    "r1_before": 0.31028178530533823,
+    "r1_after": 0.3952008045394545
+   },
+   "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded",
+   "after_2017_2021": {
+    "step_pct": -0.48497185238066953,
+    "ci95_pct": 0.5445796891376354,
+    "per_decade": -0.5705551204478465,
+    "ci95_per_decade": 0.6406819872207475,
+    "separation_decades": 0.85,
+    "n_before": 32,
+    "n_after": 20,
+    "r1_before": 0.31028178530533823,
+    "r1_after": 0.32781675418373646,
+    "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded"
+   },
+   "after_2017_2020": {
+    "step_pct": -0.619692549452429,
+    "ci95_pct": 0.5957291192216397,
+    "per_decade": -0.7746156868155363,
+    "ci95_per_decade": 0.7446613990270496,
+    "separation_decades": 0.8,
+    "n_before": 32,
+    "n_after": 16,
+    "r1_before": 0.31028178530533823,
+    "r1_after": 0.3641616835989475,
+    "verdict": "CERES darkens at the target; by the size of the unexplained part"
+   },
+   "yearly_pct": {
+    "2001": 0.027,
+    "2002": 1.0361,
+    "2003": -0.063,
+    "2004": 0.2862,
+    "2005": 0.0677,
+    "2006": 0.6318,
+    "2007": 0.6608,
+    "2008": 0.8309,
+    "2009": 0.4392,
+    "2010": -0.1511,
+    "2011": 0.6221,
+    "2012": -0.1579,
+    "2013": -0.4431,
+    "2014": -0.5349,
+    "2015": -0.4369,
+    "2016": 0.3335,
+    "2017": -0.7255,
+    "2018": -0.0973,
+    "2019": -0.0957,
+    "2020": -0.9272,
+    "2021": 0.2122,
+    "2022": 0.4708,
+    "2023": 0.1897,
+    "2024": 0.6524,
+    "2025": -0.2991,
+    "2026": -0.797
+   },
+   "trends_pct_per_decade": {
+    "2003-2025": {
+     "n": 23,
+     "slope_per_decade": -0.18110536220281895,
+     "ci95": 0.4028510340824681,
+     "r1": 0.19192538518928565
+    },
+    "2003-2010": {
+     "n": 8,
+     "slope_per_decade": 0.29364530768540026,
+     "ci95": 2.394377900885343,
+     "r1": 0.2004757999573502
+    },
+    "2011-2019": {
+     "n": 9,
+     "slope_per_decade": -0.39769389219219464,
+     "ci95": 1.357642737891645,
+     "r1": 0.0
+    },
+    "2011-2025": {
+     "n": 15,
+     "slope_per_decade": 0.20196202341252908,
+     "ci95": 0.6408092574921774,
+     "r1": 0.0
+    }
+   }
+  },
+  "mean_cloud_fraction_dec_jan": 24.889139069927918
+ },
+ "deserts": {
+  "n_cells": 593,
+  "mean_albedo_before": 0.3358455642126068,
+  "main": {
+   "step_pct": -0.6036758907881523,
+   "ci95_pct": 0.26368977003892285,
+   "per_decade": -0.6707509897646137,
+   "ci95_per_decade": 0.29298863337658093,
+   "separation_decades": 0.9,
+   "n_before": 96,
+   "n_after": 72,
+   "r1_before": 0.15409237873609957,
+   "r1_after": 0.3111642402490048
+  },
+  "verdict": "CERES darkens at the target",
+  "after_2017_2021": {
+   "step_pct": -0.6153941663787077,
+   "ci95_pct": 0.28156756019797374,
+   "per_decade": -0.7239931369161268,
+   "ci95_per_decade": 0.3312559531740868,
+   "separation_decades": 0.85,
+   "n_before": 96,
+   "n_after": 60,
+   "r1_before": 0.15409237873609957,
+   "r1_after": 0.29494324655274096,
+   "verdict": "CERES darkens at the target"
+  },
+  "after_2017_2020": {
+   "step_pct": -0.6329195563180958,
+   "ci95_pct": 0.3148970622073294,
+   "per_decade": -0.7911494453976198,
+   "ci95_per_decade": 0.3936213277591617,
+   "separation_decades": 0.8,
+   "n_before": 96,
+   "n_after": 48,
+   "r1_before": 0.15409237873609957,
+   "r1_after": 0.2922129307599139,
+   "verdict": "CERES darkens at the target"
+  },
+  "yearly_pct": {
+   "2001": 1.1263,
+   "2002": 0.677,
+   "2003": 0.5753,
+   "2004": 0.5063,
+   "2005": 0.162,
+   "2006": 0.0634,
+   "2007": 0.4875,
+   "2008": 0.6899,
+   "2009": 0.2598,
+   "2010": 0.0113,
+   "2011": 0.1967,
+   "2012": 0.3141,
+   "2013": 0.3274,
+   "2014": -0.1069,
+   "2015": 0.043,
+   "2016": -0.2355,
+   "2017": -0.1538,
+   "2018": -0.0255,
+   "2019": -0.6458,
+   "2020": -0.6167,
+   "2021": -0.2728,
+   "2022": -0.2726,
+   "2023": -0.8574,
+   "2024": -1.5388,
+   "2025": -1.2998
+  },
+  "trends_pct_per_decade": {
+   "2003-2025": {
+    "n": 23,
+    "slope_per_decade": -0.7234295345084563,
+    "ci95": 0.36871164057394484,
+    "r1": 0.41104895254239654
+   },
+   "2003-2010": {
+    "n": 8,
+    "slope_per_decade": -0.37771519174974555,
+    "ci95": 1.776381399260799,
+    "r1": 0.23170777832985018
+   },
+   "2011-2019": {
+    "n": 9,
+    "slope_per_decade": -0.9132997010546576,
+    "ci95": 0.5712212137060579,
+    "r1": 0.0
+   },
+   "2011-2025": {
+    "n": 15,
+    "slope_per_decade": -1.0850398986273206,
+    "ci95": 0.49840829300146544,
+    "r1": 0.20854362467965354
+   }
+  },
+  "cloud_threshold": 30.0,
+  "all_sky": {
+   "n_cells": 593,
+   "mean_albedo_before": 0.3528386304067512,
+   "main": {
+    "step_pct": -0.5147174860947493,
+    "ci95_pct": 0.3285704972692592,
+    "per_decade": -0.5719083178830547,
+    "ci95_per_decade": 0.36507833029917686,
+    "separation_decades": 0.9,
+    "n_before": 96,
+    "n_after": 72,
+    "r1_before": 0.11742000930809852,
+    "r1_after": 0.17393767627262924
+   },
+   "verdict": "CERES darkens at the target",
+   "after_2017_2021": {
+    "step_pct": -0.4858930098062591,
+    "ci95_pct": 0.36572720100491846,
+    "per_decade": -0.5716388350661872,
+    "ci95_per_decade": 0.4302672952999041,
+    "separation_decades": 0.85,
+    "n_before": 96,
+    "n_after": 60,
+    "r1_before": 0.11742000930809852,
+    "r1_after": 0.18335168860871265,
+    "verdict": "CERES darkens at the target"
+   },
+   "after_2017_2020": {
+    "step_pct": -0.29596098923090247,
+    "ci95_pct": 0.3438775588730306,
+    "per_decade": -0.36995123653862805,
+    "ci95_per_decade": 0.42984694859128825,
+    "separation_decades": 0.8,
+    "n_before": 96,
+    "n_after": 48,
+    "r1_before": 0.11742000930809852,
+    "r1_after": 0.015266280384188093,
+    "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded"
+   },
+   "yearly_pct": {
+    "2001": -0.014,
+    "2002": 0.2618,
+    "2003": 0.2353,
+    "2004": 0.2463,
+    "2005": 0.2713,
+    "2006": 0.3992,
+    "2007": -0.0469,
+    "2008": 0.5915,
+    "2009": 0.7569,
+    "2010": -0.0334,
+    "2011": 0.0581,
+    "2012": 0.3377,
+    "2013": 0.0005,
+    "2014": -0.0477,
+    "2015": 0.3264,
+    "2016": -0.0673,
+    "2017": 0.1159,
+    "2018": 0.4784,
+    "2019": -0.2454,
+    "2020": -0.7244,
+    "2021": -1.0435,
+    "2022": -0.4567,
+    "2023": -0.7643,
+    "2024": -1.1538,
+    "2025": -1.5742
+   },
+   "trends_pct_per_decade": {
+    "2003-2025": {
+     "n": 23,
+     "slope_per_decade": -0.6741020520253674,
+     "ci95": 0.4599520580415603,
+     "r1": 0.39654978589957884
+    },
+    "2003-2010": {
+     "n": 8,
+     "slope_per_decade": 0.14134229532437223,
+     "ci95": 1.1270284190248219,
+     "r1": 0.0
+    },
+    "2011-2019": {
+     "n": 9,
+     "slope_per_decade": -0.09676093344599436,
+     "ci95": 0.7530779816936263,
+     "r1": 0.0
+    },
+    "2011-2025": {
+     "n": 15,
+     "slope_per_decade": -1.1292937318244365,
+     "ci95": 0.7396005077102221,
+     "r1": 0.2848972329003001
+    }
+   }
+  },
+  "regions": {
+   "sahara_west_of_15E": {
+    "n_cells": 254,
+    "mean_albedo_before": 0.336182760050745,
+    "main": {
+     "step_pct": -0.2978293991711528,
+     "ci95_pct": 0.2816857462166336,
+     "per_decade": -0.3309215546346142,
+     "ci95_per_decade": 0.3129841624629262,
+     "separation_decades": 0.9,
+     "n_before": 96,
+     "n_after": 72,
+     "r1_before": 0.10832527419004226,
+     "r1_after": 0.21448123607601363
+    },
+    "verdict": "CERES darkens at the target",
+    "after_2017_2021": {
+     "step_pct": -0.2708587640625439,
+     "ci95_pct": 0.31125941103527954,
+     "per_decade": -0.3186573694853458,
+     "ci95_per_decade": 0.3661875423944465,
+     "separation_decades": 0.85,
+     "n_before": 96,
+     "n_after": 60,
+     "r1_before": 0.10832527419004226,
+     "r1_after": 0.22611264563326278,
+     "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded"
+    },
+    "after_2017_2020": {
+     "step_pct": -0.3316129066046685,
+     "ci95_pct": 0.3205997128480902,
+     "per_decade": -0.41451613325583564,
+     "ci95_per_decade": 0.40074964106011274,
+     "separation_decades": 0.8,
+     "n_before": 96,
+     "n_after": 48,
+     "r1_before": 0.10832527419004226,
+     "r1_after": 0.15659219648333095,
+     "verdict": "CERES darkens at the target"
+    }
+   },
+   "sahara_15_35E": {
+    "n_cells": 218,
+    "mean_albedo_before": 0.3388067608019747,
+    "main": {
+     "step_pct": -0.5985826601107738,
+     "ci95_pct": 0.2909515813040226,
+     "per_decade": -0.6650918445675263,
+     "ci95_per_decade": 0.3232795347822473,
+     "separation_decades": 0.9,
+     "n_before": 96,
+     "n_after": 72,
+     "r1_before": 0.1758384232073443,
+     "r1_after": 0.19445886986181926
+    },
+    "verdict": "CERES darkens at the target",
+    "after_2017_2021": {
+     "step_pct": -0.5476465431903002,
+     "ci95_pct": 0.2944256626355531,
+     "per_decade": -0.6442900508121179,
+     "ci95_per_decade": 0.3463831325124154,
+     "separation_decades": 0.85,
+     "n_before": 96,
+     "n_after": 60,
+     "r1_before": 0.1758384232073443,
+     "r1_after": 0.13738145026032464,
+     "verdict": "CERES darkens at the target"
+    },
+    "after_2017_2020": {
+     "step_pct": -0.531153171851406,
+     "ci95_pct": 0.31287283370061425,
+     "per_decade": -0.6639414648142574,
+     "ci95_per_decade": 0.3910910421257678,
+     "separation_decades": 0.8,
+     "n_before": 96,
+     "n_after": 48,
+     "r1_before": 0.1758384232073443,
+     "r1_after": 0.10269374560947502,
+     "verdict": "CERES darkens at the target"
+    }
+   },
+   "arabia_iran_35_65E": {
+    "n_cells": 121,
+    "mean_albedo_before": 0.3296407281050201,
+    "main": {
+     "step_pct": -1.2795861656870373,
+     "ci95_pct": 0.7817566804805127,
+     "per_decade": -1.4217624063189302,
+     "ci95_per_decade": 0.8686185338672363,
+     "separation_decades": 0.9,
+     "n_before": 96,
+     "n_after": 72,
+     "r1_before": 0.326438330223179,
+     "r1_after": 0.5462624880234117
+    },
+    "verdict": "CERES darkens at the target; by the size of the unexplained part",
+    "after_2017_2021": {
+     "step_pct": -1.4961329234961804,
+     "ci95_pct": 0.826850537633516,
+     "per_decade": -1.7601563805837417,
+     "ci95_per_decade": 0.9727653383923718,
+     "separation_decades": 0.85,
+     "n_before": 96,
+     "n_after": 60,
+     "r1_before": 0.326438330223179,
+     "r1_after": 0.5321265360298056,
+     "verdict": "CERES darkens at the target; by the size of the unexplained part"
+    },
+    "after_2017_2020": {
+     "step_pct": -1.4874133197201413,
+     "ci95_pct": 1.0300757781990277,
+     "per_decade": -1.8592666496501766,
+     "ci95_per_decade": 1.2875947227487845,
+     "separation_decades": 0.8,
+     "n_before": 96,
+     "n_after": 48,
+     "r1_before": 0.326438330223179,
+     "r1_after": 0.5793850523336206,
+     "verdict": "CERES darkens at the target; by the size of the unexplained part"
+    }
+   }
+  }
+ },
+ "greenland": {
+  "n_cells": 32,
+  "mean_albedo_before": 0.6719487456959801,
+  "main": {
+   "step_pct": 0.3645103861965801,
+   "ci95_pct": 0.6640715702658829,
+   "per_decade": 0.40501154021842234,
+   "ci95_per_decade": 0.7378573002954255,
+   "separation_decades": 0.9,
+   "n_before": 16,
+   "n_after": 12,
+   "r1_before": 0.4895356520575034,
+   "r1_after": 0.12260935396472962
+  },
+  "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded",
+  "after_2017_2021": {
+   "step_pct": 0.30648997848824855,
+   "ci95_pct": 0.6984532878963909,
+   "per_decade": 0.3605764452802924,
+   "ci95_per_decade": 0.8217097504663423,
+   "separation_decades": 0.85,
+   "n_before": 16,
+   "n_after": 10,
+   "r1_before": 0.4895356520575034,
+   "r1_after": 0.10093072788880854,
+   "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded"
+  },
+  "after_2017_2020": {
+   "step_pct": 0.29228166081051654,
+   "ci95_pct": 0.7847043731675418,
+   "per_decade": 0.3653520760131457,
+   "ci95_per_decade": 0.9808804664594273,
+   "separation_decades": 0.8,
+   "n_before": 16,
+   "n_after": 8,
+   "r1_before": 0.4895356520575034,
+   "r1_after": 0.12038963951508551,
+   "verdict": "CERES is stable at the target; a common-mode change of the size of the unexplained remainder is excluded"
+  },
+  "yearly_pct": {
+   "2000": 0.4476,
+   "2001": 1.349,
+   "2002": -0.3242,
+   "2003": -0.4359,
+   "2004": -0.18,
+   "2005": 0.3728,
+   "2006": 0.4157,
+   "2007": 0.2582,
+   "2008": 0.9177,
+   "2009": 0.2003,
+   "2010": 0.1135,
+   "2011": -0.5898,
+   "2012": -0.544,
+   "2013": -0.7398,
+   "2014": 0.0061,
+   "2015": -1.4067,
+   "2016": -0.1193,
+   "2017": -0.4329,
+   "2018": 0.9668,
+   "2019": -0.3997,
+   "2020": 0.846,
+   "2021": 0.3161,
+   "2022": 0.6074,
+   "2023": 1.0286,
+   "2024": 0.1664,
+   "2025": 0.2244
+  },
+  "trends_pct_per_decade": {
+   "2003-2025": {
+    "n": 23,
+    "slope_per_decade": 0.18975456894797427,
+    "ci95": 0.49852260324190667,
+    "r1": 0.17236649671399576
+   },
+   "2003-2010": {
+    "n": 8,
+    "slope_per_decade": 0.8601059773514551,
+    "ci95": 1.5353296719124578,
+    "r1": 0.04055641605948985
+   },
+   "2011-2019": {
+    "n": 9,
+    "slope_per_decade": 0.9635933861395688,
+    "ci95": 1.905974815778794,
+    "r1": 0.0
+   },
+   "2011-2025": {
+    "n": 15,
+    "slope_per_decade": 1.0121791163006446,
+    "ci95": 0.7087526378362383,
+    "r1": 0.0
+   }
+  },
+  "clear_sky": {
+   "n_cells": 32,
+   "mean_albedo_before": 0.654085328746216,
+   "main": {
+    "step_pct": -0.7687688589915844,
+    "ci95_pct": 1.072233520254006,
+    "per_decade": -0.8541876211017605,
+    "ci95_per_decade": 1.1913705780600068,
+    "separation_decades": 0.9,
+    "n_before": 16,
+    "n_after": 12,
+    "r1_before": 0.04893373776448286,
+    "r1_after": 0.0
+   },
+   "verdict": "undetermined",
+   "after_2017_2021": {
+    "step_pct": -0.6624892306556129,
+    "ci95_pct": 1.124217723870623,
+    "per_decade": -0.7793990948889564,
+    "ci95_per_decade": 1.3226090869066154,
+    "separation_decades": 0.85,
+    "n_before": 16,
+    "n_after": 10,
+    "r1_before": 0.04893373776448286,
+    "r1_after": 0.15951738507010027,
+    "verdict": "undetermined"
+   },
+   "after_2017_2020": {
+    "step_pct": -0.8272568752078321,
+    "ci95_pct": 1.4046866032548173,
+    "per_decade": -1.0340710940097901,
+    "ci95_per_decade": 1.7558582540685215,
+    "separation_decades": 0.8,
+    "n_before": 16,
+    "n_after": 8,
+    "r1_before": 0.04893373776448286,
+    "r1_after": 0.2718676706981553,
+    "verdict": "undetermined"
+   },
+   "yearly_pct": {
+    "2000": 1.6669,
+    "2001": 0.8511,
+    "2002": -0.7796,
+    "2003": 0.1183,
+    "2004": -0.2034,
+    "2005": 1.0191,
+    "2006": 1.2337,
+    "2007": 0.9665,
+    "2008": 1.1101,
+    "2009": 0.6215,
+    "2010": 1.028,
+    "2011": -0.4603,
+    "2012": -1.4685,
+    "2013": 0.7448,
+    "2014": 0.3347,
+    "2015": 0.8233,
+    "2016": -1.2451,
+    "2017": 0.6843,
+    "2018": 0.2422,
+    "2019": -1.8285,
+    "2020": -0.9686,
+    "2021": 0.3562,
+    "2022": -0.9406,
+    "2023": 1.0241,
+    "2024": -0.311,
+    "2025": -0.2611
+   },
+   "trends_pct_per_decade": {
+    "2003-2025": {
+     "n": 23,
+     "slope_per_decade": -0.5017349210807875,
+     "ci95": 0.5648203332480467,
+     "r1": 0.0
+    },
+    "2003-2010": {
+     "n": 8,
+     "slope_per_decade": 1.2497924054471101,
+     "ci95": 2.454910025456773,
+     "r1": 0.15499978914129203
+    },
+    "2011-2019": {
+     "n": 9,
+     "slope_per_decade": -0.34023581194659075,
+     "ci95": 3.3717555373903156,
+     "r1": 0.0
+    },
+    "2011-2025": {
+     "n": 15,
+     "slope_per_decade": 0.0455180962827752,
+     "ci95": 1.2183501412703597,
+     "r1": 0.0
+    }
+   }
+  },
+  "note": "secondary; enters no verdict"
+ },
+ "reading": "no reading (at least one target undetermined or without verdict)",
+ "labels": {
+  "plateau": [
+   "after_2017_2021",
+   "after_2017_2020",
+   "nov_to_feb",
+   "clear_sky"
+  ],
+  "deserts": []
+ },
+ "part_B": {
+  "definition": "cell-wise 100*(mean 2017-2022 / mean 2007-2014 - 1) of reflected SW; mode of the cos(lat)-weighted histogram (bin 0.1 %, 5-bin running mean); interval: 1000 bootstrap resamples of 10 x 10 degree blocks",
+  "all_sky_ocean": {
+   "mode_pct": -0.8500000000000503,
+   "mode_ci95": [
+    -1.1500000000000492,
+    -0.44750000000005397
+   ],
+   "mode_per_decade": -0.9444444444445003,
+   "median_pct": -1.0515687243618954,
+   "mean_pct": -1.1793365167384413,
+   "n_cells": 30624
+  },
+  "all_sky_land": {
+   "mode_pct": -0.35000000000005205,
+   "mode_ci95": [
+    -0.7500000000000506,
+    -0.05000000000005311
+   ],
+   "mode_per_decade": -0.3888888888889467,
+   "median_pct": -0.3829542167666067,
+   "mean_pct": -0.47523114056282306,
+   "n_cells": 10024
+  },
+  "all_sky_all_cells": {
+   "mode_pct": -0.5500000000000513,
+   "mode_ci95": [
+    -0.9500000000000499,
+    -0.2500000000000524
+   ],
+   "mode_per_decade": -0.6111111111111681,
+   "median_pct": -0.8385283948085798,
+   "mean_pct": -1.003137128997157,
+   "n_cells": 43200
+  },
+  "clear_sky_ocean": {
+   "mode_pct": 0.4499999999999451,
+   "mode_ci95": [
+    0.4499999999999451,
+    0.5499999999999448
+   ],
+   "mode_per_decade": 0.499999999999939,
+   "median_pct": 0.2878932041230131,
+   "mean_pct": -0.010511985048647155,
+   "n_cells": 30624
+  },
+  "clear_sky_land": {
+   "mode_pct": -0.35000000000005205,
+   "mode_ci95": [
+    -0.35000000000005205,
+    -0.15000000000005276
+   ],
+   "mode_per_decade": -0.3888888888889467,
+   "median_pct": -0.48709270559065265,
+   "mean_pct": -0.6271734429244342,
+   "n_cells": 10024
+  },
+  "clear_sky_all_cells": {
+   "mode_pct": 0.4499999999999451,
+   "mode_ci95": [
+    0.4499999999999451,
+    0.5499999999999448
+   ],
+   "mode_per_decade": 0.499999999999939,
+   "median_pct": 0.11943580461575287,
+   "mean_pct": -0.1992575437296772,
+   "n_cells": 43200
+  }
+ },
+ "verification": {
+  "item1_g42_ocean_albedo_step": {
+   "here": -0.0030256711668296865,
+   "ci95": 0.0008284730714747301,
+   "committed_g42": -0.0030454783166015366,
+   "tolerance": 0.00015,
+   "passed": true
+  },
+  "item2_synthetic": {
+   "trials": 1000,
+   "noise_sd": 0.004,
+   "lag1": 0.3,
+   "coverage_of_imposed_step": 0.912,
+   "null_called_darkens": 0.045,
+   "passed": true
+  },
+  "passed": true
+ }
+}

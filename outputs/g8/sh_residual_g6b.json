@@ -1,0 +1,109 @@
+{
+ "region_lat_centres": [
+  -57.5,
+  -52.5,
+  -47.5,
+  -42.5
+ ],
+ "members": [
+  "era5|cams_aod|era5",
+  "era5|cams_aod|merra2",
+  "era5|cams_s|era5",
+  "era5|cams_s|merra2",
+  "era5|m2_aod|era5",
+  "era5|m2_aod|merra2",
+  "era5|m2_s|era5",
+  "era5|m2_s|merra2",
+  "merra2|cams_aod|era5",
+  "merra2|cams_aod|merra2",
+  "merra2|cams_s|era5",
+  "merra2|cams_s|merra2",
+  "merra2|m2_aod|era5",
+  "merra2|m2_aod|merra2",
+  "merra2|m2_s|era5",
+  "merra2|m2_s|merra2"
+ ],
+ "sam_trend_sigma_per_dec": 0.4604994346606186,
+ "base_5x5": {
+  "residual_mean": 0.5143031782762648,
+  "residual_by_member": {
+   "era5|cams_aod|era5": 0.41313408044578365,
+   "era5|cams_aod|merra2": 0.3977047797872394,
+   "era5|cams_s|era5": 0.4495644815372857,
+   "era5|cams_s|merra2": 0.4294819735275312,
+   "era5|m2_aod|era5": 0.39872649836752855,
+   "era5|m2_aod|merra2": 0.3957737831321412,
+   "era5|m2_s|era5": 0.3862353164031192,
+   "era5|m2_s|merra2": 0.3912076444740452,
+   "merra2|cams_aod|era5": 0.614359881773128,
+   "merra2|cams_aod|merra2": 0.6294508872218562,
+   "merra2|cams_s|era5": 0.6361810237421269,
+   "merra2|cams_s|merra2": 0.6471917246874737,
+   "merra2|m2_aod|era5": 0.5960484390555623,
+   "merra2|m2_aod|merra2": 0.6349047352743897,
+   "merra2|m2_s|era5": 0.5836324495607316,
+   "merra2|m2_s|merra2": 0.6252531534302936
+  },
+  "sam_contribution_mean": 0.0,
+  "n_boxes": 288
+ },
+ "T1_9x9": {
+  "residual_mean": 0.4590758281455411,
+  "residual_by_member": {
+   "era5|cams_aod|era5": 0.3845872768525877,
+   "era5|cams_aod|merra2": 0.3729792850536221,
+   "era5|cams_s|era5": 0.4107316615483547,
+   "era5|cams_s|merra2": 0.40059141503786555,
+   "era5|m2_aod|era5": 0.3678983907723898,
+   "era5|m2_aod|merra2": 0.3626831051639965,
+   "era5|m2_s|era5": 0.33516674675869607,
+   "era5|m2_s|merra2": 0.34377275971585103,
+   "merra2|cams_aod|era5": 0.5468899412018856,
+   "merra2|cams_aod|merra2": 0.5581830756634605,
+   "merra2|cams_s|era5": 0.5658332620827602,
+   "merra2|cams_s|merra2": 0.5717508842984215,
+   "merra2|m2_aod|era5": 0.5368488034052005,
+   "merra2|m2_aod|merra2": 0.5639951682272838,
+   "merra2|m2_s|era5": 0.49414736383896213,
+   "merra2|m2_s|merra2": 0.5291541107073198
+  },
+  "sam_contribution_mean": 0.0,
+  "n_boxes": 288,
+  "reduction_fraction_mean": 0.10422066481520442,
+  "reduction_p10_p90": [
+   0.0287186810414308,
+   0.08246296305541082
+  ],
+  "verdict": "does not explain"
+ },
+ "T2_5x5_SAM": {
+  "residual_mean": 0.5066626508648033,
+  "residual_by_member": {
+   "era5|cams_aod|era5": 0.4030842150130546,
+   "era5|cams_aod|merra2": 0.39270335166618964,
+   "era5|cams_s|era5": 0.43822857621269923,
+   "era5|cams_s|merra2": 0.4232342139965043,
+   "era5|m2_aod|era5": 0.39029974495076375,
+   "era5|m2_aod|merra2": 0.3923546777581011,
+   "era5|m2_s|era5": 0.38151288773840564,
+   "era5|m2_s|merra2": 0.3867524745541929,
+   "merra2|cams_aod|era5": 0.6006215075444725,
+   "merra2|cams_aod|merra2": 0.6240666274745245,
+   "merra2|cams_s|era5": 0.6235763528702014,
+   "merra2|cams_s|merra2": 0.639631962850998,
+   "merra2|m2_aod|era5": 0.5844767242173854,
+   "merra2|m2_aod|merra2": 0.6295181378806712,
+   "merra2|m2_s|era5": 0.5769827181816014,
+   "merra2|m2_s|merra2": 0.6195582409270882
+  },
+  "sam_contribution_mean": 0.017440447027854813,
+  "n_boxes": 288,
+  "reduction_fraction_mean": 0.015053896117081664,
+  "reduction_p10_p90": [
+   0.004588799292282925,
+   0.012088192855051194
+  ],
+  "verdict": "does not explain"
+ },
+ "observed_regional_trend": 0.29751421637752634
+}

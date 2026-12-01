@@ -1,0 +1,33 @@
+{
+ "utc": "2026-11-12T20:28:51Z",
+ "command": "scripts/g38_ice_pattern_controls.py verify --workers 6",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "a2b0857c0d22f165f0791d4fadb02626d60e2e31",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g32/step.json",
+   "outputs/g34/ice_and_evenness.json",
+   "outputs/g5/ccf5.nc",
+   "outputs/g5/target5.nc"
+  ]
+ },
+ "stage": "verify",
+ "items": [
+  1,
+  2,
+  3
+ ],
+ "passed": {
+  "item1": true,
+  "item2": true,
+  "item3": true
+ }
+}

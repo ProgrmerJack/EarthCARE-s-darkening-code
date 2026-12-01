@@ -1,0 +1,22 @@
+{
+ "utc": "2026-11-27T16:09:21Z",
+ "command": "scripts/g101_lw_leak.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "84fbee2c999b47f7822bdccaa3c902d7e1cf9e68",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "SYN1deg-MHour Ed4B obs LW/SW",
+   "AIRS3STM v7 OLR_A/D",
+   "EBAF Ed4.2.1",
+   "ERA5 LSM"
+  ]
+ }
+}

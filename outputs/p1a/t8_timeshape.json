@@ -1,0 +1,83 @@
+{
+ "low_global": {
+  "break_index": 88,
+  "supF": 178.44718319457417,
+  "step_size": -0.2521885969386494,
+  "trend_with_step_per_dec": 0.42214562379670095,
+  "rss_linear": 2.5475943279349087,
+  "rss_best_step_only": 1.8783066681950433,
+  "break_date": "2010-05"
+ },
+ "low_NH": {
+  "break_index": 89,
+  "supF": 95.5363117915136,
+  "step_size": -0.20950526841584383,
+  "trend_with_step_per_dec": 0.35298009218480264,
+  "rss_linear": 2.6156224088634756,
+  "rss_best_step_only": 2.344554922670366,
+  "break_date": "2010-06"
+ },
+ "low_SH": {
+  "break_index": 87,
+  "supF": 90.77535548792348,
+  "step_size": -0.29567017421766995,
+  "trend_with_step_per_dec": 0.49182864684018757,
+  "rss_linear": 5.47202443065562,
+  "rss_best_step_only": 4.282419178093541,
+  "break_date": "2010-04"
+ },
+ "mid_global": {
+  "break_index": 157,
+  "supF": 254.94035765783428,
+  "step_size": 0.14126791227137192,
+  "trend_with_step_per_dec": -0.014333449310252863,
+  "rss_linear": 0.674576818995329,
+  "rss_best_step_only": 0.3317344094326032,
+  "break_date": "2016-02"
+ },
+ "mid_NH": {
+  "break_index": 81,
+  "supF": 128.89910517077706,
+  "step_size": -0.13367222803447074,
+  "trend_with_step_per_dec": 0.16395887013616228,
+  "rss_linear": 0.9122831977310976,
+  "rss_best_step_only": 0.6431483656089774,
+  "break_date": "2009-10"
+ },
+ "mid_SH": {
+  "break_index": 157,
+  "supF": 180.7685551864842,
+  "step_size": 0.15797081111379524,
+  "trend_with_step_per_dec": -0.019513186085599238,
+  "rss_linear": 1.0109953306819137,
+  "rss_best_step_only": 0.5855016781968979,
+  "break_date": "2016-02"
+ },
+ "high_global": {
+  "break_index": 153,
+  "supF": 243.7821141822443,
+  "step_size": 0.17042835180870186,
+  "trend_with_step_per_dec": -0.043205035284397765,
+  "rss_linear": 0.9789113861229586,
+  "rss_best_step_only": 0.530910350114217,
+  "break_date": "2015-10"
+ },
+ "high_NH": {
+  "break_index": 88,
+  "supF": 164.18138609754195,
+  "step_size": -0.17851555288014556,
+  "trend_with_step_per_dec": 0.195446864887057,
+  "rss_linear": 1.3400352377067342,
+  "rss_best_step_only": 0.8704270059191356,
+  "break_date": "2010-05"
+ },
+ "high_SH": {
+  "break_index": 153,
+  "supF": 176.73129424437255,
+  "step_size": 0.16426335411842213,
+  "trend_with_step_per_dec": -0.03669646096278268,
+  "rss_linear": 1.0801672143661036,
+  "rss_best_step_only": 0.654381106986166,
+  "break_date": "2015-10"
+ }
+}

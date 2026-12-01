@@ -1,0 +1,33 @@
+{
+ "utc": "2026-11-12T05:30:30Z",
+ "command": "scripts/g27_outside_checks.py verify 3",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "4756ee5d49463650a54efad395be4c75b6daccc0",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g16/misr_pattern.json",
+   "data/extract/misr_mal",
+   "data/raw/ceres_ebaf_ed4.2.1",
+   "data/raw/kramer_kernel_decomp",
+   "outputs/g21/structural.json",
+   "outputs/g20/cmip6_bands.json",
+   "data/extract/ssf1deg_terra",
+   "data/extract/ssf1deg_aqua"
+  ]
+ },
+ "stage": "verify",
+ "items": [
+  3
+ ],
+ "passed": {
+  "item3": true
+ }
+}

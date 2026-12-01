@@ -1,0 +1,21 @@
+{
+ "utc": "2026-11-10T05:13:56Z",
+ "command": "scripts/g19_clearsky_split.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "d71a2987c98a4cfd97a73ad32391f7a6d455f5ba",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/extract/fbct42_ta_4a",
+   "data/extract/fbct42_n20_1b",
+   "data/raw/ceres_ebaf_ed4.2.1"
+  ]
+ }
+}

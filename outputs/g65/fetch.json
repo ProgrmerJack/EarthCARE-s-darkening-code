@@ -1,0 +1,432 @@
+{
+ "EC-Earth3_r7i1p1f1": {
+  "model": "EC-Earth3",
+  "member": "r7i1p1f1",
+  "vars": {},
+  "status": "failed",
+  "error": "RuntimeError: all replicas failed: esgf-data.csc.fi: RuntimeError: download failed (URLError: <urlopen error [Errno -2] Name or service not known>)"
+ },
+ "EC-Earth3_r9i1p1f1": {
+  "model": "EC-Earth3",
+  "member": "r9i1p1f1",
+  "vars": {},
+  "status": "failed",
+  "error": "RuntimeError: all replicas failed: esgf-data.csc.fi: RuntimeError: download failed (URLError: <urlopen error [Errno -2] Name or service not known>)"
+ },
+ "EC-Earth3-AerChem_r1i1p1f1": {
+  "model": "EC-Earth3-AerChem",
+  "member": "r1i1p1f1",
+  "vars": {
+   "rsut": {
+    "dataset": "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-AerChem.amip.r1i1p1f1.Amon.rsut.gr.v20200910",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 154.37192132121527,
+    "v2_regrid_S_all": 154.37440991481031
+   },
+   "rsutcs": {
+    "dataset": "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-AerChem.amip.r1i1p1f1.Amon.rsutcs.gr.v20200910",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 51.67800320210539,
+    "v2_regrid_S_all": 51.647152543799464
+   },
+   "rsdt": {
+    "dataset": "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-AerChem.amip.r1i1p1f1.Amon.rsdt.gr.v20200910",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 486.47206095230064,
+    "v2_regrid_S_all": 486.67416484595157
+   }
+  },
+  "status": "ok",
+  "months": 96
+ },
+ "EC-Earth3-AerChem_r1i1p1f4": {
+  "model": "EC-Earth3-AerChem",
+  "member": "r1i1p1f4",
+  "vars": {
+   "rsut": {
+    "dataset": "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-AerChem.amip.r1i1p1f4.Amon.rsut.gr.v20230814",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 156.84374806409713,
+    "v2_regrid_S_all": 156.77514053279475
+   },
+   "rsutcs": {
+    "dataset": "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-AerChem.amip.r1i1p1f4.Amon.rsutcs.gr.v20230814",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 51.749079854753866,
+    "v2_regrid_S_all": 51.716438948924235
+   },
+   "rsdt": {
+    "dataset": "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-AerChem.amip.r1i1p1f4.Amon.rsdt.gr.v20230814",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 486.47206095230064,
+    "v2_regrid_S_all": 486.67416484595157
+   }
+  },
+  "status": "ok",
+  "months": 96
+ },
+ "EC-Earth3-AerChem_r1i1p4f1": {
+  "model": "EC-Earth3-AerChem",
+  "member": "r1i1p4f1",
+  "vars": {
+   "rsut": {
+    "dataset": "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-AerChem.amip.r1i1p4f1.Amon.rsut.gr.v20230503",
+    "stop": "2020-12-16",
+    "v2_native_S_all": 161.90945367437558,
+    "v2_regrid_S_all": 161.57914023778153
+   },
+   "rsutcs": {
+    "dataset": "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-AerChem.amip.r1i1p4f1.Amon.rsutcs.gr.v20230503",
+    "stop": "2020-12-16",
+    "v2_native_S_all": 51.966813048752186,
+    "v2_regrid_S_all": 51.92978757552302
+   },
+   "rsdt": {
+    "dataset": "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-AerChem.amip.r1i1p4f1.Amon.rsdt.gr.v20230503",
+    "stop": "2020-12-16",
+    "v2_native_S_all": 486.47205761786137,
+    "v2_regrid_S_all": 486.67416101664475
+   }
+  },
+  "status": "ok",
+  "months": 108
+ },
+ "EC-Earth3-AerChem_r1i1p4f4": {
+  "model": "EC-Earth3-AerChem",
+  "member": "r1i1p4f4",
+  "vars": {
+   "rsut": {
+    "dataset": "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-AerChem.amip.r1i1p4f4.Amon.rsut.gr.v20230710",
+    "stop": "2019-12-16",
+    "v2_native_S_all": 161.2209759324739,
+    "v2_regrid_S_all": 160.85536524574752
+   },
+   "rsutcs": {
+    "dataset": "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-AerChem.amip.r1i1p4f4.Amon.rsutcs.gr.v20230710",
+    "stop": "2019-12-16",
+    "v2_native_S_all": 51.80633211139716,
+    "v2_regrid_S_all": 51.767934545518955
+   },
+   "rsdt": {
+    "dataset": "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-AerChem.amip.r1i1p4f4.Amon.rsdt.gr.v20230710",
+    "stop": "2019-12-16",
+    "v2_native_S_all": 486.4720576178612,
+    "v2_regrid_S_all": 486.67416101664475
+   }
+  },
+  "status": "ok",
+  "months": 108
+ },
+ "EC-Earth3-ESM-1_r1i1p1f1": {
+  "model": "EC-Earth3-ESM-1",
+  "member": "r1i1p1f1",
+  "vars": {
+   "rsut": {
+    "dataset": "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-ESM-1.amip.r1i1p1f1.Amon.rsut.gr.v20240925",
+    "stop": "2022-12-16",
+    "v2_native_S_all": 157.653365030041,
+    "v2_regrid_S_all": 157.62322415600528
+   },
+   "rsutcs": {
+    "dataset": "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-ESM-1.amip.r1i1p1f1.Amon.rsutcs.gr.v20240925",
+    "stop": "2022-12-16",
+    "v2_native_S_all": 52.19113314227024,
+    "v2_regrid_S_all": 52.16103508255527
+   },
+   "rsdt": {
+    "dataset": "CMIP6.CMIP.EC-Earth-Consortium.EC-Earth3-ESM-1.amip.r1i1p1f1.Amon.rsdt.gr.v20240925",
+    "stop": "2022-12-16",
+    "v2_native_S_all": 486.47205761786137,
+    "v2_regrid_S_all": 486.67416101664475
+   }
+  },
+  "status": "ok",
+  "months": 108
+ },
+ "NorCPM1_r10i1p1f1": {
+  "model": "NorCPM1",
+  "member": "r10i1p1f1",
+  "vars": {
+   "rsut": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r10i1p1f1.Amon.rsut.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 166.55905487614163,
+    "v2_regrid_S_all": 165.8886639425441
+   },
+   "rsutcs": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r10i1p1f1.Amon.rsutcs.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 49.04998605506263,
+    "v2_regrid_S_all": 48.96844566359695
+   },
+   "rsdt": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r10i1p1f1.Amon.rsdt.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 487.55793129533834,
+    "v2_regrid_S_all": 487.7875540273747
+   }
+  },
+  "status": "ok",
+  "months": 96
+ },
+ "NorCPM1_r1i1p1f1": {
+  "model": "NorCPM1",
+  "member": "r1i1p1f1",
+  "vars": {
+   "rsut": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r1i1p1f1.Amon.rsut.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 175.40836322673985,
+    "v2_regrid_S_all": 175.00547908886344
+   },
+   "rsutcs": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r1i1p1f1.Amon.rsutcs.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 49.038165236493334,
+    "v2_regrid_S_all": 48.96819233327946
+   },
+   "rsdt": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r1i1p1f1.Amon.rsdt.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 487.55793113269004,
+    "v2_regrid_S_all": 487.7875538491294
+   }
+  },
+  "status": "ok",
+  "months": 96
+ },
+ "NorCPM1_r2i1p1f1": {
+  "model": "NorCPM1",
+  "member": "r2i1p1f1",
+  "vars": {
+   "rsut": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r2i1p1f1.Amon.rsut.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 172.2467006051999,
+    "v2_regrid_S_all": 171.8324766218729
+   },
+   "rsutcs": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r2i1p1f1.Amon.rsutcs.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 48.86788746477737,
+    "v2_regrid_S_all": 48.79470515359931
+   },
+   "rsdt": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r2i1p1f1.Amon.rsdt.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 487.5579310422605,
+    "v2_regrid_S_all": 487.7875537290901
+   }
+  },
+  "status": "ok",
+  "months": 96
+ },
+ "NorCPM1_r3i1p1f1": {
+  "model": "NorCPM1",
+  "member": "r3i1p1f1",
+  "vars": {
+   "rsut": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r3i1p1f1.Amon.rsut.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 164.55514327229398,
+    "v2_regrid_S_all": 163.89096667591141
+   },
+   "rsutcs": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r3i1p1f1.Amon.rsutcs.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 49.04211220578707,
+    "v2_regrid_S_all": 48.95817907921925
+   },
+   "rsdt": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r3i1p1f1.Amon.rsdt.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 487.5579310103855,
+    "v2_regrid_S_all": 487.7875536568498
+   }
+  },
+  "status": "ok",
+  "months": 96
+ },
+ "NorCPM1_r4i1p1f1": {
+  "model": "NorCPM1",
+  "member": "r4i1p1f1",
+  "vars": {
+   "rsut": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r4i1p1f1.Amon.rsut.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 168.65835446856377,
+    "v2_regrid_S_all": 168.0948366515415
+   },
+   "rsutcs": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r4i1p1f1.Amon.rsutcs.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 49.147834074124205,
+    "v2_regrid_S_all": 49.08199910509227
+   },
+   "rsdt": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r4i1p1f1.Amon.rsdt.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 487.5579313978069,
+    "v2_regrid_S_all": 487.78755415072885
+   }
+  },
+  "status": "ok",
+  "months": 96
+ },
+ "NorCPM1_r5i1p1f1": {
+  "model": "NorCPM1",
+  "member": "r5i1p1f1",
+  "vars": {
+   "rsut": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r5i1p1f1.Amon.rsut.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 170.25497334627175,
+    "v2_regrid_S_all": 169.87153210991337
+   },
+   "rsutcs": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r5i1p1f1.Amon.rsutcs.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 48.894961639148995,
+    "v2_regrid_S_all": 48.82054322090405
+   },
+   "rsdt": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r5i1p1f1.Amon.rsdt.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 487.55793171947244,
+    "v2_regrid_S_all": 487.7875544139233
+   }
+  },
+  "status": "ok",
+  "months": 96
+ },
+ "NorCPM1_r6i1p1f1": {
+  "model": "NorCPM1",
+  "member": "r6i1p1f1",
+  "vars": {
+   "rsut": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r6i1p1f1.Amon.rsut.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 170.84383865292799,
+    "v2_regrid_S_all": 170.48922275593168
+   },
+   "rsutcs": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r6i1p1f1.Amon.rsutcs.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 48.933904216911635,
+    "v2_regrid_S_all": 48.864152117135184
+   },
+   "rsdt": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r6i1p1f1.Amon.rsdt.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 487.5579312863475,
+    "v2_regrid_S_all": 487.7875539787317
+   }
+  },
+  "status": "ok",
+  "months": 96
+ },
+ "NorCPM1_r7i1p1f1": {
+  "model": "NorCPM1",
+  "member": "r7i1p1f1",
+  "vars": {
+   "rsut": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r7i1p1f1.Amon.rsut.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 169.0332088386011,
+    "v2_regrid_S_all": 168.4795655853541
+   },
+   "rsutcs": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r7i1p1f1.Amon.rsutcs.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 48.80580679861982,
+    "v2_regrid_S_all": 48.72785637727266
+   },
+   "rsdt": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r7i1p1f1.Amon.rsdt.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 487.557930650945,
+    "v2_regrid_S_all": 487.78755339703423
+   }
+  },
+  "status": "ok",
+  "months": 96
+ },
+ "NorCPM1_r8i1p1f1": {
+  "model": "NorCPM1",
+  "member": "r8i1p1f1",
+  "vars": {
+   "rsut": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r8i1p1f1.Amon.rsut.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 171.0633409163639,
+    "v2_regrid_S_all": 170.61848313207128
+   },
+   "rsutcs": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r8i1p1f1.Amon.rsutcs.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 48.89216794935996,
+    "v2_regrid_S_all": 48.82361217744912
+   },
+   "rsdt": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r8i1p1f1.Amon.rsdt.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 487.5579306107561,
+    "v2_regrid_S_all": 487.78755321038
+   }
+  },
+  "status": "ok",
+  "months": 96
+ },
+ "NorCPM1_r9i1p1f1": {
+  "model": "NorCPM1",
+  "member": "r9i1p1f1",
+  "vars": {
+   "rsut": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r9i1p1f1.Amon.rsut.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 165.72964930279926,
+    "v2_regrid_S_all": 165.19648583939718
+   },
+   "rsutcs": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r9i1p1f1.Amon.rsutcs.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 48.78421255241852,
+    "v2_regrid_S_all": 48.691234511270046
+   },
+   "rsdt": {
+    "dataset": "CMIP6.CMIP.NCC.NorCPM1.amip.r9i1p1f1.Amon.rsdt.gn.v20191031",
+    "stop": "2018-12-16",
+    "v2_native_S_all": 487.55793083467466,
+    "v2_regrid_S_all": 487.78755347999805
+   }
+  },
+  "status": "ok",
+  "months": 96
+ },
+ "NorESM2-LM_r1i1p4f1": {
+  "model": "NorESM2-LM",
+  "member": "r1i1p4f1",
+  "vars": {
+   "rsut": {
+    "dataset": "CMIP6.CMIP.NCC.NorESM2-LM.amip.r1i1p4f1.Amon.rsut.gn.v20230616",
+    "stop": "2020-12-16",
+    "v2_native_S_all": 190.74142240496047,
+    "v2_regrid_S_all": 190.81223690331177
+   },
+   "rsutcs": {
+    "dataset": "CMIP6.CMIP.NCC.NorESM2-LM.amip.r1i1p4f1.Amon.rsutcs.gn.v20230616",
+    "stop": "2020-12-16",
+    "v2_native_S_all": 55.22687653216525,
+    "v2_regrid_S_all": 55.24066845416018
+   },
+   "rsdt": {
+    "dataset": "CMIP6.CMIP.NCC.NorESM2-LM.amip.r1i1p4f1.Amon.rsdt.gn.v20230616",
+    "stop": "2020-12-16",
+    "v2_native_S_all": 487.52612004816865,
+    "v2_regrid_S_all": 487.75578759686886
+   }
+  },
+  "status": "ok",
+  "months": 108
+ }
+}

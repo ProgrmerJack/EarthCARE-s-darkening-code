@@ -1,0 +1,50 @@
+{
+ "utc": "2026-10-31T05:52:46Z",
+ "command": "scripts/g5_ccf_ensemble.py prep",
+ "python": "3.13.17",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "171128b62d6af578549dbdff4c1054dd2fd54d29",
+ "git_dirty": false,
+ "inputs": {
+  "inputs": [
+   "data/extract/fbct_ta_4a",
+   "data/extract/fbct_n20_1b",
+   "data/raw/era5_monthly",
+   "data/extract/m2tmnxslv",
+   "data/extract/m2imnpasm",
+   "data/extract/m2tmnxaer",
+   "data/extract/m2_so4_910",
+   "data/extract/jra3q_mon",
+   "data/extract/airs3stm",
+   "data/extract/climcaps_aqua",
+   "data/raw/cams_eac4"
+  ],
+  "months_with_data": {
+   "SST_era5": 259,
+   "RH700_era5": 259,
+   "omega700_era5": 259,
+   "WS_era5": 259,
+   "SSTadv_era5": 259,
+   "EIS_era5": 259,
+   "SST_merra2": 259,
+   "RH700_merra2": 259,
+   "omega700_merra2": 259,
+   "WS_merra2": 259,
+   "SSTadv_merra2": 259,
+   "EIS_merra2": 259,
+   "EIS_jra3q": 259,
+   "EIS_airs": 259,
+   "EIS_climcaps": 259,
+   "aer_cams_aod": 259,
+   "aer_cams_s": 259,
+   "aer_m2_aod": 259,
+   "aer_m2_s": 259
+  }
+ }
+}

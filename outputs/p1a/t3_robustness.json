@@ -1,0 +1,33 @@
+{
+ "label": "post-hoc robustness of pre-registered T3",
+ "within_cell_dR_dre_median_W_m2_per_um": -0.49280421866147744,
+ "within_cell_frac_negative": 0.828098995026683,
+ "predicted_from_re_pooled_bin_median": {
+  "slope": 0.021161358050654812,
+  "ci95": 0.0053183813670634955
+ },
+ "predicted_from_re_cellwise": {
+  "slope": 0.02150472571507054,
+  "ci95": 0.005462098677278934
+ },
+ "re_trend_ta_common": {
+  "slope_um_per_dec": 0.20544370472007853,
+  "ci95": 0.2725926907827587,
+  "mean_um": 13.940141636888987
+ },
+ "re_trend_n20_common": {
+  "slope_um_per_dec": 0.4687334612396947,
+  "ci95": 0.37444866903060586,
+  "mean_um": 13.862380580207782
+ },
+ "re_trend_n20_full": {
+  "slope_um_per_dec": 0.27714353220063315,
+  "ci95": 0.1947082171325687,
+  "mean_um": 13.897808664937772
+ },
+ "re_trend_ta_full": {
+  "slope_um_per_dec": 0.10305988871135331,
+  "ci95": 0.03849108806802455,
+  "mean_um": 13.804583723737814
+ }
+}

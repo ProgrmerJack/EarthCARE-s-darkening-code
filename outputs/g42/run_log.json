@@ -1,0 +1,27 @@
+{
+ "utc": "2026-11-13T11:17:10Z",
+ "command": "scripts/g42_lidar_closure_global.py run",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "d490024ce935a41a730ab5066f512609ec504868",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/extract/calipso_occ3_n",
+   "data/extract/calipso_occ3_d",
+   "data/raw/ceres_ebaf_ed4.2.1",
+   "data/extract/myd08_m3",
+   "data/extract/mod08_m3",
+   "data/extract/cldprop_snpp",
+   "data/extract/fbct42_ta_4a"
+  ]
+ },
+ "stage": "run",
+ "wall_seconds": 52.080318212509155
+}

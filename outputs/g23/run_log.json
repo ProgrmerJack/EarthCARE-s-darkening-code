@@ -1,0 +1,31 @@
+{
+ "utc": "2026-11-10T19:13:16Z",
+ "command": "scripts/g23_perfect_model.py summary",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "ee3e38172db54e74f6052d5412f0a23adc133883",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/extract/cmip6_ccf2d",
+   "outputs/g20/cmip6_bands.json",
+   "outputs/g5/ccf5.nc",
+   "outputs/g13/allcloud_boxes.nc",
+   "outputs/g17/part_g.json",
+   "outputs/g21/structural.json",
+   "data/extract/fbct42_ta_4a",
+   "data/extract/fbct42_n20_1b",
+   "data/raw/era5_invariant/era5_lsm.nc",
+   "data/raw/zelinka_ecs/cmip56_forcing_feedback_ecs.json"
+  ]
+ },
+ "stage": "summary",
+ "workers": 12,
+ "N_models": 20
+}

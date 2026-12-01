@@ -1,0 +1,23 @@
+{
+ "utc": "2026-11-24T03:43:26Z",
+ "command": "scripts/g73_calibration_ceiling.py",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "746630d6e84755353f71bdd67e13d6c9a2aa4995",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "data/extract/fbct42_ta_4a",
+   "data/extract/fbct42_n20_1b",
+   "outputs/g13/allcloud_boxes.nc",
+   "outputs/g60/result.json"
+  ]
+ },
+ "inflation": 1.5
+}

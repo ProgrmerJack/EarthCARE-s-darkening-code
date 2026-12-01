@@ -1,0 +1,20 @@
+{
+ "utc": "2026-10-29T18:04:03Z",
+ "command": "scripts/p1e_ssf_test.py ssf_n20",
+ "python": "3.13.17",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "8fdf6ff831564b4a75c538dd62e055c0b97bc674",
+ "git_dirty": true,
+ "inputs": {
+  "ssf": "data/extract/ssf_n20",
+  "n_files": 2204
+ },
+ "seed": 20261029,
+ "n_boot": 1000
+}

@@ -1,0 +1,4795 @@
+{
+ "verification": {
+  "item1_G12_counts": {
+   "night": {
+    "months_compared": 131,
+    "cells_per_month": 8784,
+    "max_abs_difference": 0.0,
+    "months_not_in_G12_extract": []
+   },
+   "day": {
+    "months_compared": 131,
+    "cells_per_month": 8784,
+    "max_abs_difference": 0.0,
+    "months_not_in_G12_extract": []
+   },
+   "passed": true
+  },
+  "item2_partition_identities": {
+   "night": {
+    "files": 131,
+    "max_abs_partition_residual_all_bins_all_cells": 0,
+    "max_free_plus_cloud_at_lowest_bin_all_cells_info": 177,
+    "ocean_cells_with_TA0_plus_SS0_not_N": 0,
+    "land_cells_with_TA0_plus_SS0_not_N_info": 9,
+    "wrong_reducer_version": []
+   },
+   "day": {
+    "files": 131,
+    "max_abs_partition_residual_all_bins_all_cells": 0,
+    "max_free_plus_cloud_at_lowest_bin_all_cells_info": 15,
+    "ocean_cells_with_TA0_plus_SS0_not_N": 0,
+    "land_cells_with_TA0_plus_SS0_not_N_info": 2,
+    "wrong_reducer_version": []
+   },
+   "passed": true
+  },
+  "item3_independent_rereduction": {
+   "night": {
+    "granule": "n2013-01",
+    "cells_checked": 250,
+    "values_checked": 24000,
+    "mismatches": 0,
+    "first_mismatches": []
+   },
+   "day": {
+    "granule": "d2015-07",
+    "cells_checked": 250,
+    "values_checked": 24000,
+    "mismatches": 0,
+    "first_mismatches": []
+   },
+   "passed": true
+  },
+  "item4_manifest": {
+   "night": {
+    "files_in_window": 131,
+    "manifest_entries_for_files": 131,
+    "entries_with_url_bytes_sha256": 131,
+    "months_missing": [
+     "2016-02"
+    ]
+   },
+   "day": {
+    "files_in_window": 131,
+    "manifest_entries_for_files": 131,
+    "entries_with_url_bytes_sha256": 131,
+    "months_missing": [
+     "2016-02"
+    ]
+   },
+   "passed": true
+  },
+  "item5_masks": {
+   "probes_land_fraction": {
+    "Southern Ocean (-50, 200)": 0.0,
+    "Pacific (0, 200)": 0.0,
+    "Africa (0, 20)": 0.9945343732833862,
+    "Australia (-26, 135)": 0.998189389705658
+   },
+   "lidar_ocean_cells_per_band": {
+    "ocean_40-60S": 1540,
+    "ocean_40-60N": 617,
+    "ocean_20S-20N": 2136
+   },
+   "south_cells_without_sector_90W-0": 1177,
+   "ceres_1deg_cells_south": 7010,
+   "ceres_months_finite": 132,
+   "passed": true
+  },
+  "item6_step_statistic": {
+   "step_of_seasonal_plus_step_minus_step_of_seasonal": -1.0,
+   "coverage_400_seeds_AR1_0.5_null": 0.9025,
+   "passed": true
+  },
+  "passed": true
+ },
+ "granule_fields": {
+  "Altitude_Midpoint": {
+   "dims": [
+    "altitude"
+   ],
+   "shape": [
+    344
+   ],
+   "units": "km",
+   "fill": -9999.0,
+   "comment": "Altitude (AMSL) at the grid cell midpoint."
+  },
+  "Cloud_Accepted_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of cloud samples passed the quality control filters in the latitude/longitude/latitude grid cell."
+  },
+  "Cloud_Free_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of cloud free samples in the latitude/longitude/altitude grid cell. It includes clear sky or aerosol features."
+  },
+  "Cloud_Rejected_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of cloud samples failed to pass the quality control filters in the latitude/longitude/latitude grid cell."
+  },
+  "Cloud_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of cloud samples in the latitude/longitude/altitude grid cell."
+  },
+  "DEM_Surface_Elevation_Maximum": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "km",
+   "fill": -9999.0,
+   "comment": "Maximum surface elevation (AMSL) of all columns reported in the latitude/longitude grid cell; obtained from the CloudSat science team digitial elevation model (DEM)."
+  },
+  "DEM_Surface_Elevation_Median": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "km",
+   "fill": -9999.0,
+   "comment": "Median surface elevation (AMSL) of all columns reported in the latitude/longitude grid cell; obtained from the CloudSat science team digitial elevation model (DEM)."
+  },
+  "DEM_Surface_Elevation_Minimum": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "km",
+   "fill": -9999.0,
+   "comment": "Minimum surface elevation (AMSL) of all columns reported in the latitude/longitude grid cell; obtained from the CloudSat science team digitial elevation model (DEM)."
+  },
+  "Days_Of_Month_Observed": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "NoUnits",
+   "fill": 0,
+   "comment": "The days of month observed flags are bit-mapped 32-bit unsigned ints indicating which calendar days of the month CALIPSO made observations within a latitude/longitude grid cell. Bits are set to true w"
+  },
+  "Ice_Cloud_Opaque_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of opaque ice cloud samples in the latitude/longitude/altitude grid cell."
+  },
+  "Ice_Cloud_Optical_Depth_Histogram": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude",
+    "optical_depth_scale"
+   ],
+   "shape": [
+    85,
+    144,
+    344,
+    7
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Histogram of ice clouds samples binned by the layer optical depth (OD) in the latitude/longitude/latitude grid cell. It describes numbers of ice clouds at a specific OD range at a specific spatial gri"
+  },
+  "Ice_Cloud_Transparent_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of transparent ice cloud samples in the latitude/longitude/altitude grid cell."
+  },
+  "Land_Surface_Samples": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of 5 km horizontal resolution columns having surface type classified as land at the lidar footprint within the latitude/longitude grid cell; obtained by the International Geosphere/Biosphere Pr"
+  },
+  "Latitude_Midpoint": {
+   "dims": [
+    "latitude"
+   ],
+   "shape": [
+    85
+   ],
+   "units": "degrees_north",
+   "fill": -9999.0,
+   "comment": "Latitude at the grid cell midpoint."
+  },
+  "Lidar_Surface_Subsurface_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of lidar-detected surface or subsurface samples in the latitude/longitude/altitude grid cell. If a lidar surface is detected the subsurface goes down to the lower vertical range which is around"
+  },
+  "Longitude_Midpoint": {
+   "dims": [
+    "longitude"
+   ],
+   "shape": [
+    144
+   ],
+   "units": "degrees_east",
+   "fill": -9999.0,
+   "comment": "Longitude at the grid cell midpoint."
+  },
+  "Number_Of_333m_Profiles_Evaluated": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "NoUnits",
+   "fill": 0,
+   "comment": "Number of 333 m horizontal resolution columns evaluated."
+  },
+  "Number_Of_333m_Profiles_Excluded": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "NoUnits",
+   "fill": 0,
+   "comment": "Number of 333 m horizontal resolution columns excluded."
+  },
+  "Pressure_Mean": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "hPa",
+   "fill": -9999.0,
+   "comment": "Mean of all pressures reported within the latitude/longitude/altitude grid cell; derived from the MERRA-2 data product."
+  },
+  "Pressure_Standard_Deviation": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "hPa",
+   "fill": -9999.0,
+   "comment": "Standard deviation of all pressures reported within the latitude/longitude/altitude grid cell; derived from the MERRA-2 data product."
+  },
+  "Relative_Humidity_Mean": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999.0,
+   "comment": "Mean of all relative humidities reported within the latitude/longitude/altitude grid cell; derived from the MERRA-2 data product."
+  },
+  "Relative_Humidity_Standard_Deviation": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999.0,
+   "comment": "Standard deviation of all relative humidities reported within the latitude/longitude/altitude grid cell; derived from the MERRA-2 data product."
+  },
+  "Snow_Ice_Surface_Maximum": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "%",
+   "fill": -9999.0,
+   "comment": "Maximum of snow/sea ice coverage reported within the latitude/longitude grid cell; derived from U.S. Air Force Weather Agency (AFWA) and CERES. Snow and Permanent ice-covered regions are considered as"
+  },
+  "Snow_Ice_Surface_Mean": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "%",
+   "fill": -9999.0,
+   "comment": "Mean of snow/sea ice coverage reported within the latitude/longitude grid cell; derived from U.S. Air Force Weather Agency (AFWA) and CERES. Snow and Permanent ice-covered regions are considered as 10"
+  },
+  "Snow_Ice_Surface_Median": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "%",
+   "fill": -9999.0,
+   "comment": "Median of snow/sea ice coverage reported within the latitude/longitude grid cell; derived from U.S. Air Force Weather Agency (AFWA) and CERES. Snow and Permanent ice-covered regions are considered as "
+  },
+  "Snow_Ice_Surface_Minimum": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "%",
+   "fill": -9999.0,
+   "comment": "Minimum of snow/sea ice coverage reported within the latitude/longitude grid cell; derived from U.S. Air Force Weather Agency (AFWA) and CERES. Snow and Permanent ice-covered regions are considered as"
+  },
+  "Snow_Ice_Surface_Standard_Deviation": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "%",
+   "fill": -9999.0,
+   "comment": "Standard deviation of snow/sea ice coverage reported within the latitude/longitude grid cell; derived from U.S. Air Force Weather Agency (AFWA) and CERES. Snow and Permanent ice-covered regions are co"
+  },
+  "Temperature_Mean": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "degC",
+   "fill": -9999.0,
+   "comment": "Mean of all temperatures reported within the latitude/longitude/altitude grid cell; derived from the MERRA-2 data product."
+  },
+  "Temperature_Standard_Deviation": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "degC",
+   "fill": -9999.0,
+   "comment": "Standard deviation of all temperatures reported within the latitude/longitude/altitude grid cell; derived from the MERRA-2 data product."
+  },
+  "Totally_Attenuated_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of totally attenuated samples in the latitude/longitude/altitude grid cell. If a lidar surface is not detected due to optically thick clouds the region between the base of the bottom cloud laye"
+  },
+  "Tropopause_Height_Mean": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "km",
+   "fill": -9999.0,
+   "comment": "Mean of all tropopause heights reported within the latitude/longitude/altitude grid cell; derived from the MERRA-2 data product."
+  },
+  "Tropopause_Height_Standard_Deviation": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "km",
+   "fill": -9999.0,
+   "comment": "Standard deviation of all tropopause heights reported within the latitude/longitude/altitude grid cell; derived from the MERRA-2 data product."
+  },
+  "Unknown_Cloud_Opaque_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of opaque unknown phase or not determined cloud samples in the latitude/longitude/altitude grid cell."
+  },
+  "Unknown_Cloud_Transparent_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of transparent unknown phase or not determined cloud samples in the latitude/longitude/altitude grid cell."
+  },
+  "Water_Cloud_Opaque_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of opaque water cloud samples in the latitude/longitude/altitude grid cell."
+  },
+  "Water_Cloud_Transparent_Samples": {
+   "dims": [
+    "latitude",
+    "longitude",
+    "altitude"
+   ],
+   "shape": [
+    85,
+    144,
+    344
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of transparent water cloud samples in the latitude/longitude/altitude grid cell."
+  },
+  "Water_Surface_Samples": {
+   "dims": [
+    "latitude",
+    "longitude"
+   ],
+   "shape": [
+    85,
+    144
+   ],
+   "units": "NoUnits",
+   "fill": -9999,
+   "comment": "Number of 5 km horizontal resolution columns having surface type classified as water at the lidar footprint within the latitude/longitude grid cell; obtained by the International Geosphere/Biosphere P"
+  }
+ },
+ "definitions": {
+  "windows": {
+   "before": [
+    "2011-01",
+    "2015-12"
+   ],
+   "after": [
+    "2017-01",
+    "2019-12"
+   ],
+   "after_short": [
+    "2017-01",
+    "2018-08"
+   ],
+   "regression_period": [
+    "2010-01",
+    "2015-12"
+   ]
+  },
+  "land_fraction_max": 0.1,
+  "F_cld_is_a_proxy": true,
+  "step_climatology": "calendar-month means of Jan 2010-Dec 2020 of each series"
+ },
+ "bands": {
+  "ocean_40-60S": {
+   "ceres_cells_1deg": 7010,
+   "ceres_yearly": {
+    "2010": 108.26228039770349,
+    "2011": 107.83135286862272,
+    "2012": 107.64760295896082,
+    "2013": 107.1494780612593,
+    "2014": 107.87079982741801,
+    "2015": 107.46154492581006,
+    "2016": 107.405627211608,
+    "2017": 106.66186409913945,
+    "2018": 106.41357666013823,
+    "2019": 106.45864738281136,
+    "2020": 107.64439532198527
+   },
+   "ceres_step": {
+    "step": -1.0807930143844902,
+    "se": 0.30963983298121955,
+    "ci95": 0.6068940726431903,
+    "n_before": 60,
+    "n_after": 36,
+    "r1_before": 0.1122128640177986,
+    "r1_after": 0.10977893075537927,
+    "mean_before": 0.24604939064539136,
+    "mean_after": -0.8347436237390988
+   },
+   "night": {
+    "n_lidar_cells": 1540,
+    "yearly": {
+     "N_columns": {
+      "2010": 3115848.5,
+      "2011": 2792148.0833333335,
+      "2012": 2742761.0,
+      "2013": 2854838.4166666665,
+      "2014": 2814448.25,
+      "2015": 2938560.0,
+      "2016": 2852495.272727273,
+      "2017": 2769039.8333333335,
+      "2018": 2959534.5833333335,
+      "2019": 3046453.3333333335,
+      "2020": 2853510.5
+     },
+     "F_op": {
+      "2010": 0.5327697920736585,
+      "2011": 0.5246190138953158,
+      "2012": 0.5306136502795687,
+      "2013": 0.5284938996766858,
+      "2014": 0.5320858358862387,
+      "2015": 0.5349761998326071,
+      "2016": 0.5223594508448375,
+      "2017": 0.5326704380992927,
+      "2018": 0.5303494528237839,
+      "2019": 0.5301797158299703,
+      "2020": 0.5439512510349066
+     },
+     "F_cld_proxy": {
+      "2010": 0.5622154857228155,
+      "2011": 0.5642650508614228,
+      "2012": 0.5716314446195164,
+      "2013": 0.5637398949401744,
+      "2014": 0.5675610948078036,
+      "2015": 0.5669636412935518,
+      "2016": 0.5600270318301602,
+      "2017": 0.575798066003398,
+      "2018": 0.5655366401359773,
+      "2019": 0.5610839660106443,
+      "2020": 0.5740559802504863
+     },
+     "F_tr_proxy": {
+      "2010": 0.029445693649157122,
+      "2011": 0.03964603696610699,
+      "2012": 0.04101779433994774,
+      "2013": 0.0352459952634886,
+      "2014": 0.03547525892156491,
+      "2015": 0.031987441460944614,
+      "2016": 0.03766758098532281,
+      "2017": 0.04312762790410534,
+      "2018": 0.0351871873121934,
+      "2019": 0.030904250180673956,
+      "2020": 0.030104729215579797
+     },
+     "R_op_low": {
+      "2010": 0.48200404039886835,
+      "2011": 0.47813053553259627,
+      "2012": 0.48134770120730236,
+      "2013": 0.48135236141683246,
+      "2014": 0.48402141741000954,
+      "2015": 0.49395260119984535,
+      "2016": 0.4787394255211305,
+      "2017": 0.4880886470160375,
+      "2018": 0.48517025846644307,
+      "2019": 0.4832686112962501,
+      "2020": 0.49498626089554426
+     },
+     "R_op_mid": {
+      "2010": 0.3092993606653149,
+      "2011": 0.3128770101553802,
+      "2012": 0.3025287513902927,
+      "2013": 0.2999307738147962,
+      "2014": 0.30858672156212813,
+      "2015": 0.3112824645958726,
+      "2016": 0.28902852891153136,
+      "2017": 0.29753981408260555,
+      "2018": 0.3041102710047912,
+      "2019": 0.29589516252606946,
+      "2020": 0.30054201121683544
+     },
+     "share_0-3km": {
+      "2010": 0.15183641348600918,
+      "2011": 0.1574453555566043,
+      "2012": 0.15579105909311725,
+      "2013": 0.1589072468722151,
+      "2014": 0.1638160026748043,
+      "2015": 0.1601084927746952,
+      "2016": 0.16038143011338107,
+      "2017": 0.1590118658353545,
+      "2018": 0.15468048276459517,
+      "2019": 0.15608209800698078,
+      "2020": 0.16083812602754835
+     },
+     "share_3-7km": {
+      "2010": 0.31073502166491995,
+      "2011": 0.3093176887998901,
+      "2012": 0.3129569407978713,
+      "2013": 0.31417261336761887,
+      "2014": 0.3118267024494936,
+      "2015": 0.3066403137537275,
+      "2016": 0.31630914551179284,
+      "2017": 0.3114022046269481,
+      "2018": 0.3060966085674427,
+      "2019": 0.3153670433435474,
+      "2020": 0.3078839210080138
+     },
+     "share_gt7km": {
+      "2010": 0.5374285648490709,
+      "2011": 0.5332369556435056,
+      "2012": 0.5312520001090114,
+      "2013": 0.526920139760166,
+      "2014": 0.5243572948757022,
+      "2015": 0.5332511934715772,
+      "2016": 0.5233094243748261,
+      "2017": 0.5295859295376973,
+      "2018": 0.5392229086679622,
+      "2019": 0.5285508586494717,
+      "2020": 0.5312779529644378
+     },
+     "water_share_0-3km": {
+      "2010": 0.8147246225772559,
+      "2011": 0.8234456091246973,
+      "2012": 0.8167250726161449,
+      "2013": 0.8208876263179036,
+      "2014": 0.8239335792562792,
+      "2015": 0.8291469815092319,
+      "2016": 0.817297057730956,
+      "2017": 0.8273570741887865,
+      "2018": 0.8253737045363764,
+      "2019": 0.8222328424313904,
+      "2020": 0.8315799410408484
+     },
+     "water_share_3-7km": {
+      "2010": 0.1264172851447091,
+      "2011": 0.12778648797326572,
+      "2012": 0.1284520662749193,
+      "2013": 0.1316150121284436,
+      "2014": 0.13132447065307037,
+      "2015": 0.12822161261884193,
+      "2016": 0.11964309927249919,
+      "2017": 0.13190662247561677,
+      "2018": 0.12671755740572796,
+      "2019": 0.12463553791125496,
+      "2020": 0.12904557379782716
+     },
+     "water_share_all_cloud_0-3km": {
+      "2010": 0.7665671654022423,
+      "2011": 0.7737331432742293,
+      "2012": 0.766800419553863,
+      "2013": 0.7707257054223052,
+      "2014": 0.7747351003924271,
+      "2015": 0.7793098387836844,
+      "2016": 0.7655149312942313,
+      "2017": 0.7760482351200704,
+      "2018": 0.7732907790983776,
+      "2019": 0.7696040882763694,
+      "2020": 0.7783358699452649
+     },
+     "water_share_all_cloud_3-7km": {
+      "2010": 0.12064479567301062,
+      "2011": 0.12183597488886422,
+      "2012": 0.12247064075830301,
+      "2013": 0.1251713072713704,
+      "2014": 0.12503192917487826,
+      "2015": 0.12222356369147021,
+      "2016": 0.1141533004185154,
+      "2017": 0.12561020377355844,
+      "2018": 0.12074105579811989,
+      "2019": 0.11875042949289694,
+      "2020": 0.12277836279415928
+     }
+    },
+    "steps": {
+     "N_columns": {
+      "step": 96458.1,
+      "se": 95971.72851947548,
+      "ci95": 188104.58789817194,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.17446169364282357,
+      "mean_before": -55899.6553030303,
+      "mean_after": 40558.4446969697
+     },
+     "F_op": {
+      "step": 0.0009088156702656918,
+      "se": 0.0026780889906816733,
+      "ci95": 0.00524905442173608,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.2700618080182973,
+      "r1_after": 0.0,
+      "mean_before": -0.001383931031729868,
+      "mean_after": -0.0004751153614641762
+     },
+     "F_cld_proxy": {
+      "step": 0.000640665412179355,
+      "se": 0.004704024813873919,
+      "ci95": 0.009219888635192882,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.10973034949466097,
+      "mean_before": -2.9632208226989162e-05,
+      "mean_after": 0.0006110332039523658
+     },
+     "F_tr_proxy": {
+      "step": -0.0002681502580863372,
+      "se": 0.0036725616405754434,
+      "ci95": 0.007198220815527869,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.1094854391302888,
+      "mean_before": 0.0013542988235028593,
+      "mean_after": 0.001086148565416522
+     },
+     "R_op_low": {
+      "step": 0.0017482489062596773,
+      "se": 0.0030006485532743294,
+      "ci95": 0.005881271164417686,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.4049673514746034,
+      "r1_after": 0.027586699812466843,
+      "mean_before": -0.001373534566910479,
+      "mean_after": 0.0003747143393491982
+     },
+     "R_op_mid": {
+      "step": -0.007859395099205236,
+      "se": 0.0035017021565367508,
+      "ci95": 0.006863336226812031,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.07348612077709187,
+      "r1_after": 0.26239194091495105,
+      "mean_before": 0.003803946609014595,
+      "mean_after": -0.004055448490190641
+     },
+     "share_0-3km": {
+      "step": -0.0026221491919770825,
+      "se": 0.0016054178272705574,
+      "ci95": 0.0031466189414502926,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.2866826885631262,
+      "r1_after": 0.0,
+      "mean_before": 0.0010950730867839828,
+      "mean_after": -0.0015270761051930995
+     },
+     "share_3-7km": {
+      "step": -2.7566321074179444e-05,
+      "se": 0.0030996176455368963,
+      "ci95": 0.006075250585252317,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.1958720591610632,
+      "r1_after": 0.2995426594734288,
+      "mean_before": 3.69823832914414e-05,
+      "mean_after": 9.416062217261953e-06
+     },
+     "share_gt7km": {
+      "step": 0.002649715513051267,
+      "se": 0.003238493657414251,
+      "ci95": 0.006347447568531932,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.1386335176125791,
+      "r1_after": 0.1034984364259842,
+      "mean_before": -0.001132055470075418,
+      "mean_after": 0.0015176600429758491
+     },
+     "water_share_0-3km": {
+      "step": 0.00216009995399967,
+      "se": 0.0030290066866020815,
+      "ci95": 0.00593685310574008,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0882053928673489,
+      "r1_after": 0.28419529812030647,
+      "mean_before": -0.0005151675299812568,
+      "mean_after": 0.0016449324240184133
+     },
+     "water_share_3-7km": {
+      "step": -0.0017266906655082999,
+      "se": 0.0022675345438726317,
+      "ci95": 0.0044443677059903585,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.21211680565382268,
+      "r1_after": 0.39436790919662673,
+      "mean_before": 0.0011370546960773535,
+      "mean_after": -0.0005896359694309464
+     },
+     "water_share_all_cloud_0-3km": {
+      "step": -7.980732036270884e-05,
+      "se": 0.0033531502651395185,
+      "ci95": 0.006572174519673456,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.1069485688734626,
+      "r1_after": 0.3278076966915297,
+      "mean_before": 0.0003785702975330707,
+      "mean_after": 0.0002987629771703619
+     },
+     "water_share_all_cloud_3-7km": {
+      "step": -0.0016461201354521378,
+      "se": 0.002106254386589706,
+      "ci95": 0.004128258597715824,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.21162228167485195,
+      "r1_after": 0.40076873715015077,
+      "mean_before": 0.001077741026662745,
+      "mean_after": -0.0005683791087893927
+     }
+    },
+    "regression_ceres_on_F_op_2010-2015": {
+     "slope": 54.71697984689174,
+     "se": 18.606858204130038,
+     "ci95": 36.46944208009487,
+     "n": 72,
+     "r1_resid": 0.3013664157835564,
+     "r2": 0.1870697340681186
+    },
+    "size": {
+     "implied_ceres_change": 0.04972764871446726,
+     "implied_ci95": 0.28911847114458067,
+     "ratio_to_ceres_step": -0.04601033505271782,
+     "interval_excludes_zero": false,
+     "verdict": "does not account"
+    }
+   },
+   "day": {
+    "n_lidar_cells": 1540,
+    "yearly": {
+     "N_columns": {
+      "2010": 3058420.4166666665,
+      "2011": 2756885.0833333335,
+      "2012": 2713557.6666666665,
+      "2013": 2827091.3333333335,
+      "2014": 2794067.8333333335,
+      "2015": 2924343.8333333335,
+      "2016": 2850203.1818181816,
+      "2017": 2762808.5,
+      "2018": 2942883.4166666665,
+      "2019": 3038954.25,
+      "2020": 2864697.4166666665
+     },
+     "F_op": {
+      "2010": 0.6612648202036197,
+      "2011": 0.6574537901602188,
+      "2012": 0.6578606688887202,
+      "2013": 0.6599023004785401,
+      "2014": 0.6617853689572507,
+      "2015": 0.66112749022881,
+      "2016": 0.6532872056075637,
+      "2017": 0.6615295640426662,
+      "2018": 0.6510894769593522,
+      "2019": 0.6601247450648654,
+      "2020": 0.6690358510193338
+     },
+     "F_cld_proxy": {
+      "2010": 0.6673933967093927,
+      "2011": 0.6654707903227289,
+      "2012": 0.6670511502517161,
+      "2013": 0.6679522419469995,
+      "2014": 0.6691244940902011,
+      "2015": 0.6671304285227407,
+      "2016": 0.6608142616459883,
+      "2017": 0.6715302696310945,
+      "2018": 0.6586729060930062,
+      "2019": 0.6662606465206341,
+      "2020": 0.6752687517901977
+     },
+     "F_tr_proxy": {
+      "2010": 0.006128576505773039,
+      "2011": 0.008017000162510111,
+      "2012": 0.009190481362995979,
+      "2013": 0.008049941468459403,
+      "2014": 0.007339125132950434,
+      "2015": 0.00600293829393073,
+      "2016": 0.007527056038424717,
+      "2017": 0.01000070558842833,
+      "2018": 0.00758342913365416,
+      "2019": 0.00613590145576863,
+      "2020": 0.006232900770863771
+     },
+     "R_op_low": {
+      "2010": 0.7177778306954564,
+      "2011": 0.7186329090597624,
+      "2012": 0.7167700012204684,
+      "2013": 0.7146273441752525,
+      "2014": 0.7156305317859069,
+      "2015": 0.7197062194500287,
+      "2016": 0.7059120613602099,
+      "2017": 0.715544755558399,
+      "2018": 0.7152298683669297,
+      "2019": 0.7142806928974398,
+      "2020": 0.7189710953726557
+     },
+     "R_op_mid": {
+      "2010": 0.31805832030317094,
+      "2011": 0.3174791636699407,
+      "2012": 0.3150606975602917,
+      "2013": 0.31281385115917604,
+      "2014": 0.301707183485534,
+      "2015": 0.3142054656843969,
+      "2016": 0.3022586965156617,
+      "2017": 0.31003699043067884,
+      "2018": 0.30579134482941384,
+      "2019": 0.30355433623655886,
+      "2020": 0.314866370392595
+     },
+     "share_0-3km": {
+      "2010": 0.16608170007538034,
+      "2011": 0.169572376488169,
+      "2012": 0.16845486085019487,
+      "2013": 0.16612578674931727,
+      "2014": 0.16900108225104404,
+      "2015": 0.16957311548408818,
+      "2016": 0.16692962825997862,
+      "2017": 0.1673200494819438,
+      "2018": 0.1649993694400584,
+      "2019": 0.16937321581768394,
+      "2020": 0.16871591426324484
+     },
+     "share_3-7km": {
+      "2010": 0.26431322074385993,
+      "2011": 0.25976972002091925,
+      "2012": 0.2713546096222727,
+      "2013": 0.2696044487267529,
+      "2014": 0.2729634858231471,
+      "2015": 0.2625896002133227,
+      "2016": 0.2720284956856535,
+      "2017": 0.2659488036157846,
+      "2018": 0.25851160949690183,
+      "2019": 0.2723668553145103,
+      "2020": 0.264040801587833
+     },
+     "share_gt7km": {
+      "2010": 0.5696050791807598,
+      "2011": 0.5706579034909117,
+      "2012": 0.5601905295275325,
+      "2013": 0.5642697645239299,
+      "2014": 0.5580354319258088,
+      "2015": 0.5678372843025891,
+      "2016": 0.5610418760543678,
+      "2017": 0.5667311469022717,
+      "2018": 0.5764890210630397,
+      "2019": 0.5582599288678057,
+      "2020": 0.5672432841489221
+     },
+     "water_share_0-3km": {
+      "2010": 0.8543069744996176,
+      "2011": 0.860926647903916,
+      "2012": 0.8581158599665714,
+      "2013": 0.8548094866215165,
+      "2014": 0.8547295568225916,
+      "2015": 0.8599955577720136,
+      "2016": 0.8506142917544146,
+      "2017": 0.859295708882346,
+      "2018": 0.8638519546687161,
+      "2019": 0.8574398314017201,
+      "2020": 0.8591235351672585
+     },
+     "water_share_3-7km": {
+      "2010": 0.15655738075377423,
+      "2011": 0.15336069750867878,
+      "2012": 0.1537125584314797,
+      "2013": 0.1567585892730514,
+      "2014": 0.14912023491201276,
+      "2015": 0.15447371440519078,
+      "2016": 0.1458950907965875,
+      "2017": 0.1548691631052695,
+      "2018": 0.1453061831905029,
+      "2019": 0.15042123807661364,
+      "2020": 0.15572868756666847
+     },
+     "water_share_all_cloud_0-3km": {
+      "2010": 0.8010551571373674,
+      "2011": 0.8067781432003563,
+      "2012": 0.803429221280259,
+      "2013": 0.7994984673749507,
+      "2014": 0.8004883688501531,
+      "2015": 0.8044037556489302,
+      "2016": 0.7930578124245629,
+      "2017": 0.8030148213282025,
+      "2018": 0.806853457897441,
+      "2019": 0.8003267979748179,
+      "2020": 0.8008424665996419
+     },
+     "water_share_all_cloud_3-7km": {
+      "2010": 0.14869130155547786,
+      "2011": 0.14597048527966913,
+      "2012": 0.14610478328721832,
+      "2013": 0.14873566964037213,
+      "2014": 0.14177934915509882,
+      "2015": 0.14671418667119088,
+      "2016": 0.13875925066721043,
+      "2017": 0.14714951151763786,
+      "2018": 0.13832882689748802,
+      "2019": 0.1429040215592912,
+      "2020": 0.14758742984347703
+     }
+    },
+    "steps": {
+     "N_columns": {
+      "step": 111692.90555555557,
+      "se": 95463.27285008134,
+      "ci95": 187108.01478615942,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.17592052521100277,
+      "mean_before": -62539.97196969699,
+      "mean_after": 49152.93358585857
+     },
+     "F_op": {
+      "step": -0.0020446617204133784,
+      "se": 0.0037333079022188733,
+      "ci95": 0.007317283488348991,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.08858179814170686,
+      "r1_after": 0.2691224639242121,
+      "mean_before": 2.9379599011723305e-05,
+      "mean_after": -0.002015282121401655
+     },
+     "F_cld_proxy": {
+      "step": -0.0018578802786323278,
+      "se": 0.004403840482454241,
+      "ci95": 0.008631527345610311,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.07278014453913553,
+      "r1_after": 0.32913543691035574,
+      "mean_before": 0.00029524131975244285,
+      "mean_after": -0.0015626389588798849
+     },
+     "F_tr_proxy": {
+      "step": 0.0001867814417810428,
+      "se": 0.001264683426007028,
+      "ci95": 0.002478779514973775,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.0,
+      "mean_before": 0.00026586172074071895,
+      "mean_after": 0.00045264316252176175
+     },
+     "R_op_low": {
+      "step": -0.0020549621973608785,
+      "se": 0.0035441340761700095,
+      "ci95": 0.006946502789293219,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.24880520226237868,
+      "r1_after": 0.33981080606967207,
+      "mean_before": 0.0008464529157369356,
+      "mean_after": -0.0012085092816239429
+     },
+     "R_op_mid": {
+      "step": -0.005792381812984004,
+      "se": 0.003272059736506496,
+      "ci95": 0.006413237083552732,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.19829446008481372,
+      "r1_after": 0.22869843607613866,
+      "mean_before": 0.001486105911521024,
+      "mean_after": -0.00430627590146298
+     },
+     "share_0-3km": {
+      "step": -0.0013145661180006107,
+      "se": 0.0020372355377458688,
+      "ci95": 0.003992981653981903,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.16321078945180073,
+      "r1_after": 0.2717710243543856,
+      "mean_before": 0.0005798150709594015,
+      "mean_after": -0.0007347510470412092
+     },
+     "share_3-7km": {
+      "step": -0.001647283405550672,
+      "se": 0.0036197911166436815,
+      "ci95": 0.007094790588621616,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.13786400055607026,
+      "r1_after": 0.2129717375611529,
+      "mean_before": 0.0008455787772104123,
+      "mean_after": -0.0008017046283402598
+     },
+     "share_gt7km": {
+      "step": 0.002961849523551283,
+      "se": 0.004593759553675973,
+      "ci95": 0.009003768725204907,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.13870732739310648,
+      "r1_after": 0.2870668487526629,
+      "mean_before": -0.0014253938481698055,
+      "mean_after": 0.0015364556753814775
+     },
+     "water_share_0-3km": {
+      "step": 0.0024804098336055572,
+      "se": 0.0029408458244387205,
+      "ci95": 0.005764057815899892,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.11169006720111918,
+      "r1_after": 0.35282071132079873,
+      "mean_before": -0.0001974122782843794,
+      "mean_after": 0.0022829975553211776
+     },
+     "water_share_3-7km": {
+      "step": -0.0032862974486206737,
+      "se": 0.0036442801959504522,
+      "ci95": 0.0071427891840628865,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.2154438972657669,
+      "r1_after": 0.5590369740715891,
+      "mean_before": 0.00044011603467658994,
+      "mean_after": -0.0028461814139440836
+     },
+     "water_share_all_cloud_0-3km": {
+      "step": 0.00047876779589068946,
+      "se": 0.003737063816961055,
+      "ci95": 0.0073246450812436675,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.131299284166722,
+      "r1_after": 0.4493382386641919,
+      "mean_before": 0.0006867097077441523,
+      "mean_after": 0.0011654775036348418
+     },
+     "water_share_all_cloud_3-7km": {
+      "step": -0.0030667748152375025,
+      "se": 0.003379129783871226,
+      "ci95": 0.006623094376387603,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.20195521921966597,
+      "r1_after": 0.5566635357725627,
+      "mean_before": 0.00046001805078741944,
+      "mean_after": -0.002606756764450083
+     }
+    },
+    "regression_ceres_on_F_op_2010-2015": {
+     "slope": 58.04444096340105,
+     "se": 13.543854795360671,
+     "ci95": 26.545955398906916,
+     "n": 72,
+     "r1_resid": 0.15678533810578593,
+     "r2": 0.2646838208589139
+    },
+    "size": {
+     "implied_ceres_change": -0.11868124652066037,
+     "implied_ci95": 0.4281817442392337,
+     "ratio_to_ceres_step": 0.10980941303386305,
+     "interval_excludes_zero": false,
+     "verdict": "does not account"
+    }
+   },
+   "verdicts": {
+    "opacity": "no opacity change",
+    "size_night": "does not account",
+    "size_day": "does not account",
+    "height_phase_night": "no change",
+    "height_phase_day": "no change",
+    "height_phase_night_water_share_of_all_cloud_samples": "no change"
+   },
+   "checks": {
+    "verdict_changes": {},
+    "control_20S-20N": {
+     "night": {
+      "control_step": -0.0023523065668331553,
+      "control_ci95": 0.005104374481987021,
+      "south_step": 0.0009088156702656918,
+      "same_size_and_sign_ci_excludes_zero": false
+     },
+     "day": {
+      "control_step": -0.004749741563155965,
+      "control_ci95": 0.005956634795994431,
+      "south_step": -0.0020446617204133784,
+      "same_size_and_sign_ci_excludes_zero": false
+     }
+    },
+    "day_night_disagree": false,
+    "sample_count_step": {
+     "night": {
+      "step": 96458.1,
+      "se": 95971.72851947548,
+      "ci95": 188104.58789817194,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.17446169364282357,
+      "mean_before": -55899.6553030303,
+      "mean_after": 40558.4446969697
+     },
+     "day": {
+      "step": 111692.90555555557,
+      "se": 95463.27285008134,
+      "ci95": 187108.01478615942,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.17592052521100277,
+      "mean_before": -62539.97196969699,
+      "mean_after": 49152.93358585857
+     }
+    },
+    "labels": [
+     "none"
+    ]
+   },
+   "variant_no_sector_90W-0": {
+    "verdicts": {
+     "opacity": "no opacity change",
+     "size_night": "does not account",
+     "size_day": "does not account",
+     "height_phase_night": "no change",
+     "height_phase_day": "no change",
+     "height_phase_night_water_share_of_all_cloud_samples": "no change"
+    },
+    "F_op_steps": {
+     "night": {
+      "step": 0.0017668055320522033,
+      "se": 0.0031367527804999325,
+      "ci95": 0.0061480354497798675,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.22042375786011026,
+      "r1_after": 0.0,
+      "mean_before": -0.0018489464472758585,
+      "mean_after": -8.214091522365519e-05
+     },
+     "day": {
+      "step": -0.0011848748708800174,
+      "se": 0.003973470689758131,
+      "ci95": 0.007788002551925936,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.06695083899658434,
+      "r1_after": 0.22575171880982842,
+      "mean_before": -0.0004028577324369583,
+      "mean_after": -0.0015877326033169757
+     }
+    },
+    "ceres_step": {
+     "step": -0.9383859589821597,
+     "se": 0.43630981160641186,
+     "ci95": 0.8551672307485673,
+     "n_before": 60,
+     "n_after": 36,
+     "r1_before": 0.3713374667246912,
+     "r1_after": 0.11337782640374547,
+     "mean_before": 0.1395462497048367,
+     "mean_after": -0.7988397092773231
+    },
+    "size": {
+     "night": {
+      "implied_ceres_change": 0.1331707278554838,
+      "implied_ci95": 0.4723800835504323,
+      "ratio_to_ceres_step": -0.14191466377004433,
+      "interval_excludes_zero": false,
+      "verdict": "does not account"
+     },
+     "day": {
+      "implied_ceres_change": -0.0975783771907867,
+      "implied_ci95": 0.6428978144369812,
+      "ratio_to_ceres_step": 0.10398533381363374,
+      "interval_excludes_zero": false,
+      "verdict": "does not account"
+     }
+    },
+    "steps_night": {
+     "N_columns": {
+      "step": 66270.23888888888,
+      "se": 73229.87091105638,
+      "ci95": 143530.5469856705,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.16352246900248826,
+      "mean_before": -42935.381060606065,
+      "mean_after": 23334.857828282824
+     },
+     "F_op": {
+      "step": 0.0017668055320522033,
+      "se": 0.0031367527804999325,
+      "ci95": 0.0061480354497798675,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.22042375786011026,
+      "r1_after": 0.0,
+      "mean_before": -0.0018489464472758585,
+      "mean_after": -8.214091522365519e-05
+     },
+     "F_cld_proxy": {
+      "step": 0.001683283123565308,
+      "se": 0.004803941579708237,
+      "ci95": 0.009415725496228145,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.06718037137827736,
+      "mean_before": -0.0005536199849612418,
+      "mean_after": 0.0011296631386040663
+     },
+     "F_tr_proxy": {
+      "step": -8.352240848690158e-05,
+      "se": 0.0034127643269728026,
+      "ci95": 0.006689018080866693,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.041486322984894485,
+      "mean_before": 0.0012953264623146415,
+      "mean_after": 0.00121180405382774
+     },
+     "R_op_low": {
+      "step": 0.001761697098383823,
+      "se": 0.0032878477686726147,
+      "ci95": 0.006444181626598325,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.31062355935478536,
+      "r1_after": 0.01071426991334628,
+      "mean_before": -0.0016382944456415777,
+      "mean_after": 0.00012340265274224537
+     },
+     "R_op_mid": {
+      "step": -0.007401347148052179,
+      "se": 0.003734407949248089,
+      "ci95": 0.007319439580526254,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.10367231050337808,
+      "r1_after": 0.16577353289080932,
+      "mean_before": 0.003499515348262083,
+      "mean_after": -0.003901831799790096
+     },
+     "share_0-3km": {
+      "step": -0.002077984783015214,
+      "se": 0.0017015601059950165,
+      "ci95": 0.0033350578077502324,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.029129610843619702,
+      "r1_after": 0.0,
+      "mean_before": 0.0013426848409764278,
+      "mean_after": -0.000735299942038786
+     },
+     "share_3-7km": {
+      "step": 0.0007203509350306155,
+      "se": 0.0034295779647973475,
+      "ci95": 0.006721972811002801,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.09077271048933262,
+      "r1_after": 0.2901492447712101,
+      "mean_before": -3.787220138685987e-05,
+      "mean_after": 0.0006824787336437556
+     },
+     "share_gt7km": {
+      "step": 0.001357633847984597,
+      "se": 0.0036997742864354087,
+      "ci95": 0.0072515576014134005,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.082036706994209,
+      "mean_before": -0.001304812639589579,
+      "mean_after": 5.282120839501803e-05
+     },
+     "water_share_0-3km": {
+      "step": 0.0022047883503148505,
+      "se": 0.0033500341968875674,
+      "ci95": 0.006566067025899632,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.128581742938762,
+      "mean_before": -0.000216975745390315,
+      "mean_after": 0.0019878126049245356
+     },
+     "water_share_3-7km": {
+      "step": -0.0013169354074877764,
+      "se": 0.002156161394402323,
+      "ci95": 0.004226076333028553,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.17072264870577802,
+      "r1_after": 0.14484436193375502,
+      "mean_before": 0.001206174349859979,
+      "mean_after": -0.00011076105762779733
+     },
+     "water_share_all_cloud_0-3km": {
+      "step": 0.00014563203015269808,
+      "se": 0.003746056027334006,
+      "ci95": 0.0073422698135746515,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.1932838067122954,
+      "mean_before": 0.0005511159393312463,
+      "mean_after": 0.0006967479694839444
+     },
+     "water_share_all_cloud_3-7km": {
+      "step": -0.001297781013727304,
+      "se": 0.001996845132612175,
+      "ci95": 0.003913816459919862,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.1721699702000163,
+      "r1_after": 0.15505059815892192,
+      "mean_before": 0.0011443637532321895,
+      "mean_after": -0.0001534172604951145
+     }
+    }
+   },
+   "variant_after_Jan2017-Aug2018": {
+    "verdicts": {
+     "opacity": "no opacity change",
+     "size_night": "does not account",
+     "size_day": "does not account",
+     "height_phase_night": "no change",
+     "height_phase_day": "no change",
+     "height_phase_night_water_share_of_all_cloud_samples": "no change"
+    },
+    "F_op_steps": {
+     "night": {
+      "step": 0.002245837200624298,
+      "se": 0.004031247698645961,
+      "ci95": 0.007901245489346084,
+      "n_before": 60,
+      "n_after": 20,
+      "r1_before": 0.2700618080182973,
+      "r1_after": 0.09793842852604827,
+      "mean_before": -0.001383931031729868,
+      "mean_after": 0.0008619061688944302
+     },
+     "day": {
+      "step": -0.0025549163040179106,
+      "se": 0.005670971620962153,
+      "ci95": 0.01111510437708582,
+      "n_before": 60,
+      "n_after": 20,
+      "r1_before": 0.08858179814170686,
+      "r1_after": 0.3834575714648823,
+      "mean_before": 2.9379599011723305e-05,
+      "mean_after": -0.002525536705006187
+     }
+    },
+    "ceres_step": {
+     "step": -0.8534308885635966,
+     "se": 0.3805459188694478,
+     "ci95": 0.7458700009841176,
+     "n_before": 60,
+     "n_after": 20,
+     "r1_before": 0.1122128640177986,
+     "r1_after": 0.023554169206501236,
+     "mean_before": 0.24604939064539136,
+     "mean_after": -0.6073814979182053
+    },
+    "size": {
+     "night": {
+      "implied_ceres_change": 0.12288542884595947,
+      "implied_ci95": 0.4400222093948329,
+      "ratio_to_ceres_step": -0.14398990063833647,
+      "interval_excludes_zero": false,
+      "verdict": "does not account"
+     },
+     "day": {
+      "implied_ceres_change": -0.14829868857499842,
+      "implied_ci95": 0.6487251130699537,
+      "ratio_to_ceres_step": 0.17376766011434022,
+      "interval_excludes_zero": false,
+      "verdict": "does not account"
+     }
+    },
+    "steps_night": {
+     "N_columns": {
+      "step": 76458.69803030303,
+      "se": 128248.91798972736,
+      "ci95": 251367.87925986561,
+      "n_before": 60,
+      "n_after": 20,
+      "r1_before": 0.0,
+      "r1_after": 0.1269163764507376,
+      "mean_before": -55899.6553030303,
+      "mean_after": 20559.042727272725
+     },
+     "F_op": {
+      "step": 0.002245837200624298,
+      "se": 0.004031247698645961,
+      "ci95": 0.007901245489346084,
+      "n_before": 60,
+      "n_after": 20,
+      "r1_before": 0.2700618080182973,
+      "r1_after": 0.09793842852604827,
+      "mean_before": -0.001383931031729868,
+      "mean_after": 0.0008619061688944302
+     },
+     "F_cld_proxy": {
+      "step": 0.003268603525529064,
+      "se": 0.006973317723566881,
+      "ci95": 0.013667702738191085,
+      "n_before": 60,
+      "n_after": 20,
+      "r1_before": 0.0,
+      "r1_after": 0.09284429594944646,
+      "mean_before": -2.9632208226989162e-05,
+      "mean_after": 0.003238971317302075
+     },
+     "F_tr_proxy": {
+      "step": 0.0010227663249047674,
+      "se": 0.005051688760838895,
+      "ci95": 0.009901309971244233,
+      "n_before": 60,
+      "n_after": 20,
+      "r1_before": 0.0,
+      "r1_after": 0.03599880106848491,
+      "mean_before": 0.0013542988235028593,
+      "mean_after": 0.0023770651484076267
+     },
+     "R_op_low": {
+      "step": 0.0029192914807047703,
+      "se": 0.0040256041441637525,
+      "ci95": 0.007890184122560954,
+      "n_before": 60,
+      "n_after": 20,
+      "r1_before": 0.4049673514746034,
+      "r1_after": 0.2161444551435546,
+      "mean_before": -0.001373534566910479,
+      "mean_after": 0.0015457569137942912
+     },
+     "R_op_mid": {
+      "step": -0.008646162719192402,
+      "se": 0.004682643655255147,
+      "ci95": 0.00917798156430009,
+      "n_before": 60,
+      "n_after": 20,
+      "r1_before": 0.07348612077709187,
+      "r1_after": 0.3546248981784518,
+      "mean_before": 0.003803946609014595,
+      "mean_after": -0.004842216110177808
+     },
+     "share_0-3km": {
+      "step": -0.002309187098024677,
+      "se": 0.0019755072435502113,
+      "ci95": 0.003871994197358414,
+      "n_before": 60,
+      "n_after": 20,
+      "r1_before": 0.2866826885631262,
+      "r1_after": 0.0676311464137766,
+      "mean_before": 0.0010950730867839828,
+      "mean_after": -0.001214114011240694
+     },
+     "share_3-7km": {
+      "step": -0.0005331731392077562,
+      "se": 0.003789392780020051,
+      "ci95": 0.0074272098488393,
+      "n_before": 60,
+      "n_after": 20,
+      "r1_before": 0.1958720591610632,
+      "r1_after": 0.4161389552966605,
+      "mean_before": 3.69823832914414e-05,
+      "mean_after": -0.0004961907559163148
+     },
+     "share_gt7km": {
+      "step": 0.0028423602372324407,
+      "se": 0.003584806385369202,
+      "ci95": 0.007026220515323636,
+      "n_before": 60,
+      "n_after": 20,
+      "r1_before": 0.1386335176125791,
+      "r1_after": 0.10323871100031097,
+      "mean_before": -0.001132055470075418,
+      "mean_after": 0.0017103047671570225
+     },
+     "water_share_0-3km": {
+      "step": 0.0026279355535381893,
+      "se": 0.0042064365950242695,
+      "ci95": 0.008244615726247568,
+      "n_before": 60,
+      "n_after": 20,
+      "r1_before": 0.0882053928673489,
+      "r1_after": 0.3923947231895896,
+      "mean_before": -0.0005151675299812568,
+      "mean_after": 0.0021127680235569326
+     },
+     "water_share_3-7km": {
+      "step": -6.032423238230508e-05,
+      "se": 0.003070063104941702,
+      "ci95": 0.006017323685685736,
+      "n_before": 60,
+      "n_after": 20,
+      "r1_before": 0.21211680565382268,
+      "r1_after": 0.4229467682064108,
+      "mean_before": 0.0011370546960773535,
+      "mean_after": 0.0010767304636950484
+     },
+     "water_share_all_cloud_0-3km": {
+      "step": 0.0008635141094180343,
+      "se": 0.004817877998752451,
+      "ci95": 0.009443040877554805,
+      "n_before": 60,
+      "n_after": 20,
+      "r1_before": 0.1069485688734626,
+      "r1_after": 0.4163843635886771,
+      "mean_before": 0.0003785702975330707,
+      "mean_after": 0.001242084406951105
+     },
+     "water_share_all_cloud_3-7km": {
+      "step": -8.310230247051548e-05,
+      "se": 0.0028753156817358386,
+      "ci95": 0.0056356187362022435,
+      "n_before": 60,
+      "n_after": 20,
+      "r1_before": 0.21162228167485195,
+      "r1_after": 0.43586294221337923,
+      "mean_before": 0.001077741026662745,
+      "mean_after": 0.0009946387241922296
+     }
+    }
+   },
+   "labels": [
+    "none"
+   ]
+  },
+  "ocean_40-60N": {
+   "ceres_cells_1deg": 3030,
+   "ceres_yearly": {
+    "2010": 106.66637564397404,
+    "2011": 106.67382979167708,
+    "2012": 106.73684825128299,
+    "2013": 106.92989491971247,
+    "2014": 106.12583426606813,
+    "2015": 106.78189709489472,
+    "2016": 105.90001969576151,
+    "2017": 106.85168635128235,
+    "2018": 106.32174071570803,
+    "2019": 105.71771139882604,
+    "2020": 104.62657294201382
+   },
+   "ceres_step": {
+    "step": -0.3526147094549305,
+    "se": 0.46742596182217805,
+    "ci95": 0.9161548851714689,
+    "n_before": 60,
+    "n_after": 36,
+    "r1_before": 0.30757989885107206,
+    "r1_after": 0.0,
+    "mean_before": 0.34671440370878676,
+    "mean_after": -0.005900305746143728
+   },
+   "night": {
+    "n_lidar_cells": 617,
+    "yearly": {
+     "N_columns": {
+      "2010": 1193944.3333333333,
+      "2011": 1082815.25,
+      "2012": 1056268.0833333333,
+      "2013": 1104638.3333333333,
+      "2014": 1088071.0833333333,
+      "2015": 1140776.25,
+      "2016": 1091096.4545454546,
+      "2017": 1067373.5833333333,
+      "2018": 1138193.9166666667,
+      "2019": 1176311.8333333333,
+      "2020": 1132450.5
+     },
+     "F_op": {
+      "2010": 0.4951144962399718,
+      "2011": 0.5067459719147592,
+      "2012": 0.5061271774907347,
+      "2013": 0.5112527334250295,
+      "2014": 0.5062354168718302,
+      "2015": 0.5052538876646068,
+      "2016": 0.5076866737325736,
+      "2017": 0.5150413091504386,
+      "2018": 0.5061272744252461,
+      "2019": 0.511638186732151,
+      "2020": 0.5061583591059788
+     },
+     "F_cld_proxy": {
+      "2010": 0.5356404690317057,
+      "2011": 0.5531951523964304,
+      "2012": 0.5567322009335597,
+      "2013": 0.5593198322932625,
+      "2014": 0.5540494699451202,
+      "2015": 0.5498619608022409,
+      "2016": 0.5537213977250567,
+      "2017": 0.562716899269777,
+      "2018": 0.5523226531654649,
+      "2019": 0.5506227648730696,
+      "2020": 0.5465272134199811
+     },
+     "F_tr_proxy": {
+      "2010": 0.04052597279173397,
+      "2011": 0.04644918048167124,
+      "2012": 0.05060502344282514,
+      "2013": 0.04806709886823295,
+      "2014": 0.04781405307328998,
+      "2015": 0.04460807313763427,
+      "2016": 0.046034723992483005,
+      "2017": 0.04767559011933852,
+      "2018": 0.04619537874021887,
+      "2019": 0.03898457814091864,
+      "2020": 0.040368854314002264
+     },
+     "R_op_low": {
+      "2010": 0.4800731030011229,
+      "2011": 0.4935123165347998,
+      "2012": 0.49158216176046254,
+      "2013": 0.4958117775822323,
+      "2014": 0.4942470700736575,
+      "2015": 0.49429068085239186,
+      "2016": 0.4961218168588989,
+      "2017": 0.5004535536810449,
+      "2018": 0.4851715653348645,
+      "2019": 0.49261881807384933,
+      "2020": 0.49063883699760424
+     },
+     "R_op_mid": {
+      "2010": 0.3210497315360653,
+      "2011": 0.32492013878808446,
+      "2012": 0.3231700478129381,
+      "2013": 0.3342524520712711,
+      "2014": 0.31564534712137776,
+      "2015": 0.33275435800158487,
+      "2016": 0.3334494569099434,
+      "2017": 0.33888524125800396,
+      "2018": 0.3301911905421308,
+      "2019": 0.33019529353531624,
+      "2020": 0.3356162998884447
+     },
+     "share_0-3km": {
+      "2010": 0.13484646259350316,
+      "2011": 0.1348768129855339,
+      "2012": 0.12841666515708536,
+      "2013": 0.12913840674372093,
+      "2014": 0.13144773772753954,
+      "2015": 0.13270123322126934,
+      "2016": 0.13077662848587435,
+      "2017": 0.13007481729441547,
+      "2018": 0.13050110824701075,
+      "2019": 0.12688791190629892,
+      "2020": 0.12957211297686008
+     },
+     "share_3-7km": {
+      "2010": 0.2678974486709472,
+      "2011": 0.2628785097528032,
+      "2012": 0.2556721832810645,
+      "2013": 0.25409887909596074,
+      "2014": 0.2625516987707,
+      "2015": 0.2573696477067485,
+      "2016": 0.25500912676629,
+      "2017": 0.2529828157912901,
+      "2018": 0.25046823878331875,
+      "2019": 0.25289792978952813,
+      "2020": 0.24905489097887593
+     },
+     "share_gt7km": {
+      "2010": 0.5972560887355497,
+      "2011": 0.6022446772616629,
+      "2012": 0.6159111515618502,
+      "2013": 0.6167627141603184,
+      "2014": 0.6060005635017605,
+      "2015": 0.6099291190719822,
+      "2016": 0.6142142447478357,
+      "2017": 0.6169423669142944,
+      "2018": 0.6190306529696705,
+      "2019": 0.6202141583041729,
+      "2020": 0.621372996044264
+     },
+     "water_share_0-3km": {
+      "2010": 0.8348151284556442,
+      "2011": 0.8292976934384203,
+      "2012": 0.8285995746517981,
+      "2013": 0.8441111619166506,
+      "2014": 0.8359318868812599,
+      "2015": 0.8415146473500202,
+      "2016": 0.8514420823765626,
+      "2017": 0.852199108344445,
+      "2018": 0.8401749888330917,
+      "2019": 0.8413999487093778,
+      "2020": 0.8462609415629232
+     },
+     "water_share_3-7km": {
+      "2010": 0.18395789255009865,
+      "2011": 0.18248786650951063,
+      "2012": 0.1771478709667341,
+      "2013": 0.18401707432864745,
+      "2014": 0.17907830093760346,
+      "2015": 0.178084888626033,
+      "2016": 0.20002344997194257,
+      "2017": 0.19180505731155187,
+      "2018": 0.19897453269125717,
+      "2019": 0.18528590088158867,
+      "2020": 0.19799461144478825
+     },
+     "water_share_all_cloud_0-3km": {
+      "2010": 0.791329479095969,
+      "2011": 0.784951378448575,
+      "2012": 0.7874049243847895,
+      "2013": 0.8021507383033595,
+      "2014": 0.7943365070838242,
+      "2015": 0.7986641817713807,
+      "2016": 0.808534340983197,
+      "2017": 0.8080335122128234,
+      "2018": 0.7981083276594106,
+      "2019": 0.7972790066073254,
+      "2020": 0.8018984230936267
+     },
+     "water_share_all_cloud_3-7km": {
+      "2010": 0.172320425130829,
+      "2011": 0.17046025824947494,
+      "2012": 0.1659817879238553,
+      "2013": 0.17218290278531564,
+      "2014": 0.16798400270276717,
+      "2015": 0.16662656535597334,
+      "2016": 0.18675477691316208,
+      "2017": 0.17942458681282036,
+      "2018": 0.18561780611264803,
+      "2019": 0.1727581615011133,
+      "2020": 0.18439819888272246
+     }
+    },
+    "steps": {
+     "N_columns": {
+      "step": 32779.311111111114,
+      "se": 36607.08036056139,
+      "ci95": 71749.87750670033,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.16639176941903372,
+      "mean_before": -21196.617424242442,
+      "mean_after": 11582.693686868672
+     },
+     "F_op": {
+      "step": 0.003812552629219844,
+      "se": 0.003432193482172542,
+      "ci95": 0.006727099225058182,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.26583813921383387,
+      "r1_after": 0.0,
+      "mean_before": 0.0002753050969577786,
+      "mean_after": 0.004087857726177623
+     },
+     "F_cld_proxy": {
+      "step": 0.0005890491619811376,
+      "se": 0.005224879523040174,
+      "ci95": 0.01024076386515874,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.3491119877902296,
+      "r1_after": 0.11617657019402752,
+      "mean_before": 0.0024326351015606863,
+      "mean_after": 0.003021684263541824
+     },
+     "F_tr_proxy": {
+      "step": -0.0032235034672387073,
+      "se": 0.003133631174200718,
+      "ci95": 0.006141917101433407,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.0800540498826169,
+      "mean_before": 0.0021573300046028748,
+      "mean_after": -0.0010661734626358325
+     },
+     "R_op_low": {
+      "step": -0.0011408223307892112,
+      "se": 0.003178923932880607,
+      "ci95": 0.00623069090844599,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.043121951396419944,
+      "r1_after": 0.0,
+      "mean_before": 0.0022184371096603916,
+      "mean_after": 0.0010776147788711804
+     },
+     "R_op_mid": {
+      "step": 0.00694210635276575,
+      "se": 0.003421669334675789,
+      "ci95": 0.006706471895964546,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.013100132758908898,
+      "r1_after": 0.0,
+      "mean_before": -0.002434703404802465,
+      "mean_after": 0.004507402947963285
+     },
+     "share_0-3km": {
+      "step": -0.002161558684454758,
+      "se": 0.00203406608484571,
+      "ci95": 0.003986769526297592,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.23575443408381194,
+      "mean_before": 0.0004171359278172887,
+      "mean_after": -0.0017444227566374693
+     },
+     "share_3-7km": {
+      "step": -0.006397855600076383,
+      "se": 0.003543867781262641,
+      "ci95": 0.006945980851274776,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.053379012376262074,
+      "r1_after": 0.049513211597835984,
+      "mean_before": 0.0015687985871079863,
+      "mean_after": -0.004829057012968397
+     },
+     "share_gt7km": {
+      "step": 0.008559414284531133,
+      "se": 0.004275617165178332,
+      "ci95": 0.00838020964374953,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.22270034045137788,
+      "mean_before": -0.001985934514925245,
+      "mean_after": 0.006573479769605888
+     },
+     "water_share_0-3km": {
+      "step": 0.00870035578134178,
+      "se": 0.005765058638413251,
+      "ci95": 0.011299514931289972,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.2311202036811671,
+      "r1_after": 0.0,
+      "mean_before": -0.0034383143359502247,
+      "mean_after": 0.0052620414453915555
+     },
+     "water_share_3-7km": {
+      "step": 0.011858630021093513,
+      "se": 0.004669227525155905,
+      "ci95": 0.009151685949305573,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.17413413750394371,
+      "r1_after": 0.32263287392523027,
+      "mean_before": -0.006057255287993751,
+      "mean_after": 0.005801374733099761
+     },
+     "water_share_all_cloud_0-3km": {
+      "step": 0.007638736161467422,
+      "se": 0.005763255043992788,
+      "ci95": 0.011295979886225865,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.2331005609471555,
+      "r1_after": 0.0,
+      "mean_before": -0.0027871821891203184,
+      "mean_after": 0.004851553972347104
+     },
+     "water_share_all_cloud_3-7km": {
+      "step": 0.010619748072049956,
+      "se": 0.004260183452617655,
+      "ci95": 0.008349959567130603,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.15901101071354382,
+      "r1_after": 0.3353716542882596,
+      "mean_before": -0.005444300339829174,
+      "mean_after": 0.005175447732220782
+     }
+    },
+    "regression_ceres_on_F_op_2010-2015": {
+     "slope": 80.02635306944573,
+     "se": 15.056372862121925,
+     "ci95": 29.510490809758974,
+     "n": 72,
+     "r1_resid": 0.27749522412780264,
+     "r2": 0.4164282099170957
+    },
+    "size": {
+     "implied_ceres_change": 0.30510468280179087,
+     "implied_ci95": 0.5499764912194117,
+     "ratio_to_ceres_step": -0.86526362803588,
+     "interval_excludes_zero": false,
+     "verdict": "does not account"
+    }
+   },
+   "day": {
+    "n_lidar_cells": 617,
+    "yearly": {
+     "N_columns": {
+      "2010": 1252472.5,
+      "2011": 1123269.8333333333,
+      "2012": 1100840.6666666667,
+      "2013": 1154868.25,
+      "2014": 1143484.6666666667,
+      "2015": 1191898.5833333333,
+      "2016": 1164556.3636363635,
+      "2017": 1123226.0833333333,
+      "2018": 1203905.8333333333,
+      "2019": 1239986.5833333333,
+      "2020": 1194057.3333333333
+     },
+     "F_op": {
+      "2010": 0.6112821141980926,
+      "2011": 0.6118885161196769,
+      "2012": 0.6151802755791055,
+      "2013": 0.6284374780633216,
+      "2014": 0.6173718040502651,
+      "2015": 0.6220218980234451,
+      "2016": 0.6123650465538258,
+      "2017": 0.621284907084901,
+      "2018": 0.6211251598827484,
+      "2019": 0.6148662557014529,
+      "2020": 0.6092638181569267
+     },
+     "F_cld_proxy": {
+      "2010": 0.6224400369745121,
+      "2011": 0.6259590583883009,
+      "2012": 0.6304434367689633,
+      "2013": 0.641502299835374,
+      "2014": 0.6312970193285051,
+      "2015": 0.6339041942701215,
+      "2016": 0.6258323533278216,
+      "2017": 0.6362891127501756,
+      "2018": 0.6341118539740477,
+      "2019": 0.6266726643559247,
+      "2020": 0.6193233140419688
+     },
+     "F_tr_proxy": {
+      "2010": 0.011157922776419532,
+      "2011": 0.014070542268623995,
+      "2012": 0.015263161189857896,
+      "2013": 0.013064821772052355,
+      "2014": 0.013925215278240003,
+      "2015": 0.011882296246676383,
+      "2016": 0.013467306773995739,
+      "2017": 0.015004205665274594,
+      "2018": 0.012986694091299213,
+      "2019": 0.011806408654471889,
+      "2020": 0.010059495885042173
+     },
+     "R_op_low": {
+      "2010": 0.7096500113560548,
+      "2011": 0.7075368423601054,
+      "2012": 0.7143114064494207,
+      "2013": 0.7240262177393443,
+      "2014": 0.7128749802266799,
+      "2015": 0.7148919226891163,
+      "2016": 0.7176793761592379,
+      "2017": 0.7223149433649757,
+      "2018": 0.7153689090598236,
+      "2019": 0.7132376680569544,
+      "2020": 0.7066913638949114
+     },
+     "R_op_mid": {
+      "2010": 0.31666118136942334,
+      "2011": 0.3170691365362537,
+      "2012": 0.3202999299996124,
+      "2013": 0.3228497950945604,
+      "2014": 0.31736609085405726,
+      "2015": 0.31701455548405605,
+      "2016": 0.32771484740345636,
+      "2017": 0.32605912124552744,
+      "2018": 0.3332044728171227,
+      "2019": 0.3240184957416851,
+      "2020": 0.3239137430975677
+     },
+     "share_0-3km": {
+      "2010": 0.14073544528675908,
+      "2011": 0.13956875030538093,
+      "2012": 0.14415104142533056,
+      "2013": 0.14308841839419914,
+      "2014": 0.14156108033905732,
+      "2015": 0.14444123596751188,
+      "2016": 0.13957788228279627,
+      "2017": 0.1401341855850184,
+      "2018": 0.14078583493641314,
+      "2019": 0.13990813545895867,
+      "2020": 0.1396540746846607
+     },
+     "share_3-7km": {
+      "2010": 0.237660844465266,
+      "2011": 0.2306742311099436,
+      "2012": 0.22124042686123588,
+      "2013": 0.21795299863507892,
+      "2014": 0.22521028430388515,
+      "2015": 0.22657504555689986,
+      "2016": 0.22166713690066556,
+      "2017": 0.220471623093026,
+      "2018": 0.21796538587701453,
+      "2019": 0.22279433279549285,
+      "2020": 0.22273807716271352
+     },
+     "share_gt7km": {
+      "2010": 0.6216037102479749,
+      "2011": 0.6297570185846755,
+      "2012": 0.6346085317134336,
+      "2013": 0.6389585829707219,
+      "2014": 0.6332286353570575,
+      "2015": 0.6289837184755883,
+      "2016": 0.6387549808165381,
+      "2017": 0.6393941913219556,
+      "2018": 0.6412487791865723,
+      "2019": 0.6372975317455485,
+      "2020": 0.6376078481526258
+     },
+     "water_share_0-3km": {
+      "2010": 0.8553792623069563,
+      "2011": 0.8440419779511105,
+      "2012": 0.8496664380050971,
+      "2013": 0.8606129985369022,
+      "2014": 0.853221566991424,
+      "2015": 0.8520205520565041,
+      "2016": 0.8699294384764665,
+      "2017": 0.8664720650479053,
+      "2018": 0.8565337556143495,
+      "2019": 0.8619542410565207,
+      "2020": 0.8580528160701628
+     },
+     "water_share_3-7km": {
+      "2010": 0.18368178859385767,
+      "2011": 0.1839582334126879,
+      "2012": 0.1902815533786922,
+      "2013": 0.19330804966141027,
+      "2014": 0.18857028690219346,
+      "2015": 0.18852312136294372,
+      "2016": 0.2054299012882055,
+      "2017": 0.19299427011432693,
+      "2018": 0.2039105456468615,
+      "2019": 0.19458181866127666,
+      "2020": 0.20146805529196285
+     },
+     "water_share_all_cloud_0-3km": {
+      "2010": 0.8016570529292238,
+      "2011": 0.7906658608342054,
+      "2012": 0.8011718157772783,
+      "2013": 0.8141829737394132,
+      "2014": 0.803152319995637,
+      "2015": 0.8010092419370759,
+      "2016": 0.8196047095984782,
+      "2017": 0.815249505604673,
+      "2018": 0.8063436542735908,
+      "2019": 0.8090958964191141,
+      "2020": 0.8051858003002902
+     },
+     "water_share_all_cloud_3-7km": {
+      "2010": 0.17099825234546126,
+      "2011": 0.17066313027220645,
+      "2012": 0.1766774437919042,
+      "2013": 0.17957854434202747,
+      "2014": 0.17563257973633972,
+      "2015": 0.17535731571289834,
+      "2016": 0.19070010756534475,
+      "2017": 0.17963958994803916,
+      "2018": 0.18971977779827043,
+      "2019": 0.18042789997394837,
+      "2020": 0.18758966181792194
+     }
+    },
+    "steps": {
+     "N_columns": {
+      "step": 46167.100000000006,
+      "se": 40080.22978257886,
+      "ci95": 78557.25037385456,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.18963759022252596,
+      "mean_before": -28523.775757575775,
+      "mean_after": 17643.32424242423
+     },
+     "F_op": {
+      "step": 0.00011211318920464593,
+      "se": 0.0043148039838964295,
+      "ci95": 0.008457015808437001,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.2591295752852868,
+      "r1_after": 0.0,
+      "mean_before": 0.0021246463430433238,
+      "mean_after": 0.0022367595322479697
+     },
+     "F_cld_proxy": {
+      "step": -0.0002633246915369216,
+      "se": 0.0042294220132256645,
+      "ci95": 0.008289667145922303,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.2549496264904702,
+      "r1_after": 0.0,
+      "mean_before": 0.0027525878643086883,
+      "mean_after": 0.0024892631727717668
+     },
+     "F_tr_proxy": {
+      "step": -0.00037543788074156025,
+      "se": 0.0012801157763860818,
+      "ci95": 0.0025090269217167204,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.10795833195637197,
+      "r1_after": 0.0,
+      "mean_before": 0.0006279415212653773,
+      "mean_after": 0.0002525036405238171
+     },
+     "R_op_low": {
+      "step": 0.002245566267651272,
+      "se": 0.0038915241428653558,
+      "ci95": 0.007627387320016097,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.07635095847561826,
+      "r1_after": 0.0,
+      "mean_before": 0.0009225364955718796,
+      "mean_after": 0.0031681027632231512
+     },
+     "R_op_mid": {
+      "step": 0.008840795007737136,
+      "se": 0.004255622364889584,
+      "ci95": 0.008341019835183585,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.26762311367061575,
+      "mean_before": -0.003090397444674248,
+      "mean_after": 0.005750397563062888
+     },
+     "share_0-3km": {
+      "step": -0.0022860532928325595,
+      "se": 0.002830965005519162,
+      "ci95": 0.005548691410817558,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.16724116209288645,
+      "r1_after": 0.24671911811088026,
+      "mean_before": 0.0012073670668122272,
+      "mean_after": -0.0010786862260203324
+     },
+     "share_3-7km": {
+      "step": -0.003920150038230897,
+      "se": 0.004094358066180529,
+      "ci95": 0.008024941809713837,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.10536203856067113,
+      "r1_after": 0.12213162904542554,
+      "mean_before": -0.0001717584505399943,
+      "mean_after": -0.004091908488770891
+     },
+     "share_gt7km": {
+      "step": 0.006206203331063451,
+      "se": 0.005230640095236619,
+      "ci95": 0.010252054586663773,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.1780208865041326,
+      "r1_after": 0.19108193448368085,
+      "mean_before": -0.0010356086162722341,
+      "mean_after": 0.005170594714791217
+     },
+     "water_share_0-3km": {
+      "step": 0.009740647198050949,
+      "se": 0.0046831310367552005,
+      "ci95": 0.009178936832040192,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.14708623117117292,
+      "r1_after": 0.16297289171848892,
+      "mean_before": -0.004166563940095427,
+      "mean_after": 0.005574083257955522
+     },
+     "water_share_3-7km": {
+      "step": 0.008233962530569516,
+      "se": 0.004154006111183225,
+      "ci95": 0.008141851977919121,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.00311093844421317,
+      "mean_before": -0.0035329277407416867,
+      "mean_after": 0.004701034789827829
+     },
+     "water_share_all_cloud_0-3km": {
+      "step": 0.00819324297573736,
+      "se": 0.005024218997907418,
+      "ci95": 0.009847469235898538,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.22719450302673425,
+      "r1_after": 0.12642519539220132,
+      "mean_before": -0.0030192231076853425,
+      "mean_after": 0.005174019868052018
+     },
+     "water_share_all_cloud_3-7km": {
+      "step": 0.00768061980234408,
+      "se": 0.0039208670345291735,
+      "ci95": 0.00768489938767718,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.09542946723601511,
+      "mean_before": -0.0033570931593420875,
+      "mean_after": 0.004323526643001992
+     }
+    },
+    "regression_ceres_on_F_op_2010-2015": {
+     "slope": 64.57179785589267,
+     "se": 12.000415665291182,
+     "ci95": 23.520814703970718,
+     "n": 72,
+     "r1_resid": 0.17400715019941085,
+     "r2": 0.3702299754138256
+    },
+    "size": {
+     "implied_ceres_change": 0.007239350190301845,
+     "implied_ci95": 0.5460910821106774,
+     "ratio_to_ceres_step": -0.0205304826945319,
+     "interval_excludes_zero": false,
+     "verdict": "does not account"
+    }
+   },
+   "verdicts": {
+    "opacity": "no opacity change",
+    "size_night": "does not account",
+    "size_day": "does not account",
+    "height_phase_night": "no change",
+    "height_phase_day": "no change",
+    "height_phase_night_water_share_of_all_cloud_samples": "no change"
+   }
+  },
+  "ocean_20S-20N": {
+   "ceres_cells_1deg": 10599,
+   "ceres_yearly": {
+    "2010": 87.60161820926452,
+    "2011": 87.0627015847619,
+    "2012": 86.66358840250741,
+    "2013": 87.32988821350585,
+    "2014": 86.75589645939506,
+    "2015": 86.96486891559134,
+    "2016": 86.34861505034318,
+    "2017": 85.90363859198389,
+    "2018": 86.51240408955617,
+    "2019": 85.56555647908147,
+    "2020": 86.39955802721427
+   },
+   "ceres_step": {
+    "step": -0.9615223282784724,
+    "se": 0.35932290795233024,
+    "ci95": 0.7042728995865672,
+    "n_before": 60,
+    "n_after": 36,
+    "r1_before": 0.0,
+    "r1_after": 0.3973610792101625,
+    "mean_before": 0.30917653122457767,
+    "mean_after": -0.6523457970538947
+   },
+   "night": {
+    "n_lidar_cells": 2136,
+    "yearly": {
+     "N_columns": {
+      "2010": 4223615.666666667,
+      "2011": 3799250.8333333335,
+      "2012": 3729029.3333333335,
+      "2013": 3880123.9166666665,
+      "2014": 3834968.3333333335,
+      "2015": 3989590.0833333335,
+      "2016": 3871320.8181818184,
+      "2017": 3734232.4166666665,
+      "2018": 3997772.5833333335,
+      "2019": 4071244.1666666665,
+      "2020": 3801332.9166666665
+     },
+     "F_op": {
+      "2010": 0.2621954772925143,
+      "2011": 0.25899021526737953,
+      "2012": 0.25046320273111444,
+      "2013": 0.25856952351944146,
+      "2014": 0.25766587870212615,
+      "2015": 0.2570307873160131,
+      "2016": 0.25388416504785877,
+      "2017": 0.2527074735588662,
+      "2018": 0.25722440959039705,
+      "2019": 0.25264296167188205,
+      "2020": 0.2577252476598419
+     },
+     "F_cld_proxy": {
+      "2010": 0.3475144928443143,
+      "2011": 0.3529885803901327,
+      "2012": 0.3477016873143486,
+      "2013": 0.3515072040362918,
+      "2014": 0.347844037388868,
+      "2015": 0.34167296898058114,
+      "2016": 0.3414678754977491,
+      "2017": 0.34556403798592483,
+      "2018": 0.3434224260875401,
+      "2019": 0.33532878267939514,
+      "2020": 0.3447177441970863
+     },
+     "F_tr_proxy": {
+      "2010": 0.08531901555179992,
+      "2011": 0.09399836512275316,
+      "2012": 0.09723848458323414,
+      "2013": 0.09293768051685035,
+      "2014": 0.09017815868674184,
+      "2015": 0.08464218166456809,
+      "2016": 0.0875837104498903,
+      "2017": 0.09285656442705863,
+      "2018": 0.08619801649714308,
+      "2019": 0.08268582100751308,
+      "2020": 0.08699249653724435
+     },
+     "R_op_low": {
+      "2010": 0.45508322754156594,
+      "2011": 0.4562553622076697,
+      "2012": 0.44826141437218303,
+      "2013": 0.4555524057790005,
+      "2014": 0.4546431601427017,
+      "2015": 0.45081673126752614,
+      "2016": 0.4476387442706464,
+      "2017": 0.4472082291703474,
+      "2018": 0.4535039075280372,
+      "2019": 0.4478422989157964,
+      "2020": 0.4403988559129603
+     },
+     "R_op_mid": {
+      "2010": 0.4477661734424024,
+      "2011": 0.43928699734294857,
+      "2012": 0.43810720978139833,
+      "2013": 0.4428136672989047,
+      "2014": 0.440291631921125,
+      "2015": 0.4384765916112671,
+      "2016": 0.4404927787682498,
+      "2017": 0.4368778970755207,
+      "2018": 0.4428805283128902,
+      "2019": 0.4363988636620118,
+      "2020": 0.44399724471536145
+     },
+     "share_0-3km": {
+      "2010": 0.18335895807623484,
+      "2011": 0.1678059870088664,
+      "2012": 0.16632936510616572,
+      "2013": 0.17580317056658537,
+      "2014": 0.1730760630092731,
+      "2015": 0.16788579170391907,
+      "2016": 0.17809254683191114,
+      "2017": 0.17915620250502215,
+      "2018": 0.1752826476796745,
+      "2019": 0.17397527935212662,
+      "2020": 0.1736501503396699
+     },
+     "share_3-7km": {
+      "2010": 0.08249905829263145,
+      "2011": 0.08648357231266757,
+      "2012": 0.08641730562810533,
+      "2013": 0.08374640812727895,
+      "2014": 0.0863605578055403,
+      "2015": 0.08821170763367932,
+      "2016": 0.08360901665051029,
+      "2017": 0.08412548185823053,
+      "2018": 0.08681708215339377,
+      "2019": 0.08317424773788998,
+      "2020": 0.08221978096027793
+     },
+     "share_gt7km": {
+      "2010": 0.7341419836311337,
+      "2011": 0.745710440678466,
+      "2012": 0.747253329265729,
+      "2013": 0.7404504213061357,
+      "2014": 0.7405633791851866,
+      "2015": 0.7439025006624016,
+      "2016": 0.7382984365175786,
+      "2017": 0.7367183156367473,
+      "2018": 0.7379002701669317,
+      "2019": 0.7428504729099834,
+      "2020": 0.7441300687000522
+     },
+     "water_share_0-3km": {
+      "2010": 0.9999869439813044,
+      "2011": 0.9999948967762519,
+      "2012": 0.9999363689491102,
+      "2013": 0.9999439485723488,
+      "2014": 0.9999490320128773,
+      "2015": 0.999982106399799,
+      "2016": 0.9999907444487964,
+      "2017": 0.9999838854675575,
+      "2018": 0.9999545346626674,
+      "2019": 0.9999365143318051,
+      "2020": 0.999993333488146
+     },
+     "water_share_3-7km": {
+      "2010": 0.7394166164612227,
+      "2011": 0.7212324082941183,
+      "2012": 0.7280408478138295,
+      "2013": 0.7298294024194761,
+      "2014": 0.7334053045092256,
+      "2015": 0.7363536182292902,
+      "2016": 0.7475052456766279,
+      "2017": 0.735278628453777,
+      "2018": 0.739435282492075,
+      "2019": 0.7393262594021642,
+      "2020": 0.7478162746702464
+     },
+     "water_share_all_cloud_0-3km": {
+      "2010": 0.9910897951823302,
+      "2011": 0.9906325181986487,
+      "2012": 0.9905786151846984,
+      "2013": 0.9908890395830423,
+      "2014": 0.9905825847015551,
+      "2015": 0.9901092498842994,
+      "2016": 0.9904831681517046,
+      "2017": 0.9911413929334333,
+      "2018": 0.9906411721033347,
+      "2019": 0.9907655928272305,
+      "2020": 0.9903489599262096
+     },
+     "water_share_all_cloud_3-7km": {
+      "2010": 0.6367006146215605,
+      "2011": 0.6212845978013074,
+      "2012": 0.623916013643915,
+      "2013": 0.6249115898721749,
+      "2014": 0.6292817654873584,
+      "2015": 0.6304188762856768,
+      "2016": 0.6397167958940273,
+      "2017": 0.6296943286077409,
+      "2018": 0.6338544077207217,
+      "2019": 0.6307011132042346,
+      "2020": 0.6377646409699607
+     }
+    },
+    "steps": {
+     "N_columns": {
+      "step": 87823.8888888889,
+      "se": 129101.78700341395,
+      "ci95": 253039.50252669133,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.16807718316708387,
+      "mean_before": -54950.49545454549,
+      "mean_after": 32873.39343434341
+     },
+     "F_op": {
+      "step": -0.0023523065668331553,
+      "se": 0.002604272694891337,
+      "ci95": 0.005104374481987021,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.3592161106728806,
+      "mean_before": 0.0003835106714901624,
+      "mean_after": -0.0019687958953429926
+     },
+     "F_cld_proxy": {
+      "step": -0.006904480037757737,
+      "se": 0.0036303031808056505,
+      "ci95": 0.007115394234379075,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.3668554430078186,
+      "mean_before": 0.0030306428233844063,
+      "mean_after": -0.0038738372143733314
+     },
+     "F_tr_proxy": {
+      "step": -0.0045521734709245846,
+      "se": 0.002856308546632596,
+      "ci95": 0.005598364751399888,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.09051845330162907,
+      "r1_after": 0.15693198671592962,
+      "mean_before": 0.002647132151894252,
+      "mean_after": -0.0019050413190303326
+     },
+     "R_op_low": {
+      "step": -0.003587669549089186,
+      "se": 0.0025246575180493426,
+      "ci95": 0.004948328735376711,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.1579131265679931,
+      "r1_after": 0.2766645324694347,
+      "mean_before": 0.002630493657489022,
+      "mean_after": -0.000957175891600164
+     },
+     "R_op_mid": {
+      "step": -0.0010761232409878525,
+      "se": 0.002629413687606113,
+      "ci95": 0.005153650827707981,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.07345691993418826,
+      "mean_before": -0.0009252068369989902,
+      "mean_after": -0.0020013300779868426
+     },
+     "share_0-3km": {
+      "step": 0.00595796769997913,
+      "se": 0.0019214415009259117,
+      "ci95": 0.003766025341814787,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.29252776346008247,
+      "r1_after": 0.18544108889824298,
+      "mean_before": -0.0037325751502601968,
+      "mean_after": 0.0022253925497189328
+     },
+     "share_3-7km": {
+      "step": -0.0015383063849495366,
+      "se": 0.0009163103392622159,
+      "ci95": 0.0017959682649539431,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.1331673800340503,
+      "r1_after": 0.047162816127408067,
+      "mean_before": 0.0013014193742335648,
+      "mean_after": -0.00023688701071597175
+     },
+     "share_gt7km": {
+      "step": -0.00441966131502959,
+      "se": 0.0019146777551626477,
+      "ci95": 0.0037527684001187893,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.017094643156500663,
+      "r1_after": 0.11975827632546898,
+      "mean_before": 0.002431155776026626,
+      "mean_after": -0.001988505539002964
+     },
+     "water_share_0-3km": {
+      "step": -2.9590547341202318e-06,
+      "se": 2.292802827091357e-05,
+      "ci95": 4.493893541099059e-05,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.0,
+      "mean_before": -6.665245376095511e-06,
+      "mean_after": -9.624300110215743e-06
+     },
+     "water_share_3-7km": {
+      "step": 0.008241073862817423,
+      "se": 0.0034214700785721052,
+      "ci95": 0.0067060813540013265,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.08209587719864812,
+      "r1_after": 0.08355595874080629,
+      "mean_before": -0.006279441527701936,
+      "mean_after": 0.001961632335115488
+     },
+     "water_share_all_cloud_0-3km": {
+      "step": 0.0002909844442173774,
+      "se": 0.00017399004254442253,
+      "ci95": 0.00034102048338706815,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.0,
+      "mean_before": -9.895923533797904e-05,
+      "mean_after": 0.00019202520887939833
+     },
+     "water_share_all_cloud_3-7km": {
+      "step": 0.005454047892812597,
+      "se": 0.0028896986123235005,
+      "ci95": 0.005663809280154061,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.011300335290517959,
+      "r1_after": 0.0,
+      "mean_before": -0.004734657916036907,
+      "mean_after": 0.0007193899767756905
+     }
+    },
+    "regression_ceres_on_F_op_2010-2015": {
+     "slope": 112.17775626877216,
+     "se": 12.041243629998526,
+     "ci95": 23.60083751479711,
+     "n": 72,
+     "r1_resid": 0.2346326076106784,
+     "r2": 0.6666720714712501
+    },
+    "size": {
+     "implied_ceres_change": -0.2638764727236419,
+     "implied_ci95": 0.5752822892618712,
+     "ratio_to_ceres_step": 0.2744361362841061,
+     "interval_excludes_zero": false,
+     "verdict": "does not account"
+    }
+   },
+   "day": {
+    "n_lidar_cells": 2136,
+    "yearly": {
+     "N_columns": {
+      "2010": 4173344.5833333335,
+      "2011": 3749002.1666666665,
+      "2012": 3675624.75,
+      "2013": 3833930.25,
+      "2014": 3779901.5833333335,
+      "2015": 3958875.0,
+      "2016": 3853159.3636363638,
+      "2017": 3729322.3333333335,
+      "2018": 3970938.1666666665,
+      "2019": 4062317.3333333335,
+      "2020": 3744751.9166666665
+     },
+     "F_op": {
+      "2010": 0.31320182698549376,
+      "2011": 0.31114864499920764,
+      "2012": 0.30392701711531556,
+      "2013": 0.3147949965465458,
+      "2014": 0.312077954650606,
+      "2015": 0.3132852830410645,
+      "2016": 0.30737046411160107,
+      "2017": 0.30281644838183447,
+      "2018": 0.3118043160809206,
+      "2019": 0.30427034865942076,
+      "2020": 0.3120682845314998
+     },
+     "F_cld_proxy": {
+      "2010": 0.3313364312153822,
+      "2011": 0.3335092860328694,
+      "2012": 0.3271925497253061,
+      "2013": 0.33413574982634614,
+      "2014": 0.33192758598498634,
+      "2015": 0.3297051861206526,
+      "2016": 0.32569887913838663,
+      "2017": 0.32318028182366176,
+      "2018": 0.32986634325725084,
+      "2019": 0.3216708079549715,
+      "2020": 0.32983581454552774
+     },
+     "F_tr_proxy": {
+      "2010": 0.01813460422988851,
+      "2011": 0.022360641033661696,
+      "2012": 0.023265532609990525,
+      "2013": 0.01934075327980028,
+      "2014": 0.01984963133438034,
+      "2015": 0.01641990307958806,
+      "2016": 0.0183284150267856,
+      "2017": 0.020363833441827288,
+      "2018": 0.018062027176330212,
+      "2019": 0.017400459295550747,
+      "2020": 0.017767530014027904
+     },
+     "R_op_low": {
+      "2010": 0.6643441674080023,
+      "2011": 0.6680810134857782,
+      "2012": 0.6595088355636453,
+      "2013": 0.6735507750303169,
+      "2014": 0.6703439534782154,
+      "2015": 0.6683980922785228,
+      "2016": 0.6623364728691346,
+      "2017": 0.6603894165730079,
+      "2018": 0.6661724791827489,
+      "2019": 0.6624734108599082,
+      "2020": 0.6559324997040213
+     },
+     "R_op_mid": {
+      "2010": 0.6473194530021474,
+      "2011": 0.6415857687757948,
+      "2012": 0.6357719558511891,
+      "2013": 0.6457450222099189,
+      "2014": 0.6428366684993642,
+      "2015": 0.6460834896138224,
+      "2016": 0.6497337730917008,
+      "2017": 0.6393385149910286,
+      "2018": 0.644736581439215,
+      "2019": 0.6434855478036859,
+      "2020": 0.6475025352051486
+     },
+     "share_0-3km": {
+      "2010": 0.20769978572743444,
+      "2011": 0.19146567443033222,
+      "2012": 0.18631672328358406,
+      "2013": 0.2037653517650472,
+      "2014": 0.1971423003920841,
+      "2015": 0.1952356057784048,
+      "2016": 0.20448591815080208,
+      "2017": 0.19907994742863244,
+      "2018": 0.1966080226435787,
+      "2019": 0.19209754127255682,
+      "2020": 0.18678881566542413
+     },
+     "share_3-7km": {
+      "2010": 0.06979649028013188,
+      "2011": 0.07225690104263731,
+      "2012": 0.07020815608242734,
+      "2013": 0.07108936650108165,
+      "2014": 0.07175502404469268,
+      "2015": 0.07529965678006521,
+      "2016": 0.0728203896552028,
+      "2017": 0.0702486390259938,
+      "2018": 0.07288425442350242,
+      "2019": 0.06962883654077588,
+      "2020": 0.0700257974320045
+     },
+     "share_gt7km": {
+      "2010": 0.7225037239924337,
+      "2011": 0.7362774245270304,
+      "2012": 0.7434751206339886,
+      "2013": 0.7251452817338712,
+      "2014": 0.7311026755632232,
+      "2015": 0.7294647374415301,
+      "2016": 0.7226936921939952,
+      "2017": 0.7306714135453737,
+      "2018": 0.7305077229329188,
+      "2019": 0.7382736221866674,
+      "2020": 0.7431853869025713
+     },
+     "water_share_0-3km": {
+      "2010": 0.9999991226460562,
+      "2011": 0.999999196804203,
+      "2012": 0.999996302635875,
+      "2013": 0.9999997011655014,
+      "2014": 0.9999992108013879,
+      "2015": 0.9999999636396613,
+      "2016": 0.999996683371487,
+      "2017": 0.999999094761031,
+      "2018": 0.9999998529999873,
+      "2019": 0.9999996135095949,
+      "2020": 0.9999985541242064
+     },
+     "water_share_3-7km": {
+      "2010": 0.8100732159789276,
+      "2011": 0.7963171337564011,
+      "2012": 0.7905439020066444,
+      "2013": 0.7956853508217699,
+      "2014": 0.8031061163346753,
+      "2015": 0.8051047324501427,
+      "2016": 0.8130368822776464,
+      "2017": 0.801260091995791,
+      "2018": 0.8027242299514853,
+      "2019": 0.8069489714223154,
+      "2020": 0.8074013324194116
+     },
+     "water_share_all_cloud_0-3km": {
+      "2010": 0.978303335738072,
+      "2011": 0.9766077995701529,
+      "2012": 0.9744496425298089,
+      "2013": 0.9742771361377195,
+      "2014": 0.97472929627564,
+      "2015": 0.971815034115545,
+      "2016": 0.9737179940298233,
+      "2017": 0.9742991279028478,
+      "2018": 0.972650955448589,
+      "2019": 0.9742648141400352,
+      "2020": 0.9725098163786994
+     },
+     "water_share_all_cloud_3-7km": {
+      "2010": 0.7201967918517292,
+      "2011": 0.7063675694876043,
+      "2012": 0.6985238501566805,
+      "2013": 0.7047111537010023,
+      "2014": 0.7107223116835418,
+      "2015": 0.7121934675645178,
+      "2016": 0.7205224906540951,
+      "2017": 0.7096467271092887,
+      "2018": 0.7102567717994778,
+      "2019": 0.7114971367649096,
+      "2020": 0.712884024621014
+     }
+    },
+    "steps": {
+     "N_columns": {
+      "step": 121392.52777777777,
+      "se": 129379.10405596852,
+      "ci95": 253583.0439496983,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.17974788222430504,
+      "mean_before": -65508.41818181824,
+      "mean_after": 55884.109595959526
+     },
+     "F_op": {
+      "step": -0.004749741563155965,
+      "se": 0.003039099385711444,
+      "ci95": 0.005956634795994431,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.4723141005458375,
+      "mean_before": 0.0015072707529847481,
+      "mean_after": -0.003242470810171216
+     },
+     "F_cld_proxy": {
+      "step": -0.00638826052607073,
+      "se": 0.0028495418900882172,
+      "ci95": 0.005585102104572906,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.45835210068896526,
+      "mean_before": 0.0025398553821143976,
+      "mean_after": -0.003848405143956332
+     },
+     "F_tr_proxy": {
+      "step": -0.0016385189629147642,
+      "se": 0.001227608918986918,
+      "ci95": 0.0024061134812143592,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.2695689670655498,
+      "r1_after": 0.22417067468638904,
+      "mean_before": 0.0010325846291296401,
+      "mean_after": -0.000605934333785124
+     },
+     "R_op_low": {
+      "step": -0.004964765095407354,
+      "se": 0.002704330021562459,
+      "ci95": 0.00530048684226242,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.10878419260320422,
+      "r1_after": 0.4542702787131123,
+      "mean_before": 0.00347915605803125,
+      "mean_after": -0.001485609037376104
+     },
+     "R_op_mid": {
+      "step": 0.00011563375462528584,
+      "se": 0.002145886681635342,
+      "ci95": 0.00420593789600527,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.0,
+      "mean_before": -0.0016316561179132716,
+      "mean_after": -0.0015160223632879857
+     },
+     "share_0-3km": {
+      "step": 0.0011433726516988617,
+      "se": 0.0033937140295387806,
+      "ci95": 0.00665167949789601,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.46140038687843526,
+      "r1_after": 0.3717504213257032,
+      "mean_before": -0.0014951938711101926,
+      "mean_after": -0.0003518212194113308
+     },
+     "share_3-7km": {
+      "step": -0.0012012442267568045,
+      "se": 0.0010051265729001762,
+      "ci95": 0.001970048082884345,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.11614161653072322,
+      "r1_after": 0.028598898274627173,
+      "mean_before": 0.0006150545979363416,
+      "mean_after": -0.0005861896288204628
+     },
+     "share_gt7km": {
+      "step": 5.787157505794834e-05,
+      "se": 0.003560463672409568,
+      "ci95": 0.006978508797922753,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.3798933244215052,
+      "r1_after": 0.23390214815011892,
+      "mean_before": 0.0008801392731738559,
+      "mean_after": 0.0009380108482318042
+     },
+     "water_share_0-3km": {
+      "step": 6.45414212017507e-07,
+      "se": 7.93904542861788e-07,
+      "ci95": 1.5560529040091046e-06,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.0,
+      "r1_after": 0.0,
+      "mean_before": 1.2346560877377992e-08,
+      "mean_after": 6.57760772894885e-07
+     },
+     "water_share_3-7km": {
+      "step": 0.005492984049270579,
+      "se": 0.003135853421750984,
+      "ci95": 0.006146272706631929,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.23085149579079378,
+      "r1_after": 0.10434507422312699,
+      "mean_before": -0.004744789324065269,
+      "mean_after": 0.0007481947252053108
+     },
+     "water_share_all_cloud_0-3km": {
+      "step": -0.0006374825619493041,
+      "se": 0.0007622618947794237,
+      "ci95": 0.0014940333137676703,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.6056402258067975,
+      "r1_after": 0.3269012402822895,
+      "mean_before": 6.59583973716571e-05,
+      "mean_after": -0.000571524164577647
+     },
+     "water_share_all_cloud_3-7km": {
+      "step": 0.00396320803922255,
+      "se": 0.0031042963680117442,
+      "ci95": 0.0060844208813030185,
+      "n_before": 60,
+      "n_after": 36,
+      "r1_before": 0.170065302963583,
+      "r1_after": 0.0,
+      "mean_before": -0.004187740061790929,
+      "mean_after": -0.00022453202256837878
+     }
+    },
+    "regression_ceres_on_F_op_2010-2015": {
+     "slope": 111.52336157504357,
+     "se": 10.595987484692499,
+     "ci95": 20.768135469997297,
+     "n": 72,
+     "r1_resid": 0.23902511877528282,
+     "r2": 0.7204111505255656
+    },
+    "size": {
+     "implied_ceres_change": -0.5297071457358553,
+     "implied_ci95": 0.6715878315571792,
+     "ratio_to_ceres_step": 0.5509046749691741,
+     "interval_excludes_zero": false,
+     "verdict": "does not account"
+    }
+   },
+   "verdicts": {
+    "opacity": "no opacity change",
+    "size_night": "does not account",
+    "size_day": "does not account",
+    "height_phase_night": "no change",
+    "height_phase_day": "no change",
+    "height_phase_night_water_share_of_all_cloud_samples": "no change"
+   }
+  }
+ },
+ "granules": {
+  "night": {
+   "2010-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:50:11Z",
+    "sha256": "604adfe2355a846202e7889057422de9acd23fe8d9ff916d642732e341cb287a",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-01N.hdf"
+   },
+   "2010-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:49:46Z",
+    "sha256": "5a44bba61650392bc0229a80b4fba2f3b1c7febc7dd746bf6b370e695b175c04",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-02N.hdf"
+   },
+   "2010-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:50:19Z",
+    "sha256": "8f66866fcc5f95d6ba6ef77ece64e1b4a3262d0ad725328fae27ae6a05af323d",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-03N.hdf"
+   },
+   "2010-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:49:39Z",
+    "sha256": "7476b8aa1459fae3bdb152e564f314d7ac4cc7aea148425350f6d65a0ba804fa",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-04N.hdf"
+   },
+   "2010-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:49:56Z",
+    "sha256": "e76bbd02ff1063200216bbd459c0de2155e35a23e45d6e968e4aee3196669a4d",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-05N.hdf"
+   },
+   "2010-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:50:44Z",
+    "sha256": "486f09fe9656e3ed1e74fe7b2f5ab0d0133d914d54c066438ee4bd61e8f4eaad",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-06N.hdf"
+   },
+   "2010-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:50:17Z",
+    "sha256": "19bb5c2891d922d52d349e0d188ea30e0631e11f64516edbd17e43363afbaecc",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-07N.hdf"
+   },
+   "2010-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:50:28Z",
+    "sha256": "a74a857b58ade487b5791205ee869509de19f280f2bba330e3129d8aaad77b99",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-08N.hdf"
+   },
+   "2010-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:51:22Z",
+    "sha256": "5164a5ce8b4f4248334df2618ca79a4c643a547b1d374ac997aaaf9effcc6028",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-09N.hdf"
+   },
+   "2010-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:51:21Z",
+    "sha256": "cf84437b6466b510ced6ab26826cfc0d77e059085c961e57840f6677caeac6b1",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-10N.hdf"
+   },
+   "2010-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:50:49Z",
+    "sha256": "da84596c762289c333db11490f690d75542a392b6e1ed1e2bb70d7906ed1dfac",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-11N.hdf"
+   },
+   "2010-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:51:00Z",
+    "sha256": "8b49e58dda200e35aae1705e5e191d6c2e46685bd4c6e483928c5c1ac5b18ccb",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-12N.hdf"
+   },
+   "2011-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:51:26Z",
+    "sha256": "2cf73135a0541da577d8b34871af3a04d0f3390d5bfca96db0d1e5d83cefe131",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-01N.hdf"
+   },
+   "2011-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:51:32Z",
+    "sha256": "d866175876858b4be495c83033b4eb9f4bd4677eedb3af2a43aa6eb84ff2da6d",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-02N.hdf"
+   },
+   "2011-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:51:44Z",
+    "sha256": "46b5ae0e4e52132aebdf53504b64b7709f24bf85672ef772b6b77fda8771548c",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-03N.hdf"
+   },
+   "2011-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:51:57Z",
+    "sha256": "36b3da5d19771cb8cc27ce0aaa49a7595c0394f6f81d12b3e495766b0572faf3",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-04N.hdf"
+   },
+   "2011-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:52:01Z",
+    "sha256": "8f2f5b02a1bf7bc43bdc9e5ec2043a84a035282f4c83db111ad972c9244f63b0",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-05N.hdf"
+   },
+   "2011-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:52:09Z",
+    "sha256": "88607313e842867f2b1c6fdc31be46d75037728cc274b39e5560c5030e08028b",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-06N.hdf"
+   },
+   "2011-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:52:20Z",
+    "sha256": "9c84961abf3927f9500bdf77e12c1d6aa233a12139cd713c2e9e606c225196c0",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-07N.hdf"
+   },
+   "2011-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:52:31Z",
+    "sha256": "a19e206e7ea18e3b81326978abec48a8ae7a1e45ffa4e020e5b36569084291b1",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-08N.hdf"
+   },
+   "2011-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:53:31Z",
+    "sha256": "152ed65cfaa2c5d9a9a3a7b4c6dd7e35a7518541f990716912fdab2fd0cb54bb",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-09N.hdf"
+   },
+   "2011-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:52:34Z",
+    "sha256": "63435a828d116dfd3d357b277fbdc52be2b14ff586990c5fe92ea25530f68cd2",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-10N.hdf"
+   },
+   "2011-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:53:15Z",
+    "sha256": "ea8037cf027332570ad22c754ec7d6ceece95ab25ff860545cfeaf1f9d847dd5",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-11N.hdf"
+   },
+   "2011-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:52:52Z",
+    "sha256": "8a736bb7415223de0addbe7b811ed11f5a0d74e37ac201b2cb933237cf1998e7",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-12N.hdf"
+   },
+   "2012-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:52:57Z",
+    "sha256": "7baac3c7f7ff3e43cc047df66f3642a35e9bbee364ad490441a60a9b7aa3ea76",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-01N.hdf"
+   },
+   "2012-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:53:28Z",
+    "sha256": "20673ba43c43250dec746e8fc1544954d4fb2025c63cb5a7e24c8f1296e07ef9",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-02N.hdf"
+   },
+   "2012-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:53:24Z",
+    "sha256": "9aa82fd794853a95dd4f248d3f773b86c938393f209ac0d6be89afd8cf7e0086",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-03N.hdf"
+   },
+   "2012-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:54:07Z",
+    "sha256": "1ccc687f5ea69271639b31fd2476d01ab3af84aa7027bd380be23d5e2c19bb72",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-04N.hdf"
+   },
+   "2012-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:53:48Z",
+    "sha256": "748f02b8414f22c94afae3ca329bb626691f25a7e156303be845a71b50f6db09",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-05N.hdf"
+   },
+   "2012-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:53:53Z",
+    "sha256": "c525803c6e6aa1124fc4711a5a6041c886286be7ec91d3837cf93873517be3c9",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-06N.hdf"
+   },
+   "2012-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:55:04Z",
+    "sha256": "8ecac2adf5dbd699d907de5f7ea6b78445ad95a4df57b106092dd079495031aa",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-07N.hdf"
+   },
+   "2012-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:54:57Z",
+    "sha256": "ec4b9eccfc5e919356ad779486ba8769f9e9011f3235156f24f0c686c61a67e2",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-08N.hdf"
+   },
+   "2012-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:54:18Z",
+    "sha256": "93f1b280552eebb1b8fa187f5214dfce5b77ada258fc2e5e8b5d549f2a4d7ac0",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-09N.hdf"
+   },
+   "2012-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:55:10Z",
+    "sha256": "7109af13c5c5792187f7d317baa08f298077073acf96ddedb22946dc32c93ce4",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-10N.hdf"
+   },
+   "2012-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:54:44Z",
+    "sha256": "65fac8c70f23a7d5b90327447f3a4cf6c9c9579132d475cf3e24c7c0b7ef38a4",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-11N.hdf"
+   },
+   "2012-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:55:14Z",
+    "sha256": "f9581b641bab71e923a4cc9137fdeeeffe29a1b9d33d6538492ae95dca4ee5ff",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-12N.hdf"
+   },
+   "2013-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:55:50Z",
+    "sha256": "260c25bb7eef44c6c78e8555279e8151264878b1736e92277d7450cda5076018",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-01N.hdf"
+   },
+   "2013-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:55:29Z",
+    "sha256": "57e68fc760272e2917d3f3ca96972b5ad207eef1c55c78e7cc60f551a6af1141",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-02N.hdf"
+   },
+   "2013-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:55:44Z",
+    "sha256": "39eb4a425ae387418e64ad1030ee6995e9928849ad9abd8f40c3bf799a8f2e14",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-03N.hdf"
+   },
+   "2013-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:55:50Z",
+    "sha256": "dd5219b2ddc99cc32827e042a97151e76432ddf6bd237080e3a9366c842fbd88",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-04N.hdf"
+   },
+   "2013-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:56:43Z",
+    "sha256": "eb3ae9a66771191c7f28e5a6301fe13f22a0054bff87ed141d1d7e965c0164c8",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-05N.hdf"
+   },
+   "2013-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:56:00Z",
+    "sha256": "8ebccdc7783c8e485f99e831e8c3d3397989da5b41e0130716bb342e3ed9b7bc",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-06N.hdf"
+   },
+   "2013-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:56:35Z",
+    "sha256": "7a8c591c2d3b5a49d8989f30b02fcd4ea9c895e18e2602d01ff3608cacb307d5",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-07N.hdf"
+   },
+   "2013-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:56:31Z",
+    "sha256": "9df21a2aaa9b8532a83a5496234053c9ef63ce9b8a88d919923e3af08aab9e2f",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-08N.hdf"
+   },
+   "2013-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:56:19Z",
+    "sha256": "08bb81cb69cae8aa70ec649231f532548a04def3f896385c969ec8e013885688",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-09N.hdf"
+   },
+   "2013-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:57:01Z",
+    "sha256": "b328a97e26cce1c7e06ce635cc4dd06bcefc8c4bbae0de709a44242faab4a33e",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-10N.hdf"
+   },
+   "2013-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:56:55Z",
+    "sha256": "ba3c4c3697df8a45ab62477a4f201f2287c9bd6e2031be4ab7f37e25d51d20eb",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-11N.hdf"
+   },
+   "2013-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:57:07Z",
+    "sha256": "60516f3fc374ec0017cb7d5e996be3cf052d5f4006cb24b5e05607974e36c645",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-12N.hdf"
+   },
+   "2014-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:58:16Z",
+    "sha256": "f7b9a597171e50af59d733a72e123e1beb62a974629ed1506323dd1700eb6d73",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-01N.hdf"
+   },
+   "2014-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:57:15Z",
+    "sha256": "f0a7566bb33619990dd30d905deea5d5b0adb35c8210efd6fae8f6949d0a7a14",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-02N.hdf"
+   },
+   "2014-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:57:45Z",
+    "sha256": "c4464984162099fa114c81f40859e1ff0892828cbdf0b40e1183768226b12dda",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-03N.hdf"
+   },
+   "2014-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:58:01Z",
+    "sha256": "492b35cf122faa4ef7ee96d1dbcdf9974114fce0c256c550c61fe31422ce0067",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-04N.hdf"
+   },
+   "2014-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:57:34Z",
+    "sha256": "05033f59f5ea2a46e9115d45464dd9fe106eaccf3ce631a98f69cc04b0f9f44d",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-05N.hdf"
+   },
+   "2014-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:57:57Z",
+    "sha256": "0c5ff38448511d0048acb116a264657f6f1492c65d92e2010f7aae8c207abf59",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-06N.hdf"
+   },
+   "2014-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:58:18Z",
+    "sha256": "9564adc4e37caa47db791beb18ee9769ed1320bb2b981b8463969696b738d6b4",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-07N.hdf"
+   },
+   "2014-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:00:31Z",
+    "sha256": "d2a039c7c754a33157c6ccecb552d91cd8761f792955e61732d268475fed94a2",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-08N.hdf"
+   },
+   "2014-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:58:52Z",
+    "sha256": "fc0fa565d19c2b66171c8075fc7f4e70e99ac243afcf1a7aea6cabeb622c340a",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-09N.hdf"
+   },
+   "2014-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:58:31Z",
+    "sha256": "1d76ed1f98a83abb64d254ad1e7882ddbb45ea07592ffbd2dc1eb759a84e13f4",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-10N.hdf"
+   },
+   "2014-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:58:49Z",
+    "sha256": "ea73c2b5f216b38c3dc7110e9795f663a3d8f6693d3c1cb4768d9c900cb8e1bb",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-11N.hdf"
+   },
+   "2014-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:59:36Z",
+    "sha256": "3d056644a081a6b0b1ed91782fa521c7c7be43d29020037318e35affcea3378b",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-12N.hdf"
+   },
+   "2015-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:59:05Z",
+    "sha256": "c8cc357068087dc661858b8f3460ace19b3a04a5cbb113e845e87e8edf030501",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-01N.hdf"
+   },
+   "2015-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:59:16Z",
+    "sha256": "ec2df2b866524c07b7be338d375fc64df7408c6939670946da84e76ea8919a08",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-02N.hdf"
+   },
+   "2015-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:59:29Z",
+    "sha256": "dab2f59ff86f5bf8e0ea10b24bc51c6c0f89c857c77e7086580def9b05a6b917",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-03N.hdf"
+   },
+   "2015-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:59:34Z",
+    "sha256": "ca132b55741cf634b50e2e9605dd363661036e115f99659b7791fff363d8307e",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-04N.hdf"
+   },
+   "2015-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:59:52Z",
+    "sha256": "1b3627eb59ac43e2391a6ec2afd4431f913cbbe833952992d79c8bd8f2fc53e7",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-05N.hdf"
+   },
+   "2015-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T15:59:53Z",
+    "sha256": "025c8b908ed1b19849e5704377d137f362461da4d251f41a4cb0474b6f594947",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-06N.hdf"
+   },
+   "2015-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:00:16Z",
+    "sha256": "ee204ea0f76a7b17a26813e04353a5d51184e109d670007b18fe02577c689bf2",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-07N.hdf"
+   },
+   "2015-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:00:20Z",
+    "sha256": "6e6019997745166964aa173551694bd8f4d134b4e1edb11902cf4d99f6899eca",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-08N.hdf"
+   },
+   "2015-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:00:25Z",
+    "sha256": "bb2f7e6c0c1d22333cea1a94e2f74026df8fa8540e4ccdf337a83e8997c4850d",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-09N.hdf"
+   },
+   "2015-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:00:32Z",
+    "sha256": "f250cc8abd701915ff29ebfcee5445426f889d38760d1709f4217d6e5fad4c92",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-10N.hdf"
+   },
+   "2015-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:01:10Z",
+    "sha256": "90b842fb14ca0dde7ee35ad7c9fae9cf9ce57e2e4b282e2fd6fd99122367c1e6",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-11N.hdf"
+   },
+   "2015-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:00:48Z",
+    "sha256": "36e5b4b28c591246970f591202b2298b3c3086f9f19b79851ac34d033688c529",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-12N.hdf"
+   },
+   "2016-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:00:59Z",
+    "sha256": "034354ac48850cce3acd6e6cafd9c1e7b4b13888696483231ac399d742140661",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-01N.hdf"
+   },
+   "2016-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:01:23Z",
+    "sha256": "ad83ca1fd641d1dabfb2b95c8c2de6957d314a4707a0e9522768968e04adc8fb",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-03N.hdf"
+   },
+   "2016-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:01:12Z",
+    "sha256": "756aa521ea50caf07d4c1e6b5458002a8b4c5677f6c4645c3adff20e2d6fd1dc",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-04N.hdf"
+   },
+   "2016-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:01:36Z",
+    "sha256": "7bc7c49f9d0bb42aa395ac52c391ae3c39b445c9052feea92fe97c863e50b1e6",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-05N.hdf"
+   },
+   "2016-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:01:37Z",
+    "sha256": "45d2f16760d89f06615be3ebb64bd88f152aba252c5afafed51cceea6b37878b",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-06N.hdf"
+   },
+   "2016-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:01:58Z",
+    "sha256": "72108f5a240e0d4c2e655969216868380f6619008d9f3e2711b3a445363a04a3",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-07N.hdf"
+   },
+   "2016-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:02:24Z",
+    "sha256": "f5321fa0030d27fd275d4e74a48f66a2063d9f00570b6b3477ba3e2599185609",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-08N.hdf"
+   },
+   "2016-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:01:58Z",
+    "sha256": "1d966d3575927711ce87fa53ad0660c40712279d2cf2b8b42323fdacc0b3d6e7",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-09N.hdf"
+   },
+   "2016-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:02:33Z",
+    "sha256": "875168c2a7bce49e16ecd0388a7be8a64fff097270390f4695597b022a95a2a8",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-10N.hdf"
+   },
+   "2016-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:02:25Z",
+    "sha256": "744fca90cef7d84b9076406e019fa8b8c47543eaa4ec043a0d224d6259075547",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-11N.hdf"
+   },
+   "2016-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:02:27Z",
+    "sha256": "89b12ac08c77ee5d13adbf1982476e9b69e297eb3d678658d8113d520be1ff88",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-12N.hdf"
+   },
+   "2017-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:02:40Z",
+    "sha256": "c57304b460c5b03d9260607677b8afb84c15bca3459fc7b657da4529ad064a70",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-01N.hdf"
+   },
+   "2017-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:03:04Z",
+    "sha256": "57767754db020de4c1c1be7dbfbc2580c7847639584d7b2cce3d80d58cbab5b7",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-02N.hdf"
+   },
+   "2017-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:03:28Z",
+    "sha256": "6565d141beadf7e825aa28ce920c809ea61fabbde6c43323fc828c5dfe875343",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-03N.hdf"
+   },
+   "2017-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:04:47Z",
+    "sha256": "66fc2e48ebfe2df41be7a9e22a530b601103f1bbc1b08f73cdb55270c873780a",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-04N.hdf"
+   },
+   "2017-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:03:02Z",
+    "sha256": "33b90a495a7b8f57ce877b0a3794b3a885015d6acb98c43552fc08fbf99e79cb",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-05N.hdf"
+   },
+   "2017-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:03:26Z",
+    "sha256": "316e804d44c0cee841043e0b234775440a41becfa633a0ed851f54d37db4cf7d",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-06N.hdf"
+   },
+   "2017-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:03:33Z",
+    "sha256": "9fd9854422830bf68482ecb3c393fbfb1d5e738cc1911a70334198baf39335d6",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-07N.hdf"
+   },
+   "2017-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:03:41Z",
+    "sha256": "b78823cb6be91df894ef87fce6d8f4ccc73aa8c5b81fb2ce2d0c642bae58c885",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-08N.hdf"
+   },
+   "2017-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:04:14Z",
+    "sha256": "d55ea54eebd5cbffe2a2791348fe2ab241439aea8dd00fedb10cca20bad88d2b",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-09N.hdf"
+   },
+   "2017-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:03:51Z",
+    "sha256": "736096390e2f0611209ca2f340decea1346e2a7692a3be22ece64f7cf80c58c5",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-10N.hdf"
+   },
+   "2017-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:04:00Z",
+    "sha256": "621ff2f2354406a5fa7257a97afcdc6d6f724bee1a2c2dc468b2ecb62fd30303",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-11N.hdf"
+   },
+   "2017-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:06:51Z",
+    "sha256": "beffe4c4528d5f77ff151b1137d4fa88f1bd7b968be79ddf6867d1ca95ddceb1",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-12N.hdf"
+   },
+   "2018-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:04:18Z",
+    "sha256": "1518db4fc0999a2ea9d70fccd1072a1f94c15fd2effe3f5367fce4d63e46997e",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-01N.hdf"
+   },
+   "2018-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:04:34Z",
+    "sha256": "1194f1e982c230920fd827065a315076afcd1192b5e07bd9fa5315c8857fe90b",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-02N.hdf"
+   },
+   "2018-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:04:37Z",
+    "sha256": "963b5031724e9c2f760ba60757a9f26caeb9c020c416c1dbede3b29292f49a70",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-03N.hdf"
+   },
+   "2018-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:04:49Z",
+    "sha256": "b1026818d41b60550f8f103b07d06e411dbdf0d10177bd983960ce8586fc0513",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-04N.hdf"
+   },
+   "2018-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:05:19Z",
+    "sha256": "11f8ca2c0cdf8615a39596c196fe1d9b62b28bf0495afcebb2ab6287d01da711",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-05N.hdf"
+   },
+   "2018-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:05:04Z",
+    "sha256": "223048400980748aeb9ad1862608894be3d70d29cfb5b6b7cec99971365c8224",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-06N.hdf"
+   },
+   "2018-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:05:26Z",
+    "sha256": "619c2577cfff3bf62b2a3c588ae1d84bf6d4af2c11aa6147ad889073cb110f32",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-07N.hdf"
+   },
+   "2018-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:05:26Z",
+    "sha256": "a05a1202c170c41b14a87a814b6ea71dbb7672f406524bcb743d5618be852466",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-08N.hdf"
+   },
+   "2018-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:05:39Z",
+    "sha256": "58371655ee69ad88341c3b79a128d5fdbefaf510b95584c9df2c5dbe2883beb6",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-09N.hdf"
+   },
+   "2018-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:05:46Z",
+    "sha256": "0b53aee7c46a16bcd7c3d7aca0b478f779a884fa285e5ee56945dc1a10451ad5",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-10N.hdf"
+   },
+   "2018-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:06:12Z",
+    "sha256": "35887618767dea15cffd7d6d3af26bdb82d73cd54c1b5a5c572505b4b352356a",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-11N.hdf"
+   },
+   "2018-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:05:59Z",
+    "sha256": "22d61226203771b776f7838cf9dc6aac4ad4d4435018d1ae2698869089c383c0",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-12N.hdf"
+   },
+   "2019-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:06:09Z",
+    "sha256": "426e1863805e42208b8f92cff6087ac43ada65675a52027d032ef58333c635b8",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-01N.hdf"
+   },
+   "2019-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:06:24Z",
+    "sha256": "1f610303c19b5732ec724f001f50e09aa03cfc8fee85049bfba6af4ad9c340b6",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-02N.hdf"
+   },
+   "2019-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:06:38Z",
+    "sha256": "5bf57c08255fea1edcf710fcb8b60aaeecb58e19c3abd4901076e7e720019482",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-03N.hdf"
+   },
+   "2019-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:06:45Z",
+    "sha256": "b1449d123a51d06e7f51b220f4e88ebe26c9097df89d933b4bead1e07a4e891b",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-04N.hdf"
+   },
+   "2019-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:06:47Z",
+    "sha256": "16398baaf908e1bf2abfb37d9e45756e1375530b01a6f699e42e464c94f1fb01",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-05N.hdf"
+   },
+   "2019-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:07:01Z",
+    "sha256": "1f0820a854ea82f2fa6f91c1e744056e5f139a0a956a8e260c918d3ed1533071",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-06N.hdf"
+   },
+   "2019-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:08:15Z",
+    "sha256": "129b5e98a8a762a7c6c2761f6a91581760bbad31222f24c44635f09f64c75053",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-07N.hdf"
+   },
+   "2019-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:07:22Z",
+    "sha256": "377ea55d55e92d0e5a247092fc91aaf90480ee076bd9c1d34ce27816708487b1",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-08N.hdf"
+   },
+   "2019-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:07:29Z",
+    "sha256": "7b2b9097b4ad3edce64be1bb991c838253b9daa1fa701474ac18bc5f7c11906c",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-09N.hdf"
+   },
+   "2019-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:07:24Z",
+    "sha256": "fd6639fa4bbea0d2db504587c478e8db0a4f10de73ee67d8874f13fb28207823",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-10N.hdf"
+   },
+   "2019-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:07:54Z",
+    "sha256": "419bc17de6054e54275bd2ba4985c82ca36323410f752521d0f903965211bfdd",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-11N.hdf"
+   },
+   "2019-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:07:50Z",
+    "sha256": "21badda1a37a406415def4a322c44daff058cd23c20a497b3c276cc9f0d56851",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-12N.hdf"
+   },
+   "2020-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:07:57Z",
+    "sha256": "00a4fdbea32f860347d5650993b20a0ce7a9baff0baf0895101182816a255c55",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-01N.hdf"
+   },
+   "2020-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:08:15Z",
+    "sha256": "49820d55df43cae1f88eef78ea5e56c348fb1dac4b2624b34f6e991c1ce4d812",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-02N.hdf"
+   },
+   "2020-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:08:22Z",
+    "sha256": "c7518c8e739c462bec530003dcd8eb418041c00bb9d1c385314128020186a909",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-03N.hdf"
+   },
+   "2020-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:08:31Z",
+    "sha256": "153d711e4d7544bebd3d8556748f2c7760471fa85ea872afde9be9a689e57ae0",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-04N.hdf"
+   },
+   "2020-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:11:43Z",
+    "sha256": "6a956ab0c8b0d10a6322da234c8c05f1615ead175fe64ed985882843ad70e07f",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-05N.hdf"
+   },
+   "2020-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:08:51Z",
+    "sha256": "6fd9b543bc128dce0368e67e6fe7d6b13e125320580470a273ca4833691f8452",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-06N.hdf"
+   },
+   "2020-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:08:43Z",
+    "sha256": "ce05584cf9a7f1a5805470117ca506ccd3c936d1802ab338716b29a3948c482a",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-07N.hdf"
+   },
+   "2020-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:09:13Z",
+    "sha256": "97618f9e2721f0eef20219af56adfcf793aa4b5d84c278359887ca62de5571e3",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-08N.hdf"
+   },
+   "2020-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:09:11Z",
+    "sha256": "aecad7319d2351c183e50b1bf0d7cbf9f9cfcbb8255fb170694d2438b0a8a538",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-09N.hdf"
+   },
+   "2020-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:09:14Z",
+    "sha256": "d10577d8d399db7e17778da447874fdc87cfa576e74b2708bbe93d8d9e96008c",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-10N.hdf"
+   },
+   "2020-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:09:31Z",
+    "sha256": "85a4302deaeb54baed3acc4fe89c57acd41ed0ee8d6d7795c9bb7bb0d53bd670",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-11N.hdf"
+   },
+   "2020-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:09:32Z",
+    "sha256": "c263709131b8e1227d352cffd315380216dbf269fcbaf4b99f4aceabe9e36445",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-12N.hdf"
+   }
+  },
+  "night_months_missing": [
+   "2016-02"
+  ],
+  "day": {
+   "2010-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:12:18Z",
+    "sha256": "45c9c2da3da121e308882db14469b76a8465bffea81045407770a9093e11bdd6",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-01D.hdf"
+   },
+   "2010-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:12:16Z",
+    "sha256": "7cfdecaccf68094a6d0cba996fac9900238e1eb5b85307e48449f345a1a6f120",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-02D.hdf"
+   },
+   "2010-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:12:33Z",
+    "sha256": "fd2122173a9f412607e0adab973b551239dddb20dbe37e3458d2758df7e6d604",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-03D.hdf"
+   },
+   "2010-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:12:15Z",
+    "sha256": "d7431863d6dee65f069937c243f6f9b7b4188adb393b8615f08b76a7e8333af3",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-04D.hdf"
+   },
+   "2010-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:12:33Z",
+    "sha256": "316937e742592043ff81f83bf8b203a5186c8ee72d8dd0b79f7d149817ca4179",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-05D.hdf"
+   },
+   "2010-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:12:56Z",
+    "sha256": "8cd398bb21cb386c549a4fad29934d5fedf0cad439c8039c51720946b96f0263",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-06D.hdf"
+   },
+   "2010-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:13:07Z",
+    "sha256": "b31574c0d35056ecf52094f4fb18dad60e6816caf8eed17fd57c45f3b44787c8",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-07D.hdf"
+   },
+   "2010-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:13:19Z",
+    "sha256": "f6a44a660b867f3026431d54663ed0299a5a723c69cbffcacaceb95a02820f1d",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-08D.hdf"
+   },
+   "2010-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:12:58Z",
+    "sha256": "963fb83fa440bf709502b41491c1f512f381547ba3e6da656cdf180b4201b7f3",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-09D.hdf"
+   },
+   "2010-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:13:18Z",
+    "sha256": "89075df9b770986a7f31c73cd532822caabe305934b1a25bd46cc661ea33c35a",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-10D.hdf"
+   },
+   "2010-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:13:55Z",
+    "sha256": "781064e899d7697fd4bf18f372fe4d50e895238475158bdbcd70ba0a1acf78d8",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-11D.hdf"
+   },
+   "2010-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:13:52Z",
+    "sha256": "372b6d47b3aa0c44894a1f82c1406ebba86fd1fd4e08b9023e0f4a31222c143c",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2010/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2010-12D.hdf"
+   },
+   "2011-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:13:35Z",
+    "sha256": "57bf6d5057124dc870880d7f973791d7771486dc451fef4916ac16d56b6b2f70",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-01D.hdf"
+   },
+   "2011-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:14:07Z",
+    "sha256": "518434bb09e88ea28d71d5a692f4032fd280d04bf995bec5e233fec7d8b118ff",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-02D.hdf"
+   },
+   "2011-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:14:02Z",
+    "sha256": "9c633929826b89d7f23718a61f0638eacb10ddbd453d1ca1448c9337787327e2",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-03D.hdf"
+   },
+   "2011-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:14:13Z",
+    "sha256": "378004395bae36425226493120e484c8c241ef78dd94736c90c0dfa3038b0678",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-04D.hdf"
+   },
+   "2011-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:14:42Z",
+    "sha256": "8fa852aaa8d60db50cce587f424d0db11d91d088bf0975375de3eadf1bdcc098",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-05D.hdf"
+   },
+   "2011-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:14:39Z",
+    "sha256": "dd92c7f4a1a51f2debd9f6bfc2b6724538b10e68adbd5f4532f352157412e1c6",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-06D.hdf"
+   },
+   "2011-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:14:48Z",
+    "sha256": "2b342ac6818c0376d5591f1fece7e12c3dd032e82c17674614027f9f2b2a4c6d",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-07D.hdf"
+   },
+   "2011-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:14:45Z",
+    "sha256": "bb9164620a6b764f0a0ed9e550ea9ab06c4be320cc4d7a525267ea6ef6212537",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-08D.hdf"
+   },
+   "2011-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:15:06Z",
+    "sha256": "c2716c9f0fe6859e8c276bbdedb07a276036b1e3ea8c39e793e46b95d26b7577",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-09D.hdf"
+   },
+   "2011-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:15:34Z",
+    "sha256": "4bc0df39fc1ef673296d33e6515d93ba2c641e7cb62e118f1068c7f8de977ee4",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-10D.hdf"
+   },
+   "2011-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:15:10Z",
+    "sha256": "efe24a3d53bb627754fa0e5d5e9aefeba4d271b1bb177bee0c9cb513f5404839",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-11D.hdf"
+   },
+   "2011-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:15:42Z",
+    "sha256": "11ca38cefc33af02ca85c17bf67d4a7c346b316bdd2b1ee58439da8fd51f89cf",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2011/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2011-12D.hdf"
+   },
+   "2012-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:15:24Z",
+    "sha256": "1ee97a0c9467c9081c3df001c56ea96a0af7a6863a95420f55ab97ae8555e899",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-01D.hdf"
+   },
+   "2012-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:15:48Z",
+    "sha256": "67eddc764c9b0c7c74ac9467c9025c47549894efb7bd4a3228fe6b34f893e807",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-02D.hdf"
+   },
+   "2012-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:15:48Z",
+    "sha256": "0ec041269f03097d4157fffcea1d980c1b0b189514e0cd1187c88ad020375670",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-03D.hdf"
+   },
+   "2012-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:16:19Z",
+    "sha256": "3944360cac9b409d2d840f0fdcf6d2314c80e38dfa03b15fbe31b84d29a1197c",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-04D.hdf"
+   },
+   "2012-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:16:11Z",
+    "sha256": "0f9793a59fdc6921825aa05d89ee2f3a69f0fbfd5963813a890d4766a61862ad",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-05D.hdf"
+   },
+   "2012-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:16:31Z",
+    "sha256": "81b7ff937cacdad904697b689a3f094ed37188a4d5383f77fc38823a831269fa",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-06D.hdf"
+   },
+   "2012-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:16:10Z",
+    "sha256": "db5257e210b0af2875233e4c3654edc36dbb8213cf7bed62bab859cc28e35c92",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-07D.hdf"
+   },
+   "2012-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:16:33Z",
+    "sha256": "70d80a7a3c3eb62bf5439e97c8609178b16c975ea8ad62a1eaabc3f195c13325",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-08D.hdf"
+   },
+   "2012-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:16:53Z",
+    "sha256": "4b7220dc61f3e6317f0d3eebff5444f74241c19a966f360f328647ea73c52770",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-09D.hdf"
+   },
+   "2012-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:17:07Z",
+    "sha256": "1b5b37a806483535ab17a67c70d499c97022d46a578b11e3da23139e69b1e28a",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-10D.hdf"
+   },
+   "2012-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:16:50Z",
+    "sha256": "529c66738beba6317058e1bcf267b681bac5da697c35b0b67cf0b1252a85a719",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-11D.hdf"
+   },
+   "2012-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:17:31Z",
+    "sha256": "d27d71c73653cb860c86a5e6c38ec4011b3dd213523d56cda68a127be4c81052",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2012/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2012-12D.hdf"
+   },
+   "2013-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:17:11Z",
+    "sha256": "6794d0ac50553d0b8588ce41ef592df4ee8de1436c2f0e4075683b0d2eeddfb1",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-01D.hdf"
+   },
+   "2013-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:17:33Z",
+    "sha256": "31475b2ce89b314cb33582bb406c0f870de0b6337f10a0ac82cecf23609191e1",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-02D.hdf"
+   },
+   "2013-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:17:30Z",
+    "sha256": "3ff399152e8e641b5044f4e7d163fbb87509cf8d2d402eb3ad1b72645d901cb4",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-03D.hdf"
+   },
+   "2013-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:18:03Z",
+    "sha256": "dc012641169c0d88529645e6d3cad6ffc99892483d54fbb471322c28c2019c08",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-04D.hdf"
+   },
+   "2013-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:17:50Z",
+    "sha256": "ed7063e55347f59afe34cd53f9bcfada9495f0b3a007932720cbaf826dc98c03",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-05D.hdf"
+   },
+   "2013-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:18:11Z",
+    "sha256": "bcec13330f4ed9a81d48fdc2dc29258369bed279f2070567c8f69ec295f1b27b",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-06D.hdf"
+   },
+   "2013-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:18:03Z",
+    "sha256": "856ea76712f0f210846dd68a4d3e427d0bd3c347485b59b0c0c4658b07843361",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-07D.hdf"
+   },
+   "2013-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:18:29Z",
+    "sha256": "0898c2ba229ddb26b26bf0fe8fb58b51c9351aaacaffbdf965d4df137d3d6b5c",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-08D.hdf"
+   },
+   "2013-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:18:27Z",
+    "sha256": "b5cf80c04e51e61705a0e9ab6fbdafaa626ad523df3967e20194bd5c4e9ed9b6",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-09D.hdf"
+   },
+   "2013-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:18:39Z",
+    "sha256": "f340f552ab8715a5be50ac570cb5f51dba681994b7fef23a35b0c456d08cb13d",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-10D.hdf"
+   },
+   "2013-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:18:55Z",
+    "sha256": "3461508d9211f2f8d367867bd330803c1583ccca2ccd490aa0acbaeeb1261c6e",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-11D.hdf"
+   },
+   "2013-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:18:46Z",
+    "sha256": "ccd82afeb14cd4260d8b23b1ea48e451911d5578e5270108a0660c86a9748de9",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2013/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2013-12D.hdf"
+   },
+   "2014-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:19:14Z",
+    "sha256": "024b79ad4c62a3f64b25c00cab7efa1cd55c3a16cb2ae3b881305432a32aa575",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-01D.hdf"
+   },
+   "2014-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:19:12Z",
+    "sha256": "b9cec58cef4e81175711da8dfcdc52153d204c4c77c161bc0ba27089d60fe374",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-02D.hdf"
+   },
+   "2014-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:19:34Z",
+    "sha256": "6f13190fe90487287eb6bf28dc2e913bf501452d4e2ab10bf3f8650996809337",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-03D.hdf"
+   },
+   "2014-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:19:41Z",
+    "sha256": "10ec310763c754c03d57279961d449e75d2f10842d0c24c73adaadfc6363aa2b",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-04D.hdf"
+   },
+   "2014-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:19:41Z",
+    "sha256": "531d73e327cbdc76dcdd9bd8ace4b2416aec8f3c01e140bb102cc457405045d7",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-05D.hdf"
+   },
+   "2014-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:19:55Z",
+    "sha256": "a9a4604e6154b2251417dbf5d3ffea05d49e798ad10c51a9e519b9d854024835",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-06D.hdf"
+   },
+   "2014-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:20:09Z",
+    "sha256": "6c10dea2b1cffe66d9bb4c8feb4d47488b0f11f25f6766379972ce01fcf0c2a3",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-07D.hdf"
+   },
+   "2014-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:20:22Z",
+    "sha256": "4941392bcc0433526a440b37c3e5d13a898aa113cd3846c9ab34825e47703aa9",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-08D.hdf"
+   },
+   "2014-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:20:15Z",
+    "sha256": "0374117dfbd72d3d6f3b26833cf1b033e3ed3189ac974a64405391049eef2b56",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-09D.hdf"
+   },
+   "2014-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:20:29Z",
+    "sha256": "2942b2188ceac2a732b8c18af2f278a0317b7122adada10c421b0a3e02a48b75",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-10D.hdf"
+   },
+   "2014-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:20:33Z",
+    "sha256": "9f6400d4b60748c36f51b5f12911713a90fd04cd0acb0070006cc423703fc6fe",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-11D.hdf"
+   },
+   "2014-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:21:19Z",
+    "sha256": "dab0359a1587139bc7ca6502f66f1dc9fdc6356796e9ab903222690ad775639c",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2014/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2014-12D.hdf"
+   },
+   "2015-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:20:50Z",
+    "sha256": "5fbac360ee85362ec3b46659cd7edc160a23f978c2f4918f905a048eb5954855",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-01D.hdf"
+   },
+   "2015-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:21:02Z",
+    "sha256": "bd9f9fbc99e61bb52eff350b4a4fff6b330bcdd55df42d837119a87ca80a784a",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-02D.hdf"
+   },
+   "2015-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:21:57Z",
+    "sha256": "75472b8f268563fd0c72f9078ac56ef62a23d5e9bdcc9c9f8c6c83d2e315686e",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-03D.hdf"
+   },
+   "2015-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:21:13Z",
+    "sha256": "3ff04b35f0ad0d25a5a88843ec0c3717da0b9d4a021d1b6a46ab68c6c961e67a",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-04D.hdf"
+   },
+   "2015-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:21:28Z",
+    "sha256": "7ad37b493598f6c73fcad7d8dd18916543810a353471ac3e84c4993fad7ae2c5",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-05D.hdf"
+   },
+   "2015-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:21:32Z",
+    "sha256": "23f87daa3dfd978632589be2ff5da00d945126c129dbed12cba0a6e41a1bbdb2",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-06D.hdf"
+   },
+   "2015-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:22:13Z",
+    "sha256": "fdc7c855caa8014c3792f062ea9e053ff9d1087d68abdd9ef123900b11c18819",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-07D.hdf"
+   },
+   "2015-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:21:55Z",
+    "sha256": "843c1c58f0e5644a10f71a51da18c3c3ecec89fdbef07e8891885ddaae065716",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-08D.hdf"
+   },
+   "2015-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:22:06Z",
+    "sha256": "61fc30f488c9718d8a948a7db0e15a4c1f843ed0d3540914c874c769acbfd770",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-09D.hdf"
+   },
+   "2015-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:22:15Z",
+    "sha256": "c870a9e5681602ad1efd1e448490c2979c16eccaf66ff57b77c3dfe9f110033c",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-10D.hdf"
+   },
+   "2015-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:22:48Z",
+    "sha256": "aaef8f8da179e95bb938eb3d11c4aaa9dc960bbacbaf062006af69c1e8156b61",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-11D.hdf"
+   },
+   "2015-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:22:35Z",
+    "sha256": "fb60c2f7c74eaff714b797eaa84063ba1097ff9641bde04e26fb917455fdbc85",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2015/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2015-12D.hdf"
+   },
+   "2016-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:22:35Z",
+    "sha256": "bfa29b19e6588bc14a0c183e89f4485a78b79afe6576bf54f8133e82103dfc23",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-01D.hdf"
+   },
+   "2016-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:23:14Z",
+    "sha256": "ab02118e8c61e7bcf43e7f9c431f4a25917412631133cacbd5d79cafd31b9a75",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-03D.hdf"
+   },
+   "2016-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:24:25Z",
+    "sha256": "0ad8b76438dedb92ae9a90c420c32d4977882df6faad8791f19698d37c3c1dc6",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-04D.hdf"
+   },
+   "2016-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:22:53Z",
+    "sha256": "baa6cdea71db5c65b0645c2e023ff83c1a1e5ac8edcc81b750900bbb97b54025",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-05D.hdf"
+   },
+   "2016-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:23:04Z",
+    "sha256": "b4eacfadcef6833a98516d0d660dd5f74bd67adb3677ca0cc91b0404fd9e387a",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-06D.hdf"
+   },
+   "2016-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:23:51Z",
+    "sha256": "5e72cff341ab4ea2c4468f390c54d126b3fabfa7b408ca4584c9c2958dae1394",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-07D.hdf"
+   },
+   "2016-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:23:30Z",
+    "sha256": "a771dbabb77e4d1b63a1a9c3613ff62f84e90270f2352336e6181bff6123e171",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-08D.hdf"
+   },
+   "2016-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:23:36Z",
+    "sha256": "e39f0d464a498afff03fd00edaf9842ffd40fca3fbcc0fdb506eebf266930fb8",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-09D.hdf"
+   },
+   "2016-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:23:52Z",
+    "sha256": "185d72b0dd68af3dce29736e3dbaa4eac7762ce55cbff4be872784db9faa2a8b",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-10D.hdf"
+   },
+   "2016-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:23:57Z",
+    "sha256": "607987d24232e4d88e2e418635648da6824dc53ef61730228070eab1ce9ca772",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-11D.hdf"
+   },
+   "2016-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:24:22Z",
+    "sha256": "5974dfc8c411f42c101cabdced4a3e3e1020e87c3b4356fee1e15829f44e81d8",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2016/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2016-12D.hdf"
+   },
+   "2017-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:24:16Z",
+    "sha256": "365283727a6005eac696de47cdacae9784d8e3ed7a87a7b72ecaf717f2179c28",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-01D.hdf"
+   },
+   "2017-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:25:09Z",
+    "sha256": "9999f533926a5e1aa2a0375271bed4d7d17fb7443237a766655260052d0340c4",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-02D.hdf"
+   },
+   "2017-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:24:32Z",
+    "sha256": "fc78ee2d3c6f25eacd75b8fb370acd8f3893479da201fd3644f9d8fa2ba08dad",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-03D.hdf"
+   },
+   "2017-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:25:25Z",
+    "sha256": "1ac1166cb35e746d23391355b4cb45ec2872e6a24a760520b72350895d34784d",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-04D.hdf"
+   },
+   "2017-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:25:27Z",
+    "sha256": "59220b1f392d552463eb5ad40e3af0998f4fc6087593ed4a58d28d7ece2ecb09",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-05D.hdf"
+   },
+   "2017-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:25:22Z",
+    "sha256": "d9e6ef69ace42e0ba41a1fc78d44e132ca90d4a69ed6d244ef4de7bea353fd83",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-06D.hdf"
+   },
+   "2017-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:25:31Z",
+    "sha256": "e6619e57cdb83b539b7980a017c1bb8c061ce63756705c00d8a875bf23f3645e",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-07D.hdf"
+   },
+   "2017-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:26:02Z",
+    "sha256": "101764f326820fd7159da63fb446126d250001888564b20d28ff6e5975053d51",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-08D.hdf"
+   },
+   "2017-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:26:45Z",
+    "sha256": "3fd8a6c261042c324860ac99a1a8d8a2ff56c6e04d1765cd44f709db9cc48cb9",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-09D.hdf"
+   },
+   "2017-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:25:44Z",
+    "sha256": "44b7601fb69c5fff9e63da90d32c1b4dbf795a97374f53f58b25e6fd0c8f8b6c",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-10D.hdf"
+   },
+   "2017-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:26:21Z",
+    "sha256": "bb7799eed61874bfb535a7b6fcfa617814de57011d4f1424476f096da2749f2a",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-11D.hdf"
+   },
+   "2017-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:26:02Z",
+    "sha256": "9b100fc303a6f7dece196ad20af66e4706da7b5204faf0588ebb86dd7d925dbd",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2017/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2017-12D.hdf"
+   },
+   "2018-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:26:25Z",
+    "sha256": "c595e72a442e483e153d71f053feb0d2286263d46619b95cf1324a6e965b55bb",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-01D.hdf"
+   },
+   "2018-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:26:40Z",
+    "sha256": "9cb0a835ee8d57532bce7925b710d4a3239d70b097b0e74f3fe6caabd6ada18c",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-02D.hdf"
+   },
+   "2018-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:26:43Z",
+    "sha256": "062f1f5705a9007dc13a775d70030e3dcfdd95d38b9d4fac97cfcd1879deaa97",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-03D.hdf"
+   },
+   "2018-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:27:52Z",
+    "sha256": "7f88d007adf37ddfe1948e19f98b71ad3079c69bed013d93d1d4bf4808b4e3ba",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-04D.hdf"
+   },
+   "2018-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:26:56Z",
+    "sha256": "402f7d5d6d75ebb2374f600054d41fd27089ffb7555b8ab7a210d2a50d0d3770",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-05D.hdf"
+   },
+   "2018-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:27:10Z",
+    "sha256": "4441e3e94ffcaa0f1e1bd0ba2ca1f73777276de55db3d08b0d01fa8aeabf442e",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-06D.hdf"
+   },
+   "2018-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:27:21Z",
+    "sha256": "b8db991c868fa528f728047da509248895949060bf8f2d7028f9b8fc1f7dba48",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-07D.hdf"
+   },
+   "2018-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:28:52Z",
+    "sha256": "06589c47e861d664a11a411cab90ef41dfcb98d5d4816bc42bfded9c945e5f9a",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-08D.hdf"
+   },
+   "2018-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:27:29Z",
+    "sha256": "d890b4326a25b383dc937e4519aa43996551bd81db63df60df61c73a23cf673a",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-09D.hdf"
+   },
+   "2018-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:27:55Z",
+    "sha256": "47d9506b8e991c2187cb3887f857704d3d503a91af70ae3bd0269c366f3bd57f",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-10D.hdf"
+   },
+   "2018-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:27:48Z",
+    "sha256": "f22e36cd65e15954e488c495cc435a76256d0a872cedde903cb6c156b58c04cc",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-11D.hdf"
+   },
+   "2018-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:28:04Z",
+    "sha256": "642004e87e7d7d94d1ed209553c75ac86971d0770f9015bf9fa02395cd093170",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2018/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2018-12D.hdf"
+   },
+   "2019-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:28:46Z",
+    "sha256": "4c60fe742204dfb0f3fb7b05b4a7310a94e4ddfba992dc48e39291bce50a1577",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-01D.hdf"
+   },
+   "2019-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:28:16Z",
+    "sha256": "7b36d72eba27f429ff52981f68d461cd35ee534726cd0b6acdb894ac506d12c8",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-02D.hdf"
+   },
+   "2019-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:28:26Z",
+    "sha256": "f01d6af82fc8f98364f2b4c4976fe637616574af040ec73481603bd444dbccc4",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-03D.hdf"
+   },
+   "2019-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:28:36Z",
+    "sha256": "d6b2ec5ccb074fcc82f006479a46fcf521ee97b334948a9321649509ea5b1d70",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-04D.hdf"
+   },
+   "2019-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:28:58Z",
+    "sha256": "33eb8e4087af89b8d0a657deed9770bb13571c35240c2f470bc1dc2c0af74136",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-05D.hdf"
+   },
+   "2019-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:30:17Z",
+    "sha256": "6b3e9dad4c7dd1397842d820139f3f3de7c123e67e2699cda9ce79c749976785",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-06D.hdf"
+   },
+   "2019-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:29:08Z",
+    "sha256": "5a68b749d4598c2ef7eba59f111fc3b5c0e0af618aa5511d845211cd4751494f",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-07D.hdf"
+   },
+   "2019-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:29:20Z",
+    "sha256": "76d9e249c1a9b4f8b734a97129065c3fb8e56e3af0bdf54355b9a0ce52b3bf47",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-08D.hdf"
+   },
+   "2019-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:29:23Z",
+    "sha256": "e4d777095e0ae83cf82394e58018b775e209e0ccabafc4c5978a239d98573557",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-09D.hdf"
+   },
+   "2019-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:29:38Z",
+    "sha256": "1504c65e4cc93fc1b88683e3e3ec9244f340f83489ce47863cfbe0e4bdc5f901",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-10D.hdf"
+   },
+   "2019-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:29:38Z",
+    "sha256": "e5b68df69c40652dd2063ec4f9ac1c57b67d5b130fdee1604ccc1afa403a6439",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-11D.hdf"
+   },
+   "2019-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:30:00Z",
+    "sha256": "6b6bf09556a267dd0e0656d64fef21fbf0db64b01ebd1825761c2cbf83f48e28",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2019/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2019-12D.hdf"
+   },
+   "2020-01": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:29:57Z",
+    "sha256": "525716e2572499a545a3188c12ec564f09596de6b58a3fb3162e17461f3697fb",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-01D.hdf"
+   },
+   "2020-02": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:30:47Z",
+    "sha256": "0a5a493456e38b782589f6bc9c5cff930b24873039b9003cf8fa7d126c08631e",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-02D.hdf"
+   },
+   "2020-03": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:30:15Z",
+    "sha256": "b043b1edd9f7b5e8a233adbc1f20d3709c98c4b2825d9b4b8ffc6fc3bacd82ca",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-03D.hdf"
+   },
+   "2020-04": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:30:25Z",
+    "sha256": "7f23abc71a9fc2f4da6d7e6d02a3e85f5560b15fdb40e458f03d09cec133966f",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-04D.hdf"
+   },
+   "2020-05": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:30:44Z",
+    "sha256": "257c8090794b4ec2cd7727b1647a2e49a553efcf069d60d1631294dc299475aa",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-05D.hdf"
+   },
+   "2020-06": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:31:03Z",
+    "sha256": "2758ef3f9e6b65bf54e911a829a416668f47aa7ce54f26e3bc164a24869b2933",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-06D.hdf"
+   },
+   "2020-07": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:30:53Z",
+    "sha256": "ee84f733ab2296d84dd97dd5fbbed7939a111310f777de8fdbd0ef875a043648",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-07D.hdf"
+   },
+   "2020-08": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:31:10Z",
+    "sha256": "a315e4f7d7bab7eb583ef1ff30c5006a2a678c081e8f7e0599b1fea0315a0633",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-08D.hdf"
+   },
+   "2020-09": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:31:15Z",
+    "sha256": "04474669bbf73e57e0f6c67a76694925384b7ad3bef8f2d20624c097016f38ac",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-09D.hdf"
+   },
+   "2020-10": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:31:33Z",
+    "sha256": "3a546253acc5d7ee3654af46dba4381f3c8db4a4808a084baf23e38d918c808e",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-10D.hdf"
+   },
+   "2020-11": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:31:24Z",
+    "sha256": "927a46f656810f32dc4fc057154e6b5c81a9db6f3f82d69b636e77c67086c632",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-11D.hdf"
+   },
+   "2020-12": {
+    "bytes": 261893669,
+    "fetched_utc": "2026-11-12T16:32:32Z",
+    "sha256": "dd0c6fd92dd59e7e884c24976a1eb26f49bd9f3eaaec1db7f60ed8ecf9fcd89e",
+    "source_url": "https://data.asdc.earthdata.nasa.gov/asdc-prod-protected/CALIPSO/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00_V2-00/2020/CAL_LID_L3_Cloud_Occurrence-Standard-V2-00.2020-12D.hdf"
+   }
+  },
+  "day_months_missing": [
+   "2016-02"
+  ]
+ },
+ "meta": {
+  "wall_seconds": 15.663131475448608
+ }
+}

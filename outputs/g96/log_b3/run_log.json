@@ -1,0 +1,22 @@
+{
+ "utc": "2026-11-25T06:53:32Z",
+ "command": "scripts/g96_step_robustness.py B3 --workers 6",
+ "python": "3.13.18",
+ "packages": {
+  "numpy": "2.5.4",
+  "xarray": "2026.9.0",
+  "scipy": "1.18.1",
+  "netCDF4": "1.7.5.1.post1",
+  "pandas": "3.1.0"
+ },
+ "git_commit": "3d21d800d212003b8fc1ef9057e2cee6a2c39c84",
+ "git_dirty": true,
+ "inputs": {
+  "inputs": [
+   "outputs/g5/ccf5.nc",
+   "outputs/g5/target5.nc",
+   "outputs/g23/ccf_*.nc",
+   "outputs/g96/part_a.json"
+  ]
+ }
+}

@@ -1,0 +1,44 @@
+{
+ "period": "2012-02..2023-12",
+ "rule": "AR(1) n_eff with lag-1 floored at 0, half-width x1.5 (g87_nd_regimes.tr_floor)",
+ "cldprop_aqua_standard": {
+  "pct_per_decade": -9.43581768258722,
+  "ci95_halfwidth": 2.5509742310307244,
+  "r1": 0.5280377670979232
+ },
+ "cldprop_aqua_re37": {
+  "pct_per_decade": -6.459070744273651,
+  "ci95_halfwidth": 1.8892283185554364,
+  "r1": 0.4584925514285185
+ },
+ "cldprop_snpp_standard": {
+  "pct_per_decade": -9.272393695507064,
+  "ci95_halfwidth": 2.24846783650034,
+  "r1": 0.4888131606946261
+ },
+ "cldprop_snpp_re37": {
+  "pct_per_decade": -6.804141662139966,
+  "ci95_halfwidth": 2.2042838515675367,
+  "r1": 0.5145029671498574
+ },
+ "myd08_m3_standard": {
+  "pct_per_decade": -8.668574309971113,
+  "ci95_halfwidth": 2.5033282431866746,
+  "r1": 0.5081689541541061
+ },
+ "myd08_m3_re37": {
+  "pct_per_decade": -6.528701912928458,
+  "ci95_halfwidth": 1.9599594081030587,
+  "r1": 0.4305560113625995
+ },
+ "diff_cldprop_aqua-cldprop_snpp_standard": {
+  "pct_per_decade": -0.21120990580655896,
+  "ci95_halfwidth": 0.8671914066756399,
+  "r1": 0.38549176267288116
+ },
+ "diff_cldprop_aqua-cldprop_snpp_re37": {
+  "pct_per_decade": 0.3193571617343219,
+  "ci95_halfwidth": 0.6335444418640992,
+  "r1": 0.39410875043088195
+ }
+}

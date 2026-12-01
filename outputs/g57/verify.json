@@ -1,0 +1,24 @@
+{
+ "tolerance_pct": 1e-09,
+ "satellites": {
+  "terra": {
+   "months": 156,
+   "values_compared": 468,
+   "max_abs_diff_pct": 0.0,
+   "mismatches": [],
+   "n_mismatches": 0,
+   "months_in_g55_not_recomputed": [],
+   "pass": true
+  },
+  "aqua": {
+   "months": 155,
+   "values_compared": 465,
+   "max_abs_diff_pct": 0.0,
+   "mismatches": [],
+   "n_mismatches": 0,
+   "months_in_g55_not_recomputed": [],
+   "pass": true
+  }
+ },
+ "pass": true
+}

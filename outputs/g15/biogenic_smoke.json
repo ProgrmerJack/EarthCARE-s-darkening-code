@@ -1,0 +1,81 @@
+{
+ "t15a": {
+  "base_residual_mean": 0.4327858471516672,
+  "chl_usability": {
+   "boxes_keeping_chl": 288,
+   "of_boxes": 288,
+   "distinct_neighbourhood_cells_usable": 361,
+   "of_cells": 432
+  },
+  "T15a_chl": {
+   "residual_mean": 0.40081437458555874,
+   "reduction_fraction_mean": 0.07705850451101626,
+   "reduction_abs_p10_p90": [
+    0.015317507024350007,
+    0.05074359657767798
+   ],
+   "extra_contribution_mean": 0.04273623403776881,
+   "cv_skill_change": -0.00300190949823421,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "T15a_om": {
+   "residual_mean": 0.40082943854687825,
+   "reduction_fraction_mean": 0.08011006642930857,
+   "reduction_abs_p10_p90": [
+    0.01940941393963109,
+    0.0468931059962347
+   ],
+   "extra_contribution_mean": 0.026012174123146322,
+   "cv_skill_change": -0.002835379886435429,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "T15a_bc": {
+   "residual_mean": 0.38636604043382156,
+   "reduction_fraction_mean": 0.12286051306620695,
+   "reduction_abs_p10_p90": [
+    -0.017963687706572445,
+    0.11474985904649031
+   ],
+   "extra_contribution_mean": 0.03905189755048782,
+   "cv_skill_change": -0.002310161071327449,
+   "verdict": "does not explain",
+   "flag_reduction_without_cv_gain": false
+  },
+  "T15a_joint": {
+   "residual_mean": 0.35158035646388247,
+   "reduction_fraction_mean": 0.20506062308298692,
+   "reduction_abs_p10_p90": [
+    0.013126183713726055,
+    0.1692473238177101
+   ],
+   "extra_contribution_mean": 0.08035626349775829,
+   "cv_skill_change": -0.006986795600431431,
+   "verdict": "partial",
+   "flag_reduction_without_cv_gain": true
+  }
+ },
+ "t15b": {
+  "CHL_trend": {
+   "r": 0.13259584428619683,
+   "p_rotation": 0.419
+  },
+  "minus_OM_cams_trend": {
+   "r": 0.019501540859342106,
+   "p_rotation": 0.852
+  },
+  "minus_OM_m2_trend": {
+   "r": -0.18368426782336605,
+   "p_rotation": 0.065
+  },
+  "minus_BC_cams_trend": {
+   "r": 0.08095056770262053,
+   "p_rotation": 0.277
+  },
+  "minus_BC_m2_trend": {
+   "r": -0.03855529783441186,
+   "p_rotation": 0.736
+  }
+ }
+}
